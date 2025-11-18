@@ -1,0 +1,308 @@
+{% extends "admin/base.html" %}
+
+{% block page_title %}Dashboard{% endblock %}
+
+{% block content %}
+<!-- Welcome Section -->
+<div class="mb-8">
+    <h1 class="text-3xl font-bold text-gray-900 mb-2">Welcome back, {{ session.admin_username }}!</h1>
+    <p class="text-gray-600">Here's what's happening with your website today.</p>
+</div>
+
+<!-- Statistics Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+    <!-- Events Card -->
+    <div class="bg-white overflow-hidden shadow-lg rounded-lg">
+        <div class="p-5">
+            <div class="flex items-center">
+                <div class="flex-shrink-0">
+                    <div class="w-8 h-8 bg-blue-500 rounded-md flex items-center justify-center">
+                        <i class="fas fa-calendar-alt text-white"></i>
+                    </div>
+                </div>
+                <div class="ml-5 w-0 flex-1">
+                    <dl>
+                        <dt class="text-sm font-medium text-gray-500 truncate">Active Events</dt>
+                        <dd class="text-lg font-medium text-gray-900">{{ stats.events_count }}</dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+        <div class="bg-gray-50 px-5 py-3">
+            <div class="text-sm">
+                <a href="{{ url_for('admin.events_management') }}" class="font-medium text-blue-600 hover:text-blue-500">
+                    View all events
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Patient Stories Card -->
+    <div class="bg-white overflow-hidden shadow-lg rounded-lg">
+        <div class="p-5">
+            <div class="flex items-center">
+                <div class="flex-shrink-0">
+                    <div class="w-8 h-8 bg-green-500 rounded-md flex items-center justify-center">
+                        <i class="fas fa-users text-white"></i>
+                    </div>
+                </div>
+                <div class="ml-5 w-0 flex-1">
+                    <dl>
+                        <dt class="text-sm font-medium text-gray-500 truncate">Patient Stories</dt>
+                        <dd class="text-lg font-medium text-gray-900">{{ stats.stories_count }}</dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+        <div class="bg-gray-50 px-5 py-3">
+            <div class="text-sm">
+                <a href="{{ url_for('admin.stories_management') }}" class="font-medium text-green-600 hover:text-green-500">
+                    View all stories
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Resources Card -->
+    <div class="bg-white overflow-hidden shadow-lg rounded-lg">
+        <div class="p-5">
+            <div class="flex items-center">
+                <div class="flex-shrink-0">
+                    <div class="w-8 h-8 bg-purple-500 rounded-md flex items-center justify-center">
+                        <i class="fas fa-book text-white"></i>
+                    </div>
+                </div>
+                <div class="ml-5 w-0 flex-1">
+                    <dl>
+                        <dt class="text-sm font-medium text-gray-500 truncate">Resources</dt>
+                        <dd class="text-lg font-medium text-gray-900">{{ stats.resources_count }}</dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+        <div class="bg-gray-50 px-5 py-3">
+            <div class="text-sm">
+                <a href="{{ url_for('admin.resources_management') }}" class="font-medium text-purple-600 hover:text-purple-500">
+                    View all resources
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Donations Card -->
+    <div class="bg-white overflow-hidden shadow-lg rounded-lg">
+        <div class="p-5">
+            <div class="flex items-center">
+                <div class="flex-shrink-0">
+                    <div class="w-8 h-8 bg-red-500 rounded-md flex items-center justify-center">
+                        <i class="fas fa-donate text-white"></i>
+                    </div>
+                </div>
+                <div class="ml-5 w-0 flex-1">
+                    <dl>
+                        <dt class="text-sm font-medium text-gray-500 truncate">Total Donations</dt>
+                        <dd class="text-lg font-medium text-gray-900">${{ "%.2f"|format(stats.total_donations) }}</dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+        <div class="bg-gray-50 px-5 py-3">
+            <div class="text-sm">
+                <a href="{{ url_for('admin.donations_management') }}" class="font-medium text-red-600 hover:text-red-500">
+                    View all donations
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Quick Actions -->
+<div class="mb-8">
+    <h2 class="text-xl font-semibold text-gray-900 mb-4">Quick Actions</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+        <a href="{{ url_for('admin.add_event') }}" class="bg-white p-4 rounded-lg shadow hover:shadow-md transition-shadow border border-gray-200">
+            <div class="flex items-center">
+                <i class="fas fa-plus-circle text-blue-500 text-xl mr-3"></i>
+                <span class="font-medium text-gray-900">Add Event</span>
+            </div>
+        </a>
+        
+        <a href="{{ url_for('admin.add_story') }}" class="bg-white p-4 rounded-lg shadow hover:shadow-md transition-shadow border border-gray-200">
+            <div class="flex items-center">
+                <i class="fas fa-user-plus text-green-500 text-xl mr-3"></i>
+                <span class="font-medium text-gray-900">Add Story</span>
+            </div>
+        </a>
+        
+        <a href="{{ url_for('admin.add_resource') }}" class="bg-white p-4 rounded-lg shadow hover:shadow-md transition-shadow border border-gray-200">
+            <div class="flex items-center">
+                <i class="fas fa-file-plus text-purple-500 text-xl mr-3"></i>
+                <span class="font-medium text-gray-900">Add Resource</span>
+            </div>
+        </a>
+        
+        <a href="{{ url_for('admin.homepage_management') }}" class="bg-white p-4 rounded-lg shadow hover:shadow-md transition-shadow border border-gray-200">
+            <div class="flex items-center">
+                <i class="fas fa-edit text-orange-500 text-xl mr-3"></i>
+                <span class="font-medium text-gray-900">Edit Homepage</span>
+            </div>
+        </a>
+    </div>
+</div>
+
+<!-- Recent Activity -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+    <!-- Recent Events -->
+    <div class="bg-white shadow rounded-lg">
+        <div class="px-4 py-5 sm:p-6">
+            <h3 class="text-lg leading-6 font-medium text-gray-900 mb-4">Recent Events</h3>
+            <div class="flow-root">
+                <ul class="-my-5 divide-y divide-gray-200">
+                    {% for event in recent_events %}
+                    <li class="py-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="flex-shrink-0">
+                                <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-calendar text-blue-600 text-sm"></i>
+                                </div>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <p class="text-sm font-medium text-gray-900 truncate">{{ event.title_en }}</p>
+                                <p class="text-sm text-gray-500">{{ event.event_date.strftime('%B %d, %Y') }}</p>
+                            </div>
+                            <div>
+                                <a href="{{ url_for('admin.edit_event', event_id=event.id) }}" class="text-blue-600 hover:text-blue-500 text-sm">
+                                    Edit
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+            <div class="mt-4">
+                <a href="{{ url_for('admin.events_management') }}" class="text-sm font-medium text-blue-600 hover:text-blue-500">
+                    View all events
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Patient Stories -->
+    <div class="bg-white shadow rounded-lg">
+        <div class="px-4 py-5 sm:p-6">
+            <h3 class="text-lg leading-6 font-medium text-gray-900 mb-4">Recent Patient Stories</h3>
+            <div class="flow-root">
+                <ul class="-my-5 divide-y divide-gray-200">
+                    {% for story in recent_stories %}
+                    <li class="py-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="flex-shrink-0">
+                                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-user text-green-600 text-sm"></i>
+                                </div>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <p class="text-sm font-medium text-gray-900 truncate">{{ story.patient_name }}</p>
+                                <p class="text-sm text-gray-500">{{ story.created_at.strftime('%B %d, %Y') }}</p>
+                            </div>
+                            <div>
+                                <a href="{{ url_for('admin.edit_story', story_id=story.id) }}" class="text-green-600 hover:text-green-500 text-sm">
+                                    Edit
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+            <div class="mt-4">
+                <a href="{{ url_for('admin.stories_management') }}" class="text-sm font-medium text-green-600 hover:text-green-500">
+                    View all stories
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Recent Donations and Support Requests -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-8">
+    <!-- Recent Donations -->
+    <div class="bg-white shadow rounded-lg">
+        <div class="px-4 py-5 sm:p-6">
+            <h3 class="text-lg leading-6 font-medium text-gray-900 mb-4">Recent Donations</h3>
+            <div class="flow-root">
+                <ul class="-my-5 divide-y divide-gray-200">
+                    {% for donation in recent_donations %}
+                    <li class="py-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="flex-shrink-0">
+                                <div class="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-donate text-red-600 text-sm"></i>
+                                </div>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <p class="text-sm font-medium text-gray-900 truncate">{{ donation.donor_name }}</p>
+                                <p class="text-sm text-gray-500">${{ "%.2f"|format(donation.amount) }} - {{ donation.created_at.strftime('%B %d, %Y') }}</p>
+                            </div>
+                            <div>
+                                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium 
+                                    {% if donation.status == 'completed' %}bg-green-100 text-green-800
+                                    {% elif donation.status == 'pending' %}bg-yellow-100 text-yellow-800
+                                    {% else %}bg-red-100 text-red-800{% endif %}">
+                                    {{ donation.status.title() }}
+                                </span>
+                            </div>
+                        </div>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+            <div class="mt-4">
+                <a href="{{ url_for('admin.donations_management') }}" class="text-sm font-medium text-red-600 hover:text-red-500">
+                    View all donations
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Support Requests -->
+    <div class="bg-white shadow rounded-lg">
+        <div class="px-4 py-5 sm:p-6">
+            <h3 class="text-lg leading-6 font-medium text-gray-900 mb-4">Recent Support Requests</h3>
+            <div class="flow-root">
+                <ul class="-my-5 divide-y divide-gray-200">
+                    {% for request in recent_requests %}
+                    <li class="py-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="flex-shrink-0">
+                                <div class="w-8 h-8 bg-orange-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-headset text-orange-600 text-sm"></i>
+                                </div>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <p class="text-sm font-medium text-gray-900 truncate">{{ request.name }}</p>
+                                <p class="text-sm text-gray-500">{{ request.support_type }} - {{ request.created_at.strftime('%B %d, %Y') }}</p>
+                            </div>
+                            <div>
+                                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium 
+                                    {% if request.status == 'new' %}bg-blue-100 text-blue-800
+                                    {% elif request.status == 'in_progress' %}bg-yellow-100 text-yellow-800
+                                    {% else %}bg-green-100 text-green-800{% endif %}">
+                                    {{ request.status.replace('_', ' ').title() }}
+                                </span>
+                            </div>
+                        </div>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+            <div class="mt-4">
+                <a href="{{ url_for('admin.support_requests_management') }}" class="text-sm font-medium text-orange-600 hover:text-orange-500">
+                    View all requests
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

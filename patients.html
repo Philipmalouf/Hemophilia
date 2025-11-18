@@ -1,0 +1,449 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Hero Section -->
+<section id="hero" class="relative bg-gradient-to-br from-red-600 via-red-700 to-red-800 text-white overflow-hidden">
+    <!-- Medical/Healthcare Pattern Background -->
+    <div class="absolute inset-0 opacity-10">
+        <div class="absolute inset-0 bg-pattern"></div>
+    </div>
+    
+    <!-- Floating medical icons -->
+    <div class="absolute inset-0 overflow-hidden">
+        <div class="absolute w-8 h-8 text-white opacity-20 animate-float" style="top: 15%; left: 8%; animation-delay: 0s;">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+        </div>
+        <div class="absolute w-6 h-6 text-white opacity-15 animate-float" style="top: 25%; right: 12%; animation-delay: 1.5s;">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <div class="absolute w-10 h-10 text-white opacity-10 animate-float" style="top: 60%; left: 5%; animation-delay: 2.5s;">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+      </div>
+        <div class="absolute w-7 h-7 text-white opacity-25 animate-float" style="top: 70%; right: 8%; animation-delay: 3s;">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+      </div>
+    
+    <div class="container mx-auto px-4 py-16 md:py-20 lg:py-24 relative z-10">
+        <!-- Breadcrumb -->
+        <nav class="mb-8">
+            <ol class="flex items-center space-x-2 rtl:space-x-reverse text-sm text-red-100 rtl:flex-row-reverse">
+                <li class="text-white font-medium text-left rtl:text-right">
+                    <span data-en="Patient Stories" data-ar="قصص المرضى">Patient Stories</span>
+                </li>
+                <li class="text-red-200 mx-2 rtl:mx-2">/</li>
+                <li class="text-left rtl:text-right">
+                    <a href="{{ url_for('index') }}" class="hover:text-white transition-colors">
+                        <span data-en="Home" data-ar="الرئيسية">Home</span>
+                    </a>
+                </li>
+            </ol>
+    </nav>
+        
+        <div class="text-center max-w-4xl mx-auto">
+            <!-- Main Heading -->
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight rtl:leading-tight rtl:text-right">
+                <span class="block" data-en="Patient" data-ar="قصص">Patient</span>
+                <span class="block text-red-200" data-en="Stories" data-ar="المرضى">Stories</span>
+            </h1>
+            
+            <!-- Subtitle -->
+            <p class="text-xl md:text-2xl lg:text-3xl mb-8 text-red-100 rtl:text-right max-w-3xl mx-auto rtl:leading-relaxed">
+                <span data-en="Real experiences from hemophilia patients in Palestine sharing their journeys, challenges, and triumphs." data-ar="تجارب حقيقية من مرضى الهيموفيليا في فلسطين يشاركون رحلاتهم وتحدياتهم وانتصاراتهم.">Real experiences from hemophilia patients in Palestine sharing their journeys, challenges, and triumphs.</span>
+            </p>
+        </div>
+</div>
+
+    <!-- Wave Divider -->
+    <div class="absolute bottom-[-3rem] left-0 right-0">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" class="w-full h-auto">
+            <path fill="#ffffff" fill-opacity="1" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
+        </svg>
+    </div>
+</section>
+
+<!-- Patient Stories Section -->
+      <section id="patient-stories" class="py-16 md:py-24 bg-gray-50">
+        <div class="container mx-auto px-4">
+          <!-- Featured Story -->
+          <div class="bg-white rounded-xl shadow-lg overflow-hidden mb-16">
+            <div class="grid grid-cols-1 lg:grid-cols-2">
+                <div class="p-6 md:p-10 flex flex-col justify-center rtl:text-right">
+                    <div class="inline-flex items-center mb-4 rtl:flex-row-reverse">
+                        <span class="px-3 py-1 text-xs font-semibold text-red-700 bg-red-100 rounded-full">
+                            <span data-en="Featured Story" data-ar="القصة المميزة">Featured Story</span>
+                        </span>
+                </div>
+                    <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-4 rtl:text-right rtl:leading-tight">
+                        <span data-en="Ahmad's Journey: Living Fully Despite Hemophilia" data-ar="رحلة أحمد: العيش بملء الحياة رغم الهيموفيليا">Ahmad's Journey: Living Fully Despite Hemophilia</span>
+                    </h3>
+                    <p class="text-gray-600 mb-6 rtl:text-right rtl:leading-relaxed">
+                        <span data-en="I was diagnosed with severe hemophilia A when I was just 8 months old. Growing up in Gaza with a bleeding disorder wasn't easy, especially during times of conflict when medical supplies were scarce. Despite these challenges, I've managed to complete my education, build a career, and now advocate for better care for all hemophilia patients in Palestine." data-ar="تم تشخيصي بالهيموفيليا أ الشديدة عندما كنت في الثامنة من عمري فقط. لم يكن النمو في غزة مع اضطراب النزيف أمراً سهلاً، خاصة خلال فترات الصراع عندما كانت الإمدادات الطبية نادرة. رغم هذه التحديات، تمكنت من إكمال تعليمي وبناء مسيرة مهنية، وأدافع الآن عن رعاية أفضل لجميع مرضى الهيموفيليا في فلسطين.">I was diagnosed with severe hemophilia A when I was just 8 months old. Growing up in Gaza with a bleeding disorder wasn't easy, especially during times of conflict when medical supplies were scarce. Despite these challenges, I've managed to complete my education, build a career, and now advocate for better care for all hemophilia patients in Palestine.</span>
+                    </p>
+                    
+                    <div class="flex items-center mb-6 rtl:flex-row-reverse">
+                  <div class="w-12 h-12 rounded-full bg-gray-300 flex-shrink-0"></div>
+                        <div class="ml-4 rtl:mr-4 rtl:ml-0">
+                            <p class="font-semibold text-gray-800 rtl:text-right">
+                                <span data-en="Ahmad K." data-ar="أحمد ك.">Ahmad K.</span>
+                            </p>
+                            <p class="text-sm text-gray-500 rtl:text-right">
+                                <span data-en="Living with Hemophilia A for 27 years" data-ar="يعيش مع الهيموفيليا أ لمدة 27 عاماً">Living with Hemophilia A for 27 years</span>
+                            </p>
+                  </div>
+                </div>
+                
+                    <div class="flex space-x-3 rtl:space-x-reverse">
+                        <span class="px-3 py-1 text-xs font-medium text-gray-700 bg-gray-100 rounded-full">
+                            <span data-en="Access to Care" data-ar="الوصول للرعاية">Access to Care</span>
+                        </span>
+                        <span class="px-3 py-1 text-xs font-medium text-gray-700 bg-gray-100 rounded-full">
+                            <span data-en="Education" data-ar="التعليم">Education</span>
+                        </span>
+                        <span class="px-3 py-1 text-xs font-medium text-gray-700 bg-gray-100 rounded-full">
+                            <span data-en="Advocacy" data-ar="الدعوة">Advocacy</span>
+                        </span>
+                </div>
+              </div>
+              
+              <div class="bg-gradient-to-r from-red-100 to-red-50 p-10 flex items-center justify-center">
+                <div class="relative w-full max-w-md h-64 bg-red-200 rounded-lg overflow-hidden flex items-center justify-center">
+                  <div class="absolute inset-0 flex items-center justify-center">
+                    <svg class="w-24 h-24 text-red-300" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                    </svg>
+                  </div>
+                  <div class="absolute bottom-0 left-0 right-0 bg-red-600 bg-opacity-90 text-white p-4 text-center">
+                            <p class="text-sm md:text-base font-medium rtl:text-right">
+                                <span data-en="Despite limitations, we can achieve remarkable things." data-ar="رغم القيود، يمكننا تحقيق أشياء رائعة.">Despite limitations, we can achieve remarkable things.</span>
+                            </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Story Cards Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+            <!-- Story Card 1 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+              <div class="h-48 bg-red-100 relative">
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <div class="w-20 h-20 rounded-full bg-red-200 flex items-center justify-center">
+                    <svg class="w-10 h-10 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+                <div class="p-6 text-left rtl:text-right">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2 text-left rtl:text-right rtl:leading-tight">
+                        <span data-en="Layla's Motherhood Story" data-ar="قصة أمومة ليلى">Layla's Motherhood Story</span>
+                    </h3>
+                    <p class="text-gray-600 mb-4 text-left rtl:text-right rtl:leading-relaxed">
+                        <span data-en="As a carrier of hemophilia raising a son with the condition, I've learned to be both a caregiver and an advocate. Our community has been essential in helping us navigate this journey." data-ar="كحاملة للهيموفيليا أربي ابناً مصاباً بهذه الحالة، تعلمت أن أكون مقدم رعاية ومؤيدة. كان مجتمعنا ضرورياً لمساعدتنا في التنقل في هذه الرحلة.">As a carrier of hemophilia raising a son with the condition, I've learned to be both a caregiver and an advocate. Our community has been essential in helping us navigate this journey.</span>
+                    </p>
+                    <div class="flex justify-between items-center rtl:flex-row-reverse">
+                        <div class="text-left rtl:text-right rtl:order-2">
+                            <p class="font-semibold text-gray-800 text-left rtl:text-right">
+                                <span data-en="Layla M." data-ar="ليلى م.">Layla M.</span>
+                            </p>
+                            <p class="text-sm text-gray-500 text-left rtl:text-right">
+                                <span data-en="Mother of a child with hemophilia" data-ar="أم لطفل مصاب بالهيموفيليا">Mother of a child with hemophilia</span>
+                            </p>
+                  </div>
+                        <button class="text-red-600 hover:text-red-800 transition-colors rtl:order-1">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" class="rtl:hidden"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" class="hidden rtl:block"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+    
+            <!-- Story Card 2 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+              <div class="h-48 bg-red-100 relative">
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <div class="w-20 h-20 rounded-full bg-red-200 flex items-center justify-center">
+                    <svg class="w-10 h-10 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+                <div class="p-6 text-left rtl:text-right">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2 text-left rtl:text-right rtl:leading-tight">
+                        <span data-en="Omar's Educational Journey" data-ar="رحلة عمر التعليمية">Omar's Educational Journey</span>
+                    </h3>
+                    <p class="text-gray-600 mb-4 text-left rtl:text-right rtl:leading-relaxed">
+                        <span data-en="Teachers didn't understand my condition at first. With support from the hemophilia community, we educated them about my needs and limitations." data-ar="لم يفهم المعلمون حالتي في البداية. بدعم من مجتمع الهيموفيليا، علمناهم عن احتياجاتي وقيودي.">Teachers didn't understand my condition at first. With support from the hemophilia community, we educated them about my needs and limitations.</span>
+                    </p>
+                    <div class="flex justify-between items-center rtl:flex-row-reverse">
+                        <div class="text-left rtl:text-right rtl:order-2">
+                            <p class="font-semibold text-gray-800 text-left rtl:text-right">
+                                <span data-en="Omar S." data-ar="عمر س.">Omar S.</span>
+                            </p>
+                            <p class="text-sm text-gray-500 text-left rtl:text-right">
+                                <span data-en="Student with hemophilia B" data-ar="طالب مصاب بالهيموفيليا ب">Student with hemophilia B</span>
+                            </p>
+                  </div>
+                        <button class="text-red-600 hover:text-red-800 transition-colors rtl:order-1">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" class="rtl:hidden"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" class="hidden rtl:block"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+    
+            <!-- Story Card 3 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+              <div class="h-48 bg-red-100 relative">
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <div class="w-20 h-20 rounded-full bg-red-200 flex items-center justify-center">
+                    <svg class="w-10 h-10 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+                <div class="p-6 text-left rtl:text-right">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2 text-left rtl:text-right rtl:leading-tight">
+                        <span data-en="Karim's Advocacy Work" data-ar="عمل كريم في الدعوة">Karim's Advocacy Work</span>
+                    </h3>
+                    <p class="text-gray-600 mb-4 text-left rtl:text-right rtl:leading-relaxed">
+                        <span data-en="After years of struggling to access treatment, I joined the Palestine Hemophilia Community to help create change for others with bleeding disorders." data-ar="بعد سنوات من النضال للوصول إلى العلاج، انضممت إلى مجتمع الهيموفيليا الفلسطيني لمساعدة في إحداث تغيير للآخرين المصابين باضطرابات النزيف.">After years of struggling to access treatment, I joined the Palestine Hemophilia Community to help create change for others with bleeding disorders.</span>
+                    </p>
+                    <div class="flex justify-between items-center rtl:flex-row-reverse">
+                        <div class="text-left rtl:text-right rtl:order-2">
+                            <p class="font-semibold text-gray-800 text-left rtl:text-right">
+                                <span data-en="Karim H." data-ar="كريم ح.">Karim H.</span>
+                            </p>
+                            <p class="text-sm text-gray-500 text-left rtl:text-right">
+                                <span data-en="Patient advocate" data-ar="مؤيد للمرضى">Patient advocate</span>
+                            </p>
+                  </div>
+                        <button class="text-red-600 hover:text-red-800 transition-colors rtl:order-1">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" class="rtl:hidden"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" class="hidden rtl:block"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Video Testimonial Section -->
+          <div class="bg-gradient-to-r from-red-600 to-red-700 rounded-xl overflow-hidden text-white mb-16">
+            <div class="grid grid-cols-1 lg:grid-cols-2">
+                <div class="p-8 md:p-10 flex flex-col justify-center text-left rtl:text-right">
+                    <h3 class="text-2xl md:text-3xl font-bold mb-4 text-left rtl:text-right rtl:leading-tight">
+                        <span data-en="Voices of Resilience" data-ar="أصوات المرونة">Voices of Resilience</span>
+                    </h3>
+                    <p class="mb-6 opacity-90 text-left rtl:text-right rtl:leading-relaxed">
+                        <span data-en="Hear directly from community members about their experiences living with hemophilia in Palestine, the challenges they face, and how the Palestine Hemophilia Community has supported them." data-ar="اسمع مباشرة من أعضاء المجتمع عن تجاربهم في العيش مع الهيموفيليا في فلسطين، والتحديات التي يواجهونها، وكيف دعمهم مجتمع الهيموفيليا الفلسطيني.">Hear directly from community members about their experiences living with hemophilia in Palestine, the challenges they face, and how the Palestine Hemophilia Community has supported them.</span>
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center rtl:flex-row-reverse">
+                            <div class="w-10 h-10 rounded-full bg-red-100 bg-opacity-30 flex items-center justify-center flex-shrink-0 rtl:order-2">
+                                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span class="ml-3 rtl:mr-3 rtl:ml-0 opacity-90 text-left rtl:text-right rtl:order-1 rtl:flex-1">
+                                <span data-en="Authentic stories of perseverance" data-ar="قصص حقيقية عن المثابرة">Authentic stories of perseverance</span>
+                            </span>
+                        </div>
+                        
+                        <div class="flex items-center rtl:flex-row-reverse">
+                            <div class="w-10 h-10 rounded-full bg-red-100 bg-opacity-30 flex items-center justify-center flex-shrink-0 rtl:order-2">
+                                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span class="ml-3 rtl:mr-3 rtl:ml-0 opacity-90 text-left rtl:text-right rtl:order-1 rtl:flex-1">
+                                <span data-en="Insights into daily challenges" data-ar="رؤى حول التحديات اليومية">Insights into daily challenges</span>
+                            </span>
+                        </div>
+                        
+                        <div class="flex items-center rtl:flex-row-reverse">
+                            <div class="w-10 h-10 rounded-full bg-red-100 bg-opacity-30 flex items-center justify-center flex-shrink-0 rtl:order-2">
+                                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span class="ml-3 rtl:mr-3 rtl:ml-0 opacity-90 text-left rtl:text-right rtl:order-1 rtl:flex-1">
+                                <span data-en="Hopes for the future of hemophilia care" data-ar="آمال لمستقبل رعاية الهيموفيليا">Hopes for the future of hemophilia care</span>
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <button class="inline-flex items-center px-6 py-3 bg-white text-red-600 font-bold rounded-lg shadow-lg hover:bg-gray-100 transition duration-300 rtl:flex-row-reverse">
+                            <svg class="w-5 h-5 mr-2 rtl:mr-0 rtl:ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <span data-en="Watch Testimonials" data-ar="شاهد الشهادات">Watch Testimonials</span>
+                        </button>
+                    </div>
+                </div>
+              
+              <div class="bg-red-800 h-64 lg:h-auto flex items-center justify-center">
+                <div class="relative w-20 h-20">
+                  <div class="absolute inset-0 bg-white bg-opacity-20 rounded-full animate-ping"></div>
+                  <button class="relative z-10 w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-lg">
+                    <svg class="w-10 h-10 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M8 5v14l11-7z"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+    
+        <!-- Share Your Story Section -->
+        <div class="bg-white rounded-xl shadow-lg p-6 md:p-10">
+            <div class="text-center mb-10">
+                <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-4 text-left rtl:text-right rtl:leading-tight">
+                    <span data-en="Share Your Story" data-ar="شارك قصتك">Share Your Story</span>
+                </h3>
+                <p class="text-gray-600 max-w-3xl mx-auto text-left rtl:text-right rtl:leading-relaxed">
+                    <span data-en="Your experience matters. By sharing your story, you can inspire others, raise awareness, and help create a more supportive community for people living with hemophilia in Palestine." data-ar="تجربتك مهمة. من خلال مشاركة قصتك، يمكنك إلهام الآخرين ورفع الوعي ومساعدة في إنشاء مجتمع أكثر دعماً للأشخاص المصابين بالهيموفيليا في فلسطين.">Your experience matters. By sharing your story, you can inspire others, raise awareness, and help create a more supportive community for people living with hemophilia in Palestine.</span>
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start rtl:grid-flow-col-dense">
+                <!-- Form Section -->
+                <div class="rtl:order-1">
+                    <form class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1 text-left rtl:text-right">
+                                <span data-en="Name" data-ar="الاسم">Name</span>
+                            </label>
+                            <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-red-500 focus:border-red-500 text-left rtl:text-right" data-placeholder-en="Your name" data-placeholder-ar="اسمك">
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1 text-left rtl:text-right">
+                                <span data-en="Email" data-ar="البريد الإلكتروني">Email</span>
+                            </label>
+                            <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-red-500 focus:border-red-500 text-left rtl:text-right" data-placeholder-en="Your email address" data-placeholder-ar="عنوان بريدك الإلكتروني">
+                        </div>
+                        
+                        <div>
+                            <label for="hemophilia_type" class="block text-sm font-medium text-gray-700 mb-1 text-left rtl:text-right">
+                                <span data-en="Hemophilia Type" data-ar="نوع الهيموفيليا">Hemophilia Type</span>
+                            </label>
+                            <select id="hemophilia_type" name="hemophilia_type" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-red-500 focus:border-red-500 text-left rtl:text-right">
+                                <option value="" data-en="Select type" data-ar="اختر النوع">Select type</option>
+                                <option value="hemophilia_a" data-en="Hemophilia A" data-ar="الهيموفيليا أ">Hemophilia A</option>
+                                <option value="hemophilia_b" data-en="Hemophilia B" data-ar="الهيموفيليا ب">Hemophilia B</option>
+                                <option value="hemophilia_c" data-en="Hemophilia C" data-ar="الهيموفيليا ج">Hemophilia C</option>
+                                <option value="vwd" data-en="von Willebrand Disease" data-ar="مرض فون ويلبراند">von Willebrand Disease</option>
+                                <option value="other" data-en="Other bleeding disorder" data-ar="اضطراب نزيف آخر">Other bleeding disorder</option>
+                                <option value="carrier" data-en="Carrier" data-ar="حامل">Carrier</option>
+                                <option value="caregiver" data-en="Caregiver/Family member" data-ar="مقدم رعاية/عضو عائلة">Caregiver/Family member</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="story" class="block text-sm font-medium text-gray-700 mb-1 text-left rtl:text-right">
+                                <span data-en="Your Story" data-ar="قصتك">Your Story</span>
+                            </label>
+                            <textarea id="story" name="story" rows="5" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-red-500 focus:border-red-500 text-left rtl:text-right" data-placeholder-en="Share your experience living with hemophilia..." data-placeholder-ar="شارك تجربتك في العيش مع الهيموفيليا..."></textarea>
+                        </div>
+                        
+                        <div class="flex items-start rtl:flex-row-reverse">
+                            <div class="flex items-center h-5 rtl:order-2">
+                                <input id="consent" name="consent" type="checkbox" class="h-4 w-4 text-red-600 border-gray-300 rounded focus:ring-red-500">
+                            </div>
+                            <div class="ml-3 rtl:mr-3 rtl:ml-0 text-sm rtl:order-1">
+                                <label for="consent" class="text-gray-600 text-left rtl:text-right">
+                                    <span data-en="I consent to having my story shared on the Palestine Hemophilia Community platforms" data-ar="أوافق على مشاركة قصتي على منصات مجتمع الهيموفيليا الفلسطيني">I consent to having my story shared on the Palestine Hemophilia Community platforms</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <button type="submit" class="w-full px-6 py-3 bg-red-600 text-white font-medium rounded-lg hover:bg-red-700 transition duration-300">
+                                <span data-en="Submit Your Story" data-ar="أرسل قصتك">Submit Your Story</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Information Section -->
+                <div class="space-y-6 text-left rtl:text-right rtl:order-2">
+                    <div class="border-l-4 border-red-600 pl-4 py-2 rtl:border-l-0 rtl:border-r-4 rtl:pl-0 rtl:pr-4">
+                        <h4 class="text-lg font-semibold text-gray-800 text-left rtl:text-right rtl:leading-tight">
+                            <span data-en="Why Share Your Story?" data-ar="لماذا تشارك قصتك؟">Why Share Your Story?</span>
+                        </h4>
+                        <p class="text-gray-600 mt-1 text-left rtl:text-right rtl:leading-relaxed">
+                            <span data-en="Personal stories create connections, reduce isolation, and help educate the public about hemophilia." data-ar="القصص الشخصية تخلق روابط وتقلل العزلة وتساعد في تثقيف الجمهور حول الهيموفيليا.">Personal stories create connections, reduce isolation, and help educate the public about hemophilia.</span>
+                        </p>
+                    </div>
+                    
+                    <div class="border-l-4 border-red-600 pl-4 py-2 rtl:border-l-0 rtl:border-r-4 rtl:pl-0 rtl:pr-4">
+                        <h4 class="text-lg font-semibold text-gray-800 text-left rtl:text-right rtl:leading-tight">
+                            <span data-en="What Can You Share?" data-ar="ماذا يمكنك مشاركته؟">What Can You Share?</span>
+                        </h4>
+                        <ul class="mt-2 space-y-1 text-gray-600 rtl:space-y-1">
+                            <li class="flex items-start rtl:flex-row-reverse">
+                                <svg class="w-5 h-5 text-red-500 mr-1.5 rtl:mr-0 rtl:ml-1.5 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-left rtl:text-right rtl:flex-1" data-en="Diagnosis journey" data-ar="رحلة التشخيص">Diagnosis journey</span>
+                            </li>
+                            <li class="flex items-start rtl:flex-row-reverse">
+                                <svg class="w-5 h-5 text-red-500 mr-1.5 rtl:mr-0 rtl:ml-1.5 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-left rtl:text-right rtl:flex-1" data-en="Treatment experiences" data-ar="تجارب العلاج">Treatment experiences</span>
+                            </li>
+                            <li class="flex items-start rtl:flex-row-reverse">
+                                <svg class="w-5 h-5 text-red-500 mr-1.5 rtl:mr-0 rtl:ml-1.5 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-left rtl:text-right rtl:flex-1" data-en="Daily life challenges and triumphs" data-ar="تحديات وانتصارات الحياة اليومية">Daily life challenges and triumphs</span>
+                            </li>
+                            <li class="flex items-start rtl:flex-row-reverse">
+                                <svg class="w-5 h-5 text-red-500 mr-1.5 rtl:mr-0 rtl:ml-1.5 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                <span class="text-left rtl:text-right rtl:flex-1" data-en="Messages of hope" data-ar="رسائل الأمل">Messages of hope</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="border-l-4 border-red-600 pl-4 py-2 rtl:border-l-0 rtl:border-r-4 rtl:pl-0 rtl:pr-4">
+                        <h4 class="text-lg font-semibold text-gray-800 text-left rtl:text-right rtl:leading-tight">
+                            <span data-en="How We'll Use Your Story" data-ar="كيف سنستخدم قصتك">How We'll Use Your Story</span>
+                        </h4>
+                        <p class="text-gray-600 mt-1 text-left rtl:text-right rtl:leading-relaxed">
+                            <span data-en="With your permission, we may share your story on our website, social media, or in educational materials to raise awareness about hemophilia." data-ar="بإذنك، قد نشارك قصتك على موقعنا الإلكتروني أو وسائل التواصل الاجتماعي أو في المواد التعليمية لرفع الوعي حول الهيموفيليا.">With your permission, we may share your story on our website, social media, or in educational materials to raise awareness about hemophilia.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+      </section>
+
+<!-- Call to action -->
+<div class="bg-gray-50 py-16">
+    <div class="container mx-auto px-4 text-center max-w-4xl">
+        <p class="text-lg text-gray-600 mb-8 text-left rtl:text-right rtl:leading-relaxed">
+            <span data-en="Every story matters. Your experience can inspire others and help build a stronger, more supportive community for people living with hemophilia in Palestine." data-ar="كل قصة مهمة. يمكن لتجربتك أن تلهم الآخرين وتساعد في بناء مجتمع أقوى وأكثر دعماً للأشخاص المصابين بالهيموفيليا في فلسطين.">Every story matters. Your experience can inspire others and help build a stronger, more supportive community for people living with hemophilia in Palestine.</span>
+        </p>
+        <a href="{{ url_for('support') }}" class="inline-block px-8 py-4 bg-red-600 text-white font-bold rounded-lg shadow-lg hover:bg-red-700 transition duration-300 transform hover:-translate-y-1">
+            <span data-en="Get Support" data-ar="احصل على الدعم">Get Support</span>
+        </a>
+              </div>
+            </div>
+{% endblock %}

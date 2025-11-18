@@ -1,0 +1,1910 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+   <head>
+      <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+      <meta name="description" content="Join the Palestine Hemophilia Community in raising awareness, providing support, and advocating for better care for hemophilia patients in Palestine. Learn about symptoms, treatments, and resources.">
+      <meta name="theme-color" content="#ffffff">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="robots" content="">
+      <title>Palestine Hemophilia Community | Raising Awareness for Hemophilia Patients</title>
+      <!-- SEO Description -->
+      <meta name="description" content="Join the Palestine Hemophilia Community in raising awareness, providing support, and advocating for better care for hemophilia patients in Palestine. Learn about symptoms, treatments, and resources.">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <!-- Performance optimization: Preload critical resources -->
+      <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
+      <!-- Header Scripts -->
+      <script id="header-scripts">
+        // This script tag will be replaced with actual scripts.head content
+        if (window.scripts && window.scripts.head) {
+          document.getElementById('header-scripts').outerHTML = window.scripts.head;
+        }
+      </script>
+
+      <!-- Preconnect -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+      <!-- Font stylesheet -->
+
+      <script type="application/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.8/handlebars.min.js"></script>
+
+      <!-- Core CSS -->
+      <script src="https://cdn.tailwindcss.com"></script>
+      <script>
+      // render the settings object
+      //console.log('settings', [object Object]);
+      document.addEventListener('DOMContentLoaded', function() {
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                primary: {
+                  DEFAULT: '#E30613',
+                  50: '#f8f8f8',
+                  100: '#e8e8e8', 
+                  200: '#d3d3d3',
+                  300: '#a3a3a3',
+                  400: '#737373',
+                  500: '#525252',
+                  600: '#404040',
+                  700: '#262626',
+                  800: '#171717',
+                  900: '#0a0a0a',
+                  950: '#030303',
+                },
+                secondary: {
+                  DEFAULT: '#000000',
+                  50: '#f8f8f8',
+                  100: '#e8e8e8',
+                  200: '#d3d3d3', 
+                  300: '#a3a3a3',
+                  400: '#737373',
+                  500: '#525252',
+                  600: '#404040',
+                  700: '#262626',
+                  800: '#171717',
+                  900: '#0a0a0a',
+                  950: '#030303',
+                },
+                accent: {
+                  DEFAULT: '',
+                  50: '#f8f8f8',
+                  100: '#e8e8e8',
+                  200: '#d3d3d3',
+                  300: '#a3a3a3', 
+                  400: '#737373',
+                  500: '#525252',
+                  600: '#404040',
+                  700: '#262626',
+                  800: '#171717',
+                  900: '#0a0a0a',
+                  950: '#030303',
+                },
+              },
+              fontFamily: {
+                sans: ['Roboto, sans-serif', 'Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Arial', 'sans-serif'],
+                heading: ['Open Sans, sans-serif', 'Inter', 'system-ui', 'sans-serif'],
+                body: ['Open Sans, sans-serif', 'Inter', 'system-ui', 'sans-serif'],
+              },
+              spacing: {
+                '18': '4.5rem',
+                '22': '5.5rem',
+                '30': '7.5rem',
+              },
+              maxWidth: {
+                '8xl': '88rem',
+                '9xl': '96rem',
+              },
+              animation: {
+                'fade-in': 'fadeIn 0.5s ease-in',
+                'fade-out': 'fadeOut 0.5s ease-out',
+                'slide-up': 'slideUp 0.5s ease-out',
+                'slide-down': 'slideDown 0.5s ease-out',
+                'slide-left': 'slideLeft 0.5s ease-out',
+                'slide-right': 'slideRight 0.5s ease-out',
+                'scale-in': 'scaleIn 0.5s ease-out',
+                'scale-out': 'scaleOut 0.5s ease-out',
+                'spin-slow': 'spin 3s linear infinite',
+                'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                'bounce-slow': 'bounce 3s infinite',
+                'float': 'float 3s ease-in-out infinite',
+              },
+              keyframes: {
+                fadeIn: {
+                  '0%': { opacity: '0' },
+                  '100%': { opacity: '1' },
+                },
+                fadeOut: {
+                  '0%': { opacity: '1' },
+                  '100%': { opacity: '0' },
+                },
+                slideUp: {
+                  '0%': { transform: 'translateY(20px)', opacity: '0' },
+                  '100%': { transform: 'translateY(0)', opacity: '1' },
+                },
+                slideDown: {
+                  '0%': { transform: 'translateY(-20px)', opacity: '0' },
+                  '100%': { transform: 'translateY(0)', opacity: '1' },
+                },
+                slideLeft: {
+                  '0%': { transform: 'translateX(20px)', opacity: '0' },
+                  '100%': { transform: 'translateX(0)', opacity: '1' },
+                },
+                slideRight: {
+                  '0%': { transform: 'translateX(-20px)', opacity: '0' },
+                  '100%': { transform: 'translateX(0)', opacity: '1' },
+                },
+                scaleIn: {
+                  '0%': { transform: 'scale(0.9)', opacity: '0' },
+                  '100%': { transform: 'scale(1)', opacity: '1' },
+                },
+                scaleOut: {
+                  '0%': { transform: 'scale(1.1)', opacity: '0' },
+                  '100%': { transform: 'scale(1)', opacity: '1' },
+                },
+                float: {
+                  '0%, 100%': { transform: 'translateY(0)' },
+                  '50%': { transform: 'translateY(-10px)' },
+                },
+              },
+              aspectRatio: {
+                'portrait': '3/4',
+                'landscape': '4/3',
+                'ultrawide': '21/9',
+              },
+            },
+          },
+          variants: {
+            extend: {
+              opacity: ['disabled'],
+              cursor: ['disabled'],
+              backgroundColor: ['active', 'disabled'],
+              textColor: ['active', 'disabled'],
+            },
+          },
+        }
+      });
+      </script>
+
+      <!-- Utilities and Components -->
+      <script defer src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/3.13.3/cdn.min.js"></script>
+      <script defer src="https://cdnjs.cloudflare.com/ajax/libs/apexcharts/3.45.1/apexcharts.min.js"></script>
+      
+      <!-- Optimized Font Loading -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      
+      <!-- Icons -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" 
+            integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+      <!-- Dynamic Meta Tags -->
+      <meta name="description" content="">
+      <meta name="keywords" content="">
+      <meta name="robots" content="">
+      <meta name="google-site-verification" content="">
+      <meta name="baidu-verification" content="">
+      <meta name="yandex-verification" content="">
+      <meta name="bing-verification" content="">
+      <meta property="og:title" content="">
+      <meta property="og:description" content="">
+      <meta property="og:image" content="">
+      <meta property="og:type" content="website">
+      <meta property="og:locale" content="en_US">
+      <meta property="og:site_name" content="Palestine Hemophilia Community">
+      <meta name="twitter:card" content="summary_large_image">
+      <meta name="twitter:title" content="">
+      <meta name="twitter:description" content="">
+      <meta name="twitter:image" content="">
+    
+      
+      <!-- Font Links -->
+     
+      <link rel="icon" type="image/x-icon" href="">
+
+      <style>
+        h1, h2, h3, h4, h5, h6 {
+          font-family: Roboto, sans-serif, Inter, system-ui, sans-serif;
+        }
+        body {
+          font-family: Open Sans, sans-serif, Inter, system-ui, sans-serif;
+        }
+      </style>
+   </head>
+   <body class="antialiased text-gray-800 min-h-screen flex flex-col">
+      <!-- Skip to main content link for accessibility -->
+      <a href="#main-content" 
+         class="sr-only focus:not-sr-only focus:absolute focus:top-0 focus:left-0 focus:z-50 focus:p-4 focus:bg-white focus:text-black">
+         Skip to main content
+      </a>
+
+      <!-- Main content area -->
+      <main id="main-content" class="flex-1 relative h-full">
+        <div id="RolloutPageContent"><element id="6ac0499f-d8d4-4cb8-a315-becf81bc4d5c" data-section-id="6ac0499f-d8d4-4cb8-a315-becf81bc4d5c">
+
+
+<div id="root">
+  <header id="header" class="bg-white shadow-md">
+    <nav class="container mx-auto px-4 py-3">
+      <div class="flex justify-between items-center">
+        <!-- Logo -->
+        <div class="flex items-center">
+            <img src="/ststic/images/logo 1.png" alt="Logo" class="h-12 w-auto">
+            <span class="ml-2 text-xl font-bold text-red-600">Palestine Hemophilia Community</span>
+        </div>
+        
+        <!-- Desktop Navigation -->
+        <ul class="hidden md:flex space-x-6">
+          <li><a href="#hero" class="text-gray-800 hover:text-red-600 transition-colors">Home</a></li>
+          <li><a href="#about" class="text-gray-800 hover:text-red-600 transition-colors">About Us</a></li>
+          <li><a href="#what-is-hemophilia" class="text-gray-800 hover:text-red-600 transition-colors scroll-link">Hemophilia</a></li>
+
+
+        <!-- External Pages -->
+          <li><a href="/ststic/templates/patients.html" class="text-gray-800 hover:text-red-600 transition-colors">Patient Stories</a></li>
+          <li><a href="/ststic/templates/resources.html" class="text-gray-800 hover:text-red-600 transition-colors">Resources</a></li>
+          <li><a href="/ststic/templates/events.html" class="text-gray-800 hover:text-red-600 transition-colors">Events</a></li>
+          <li><a href="/ststic/templates/support.html" class="text-gray-800 hover:text-red-600 transition-colors">Support</a></li>
+
+        <!-- Internal Page Sections -->
+          <li><a href="#contact" class="text-gray-800 hover:text-red-600 transition-colors">Contact</a></li>
+        </ul>
+
+        <!-- Mobile menu button -->
+        <button 
+          type="button" 
+          class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-red-600 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-red-500"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          id="mobile-menu-button"
+        >
+          <span class="sr-only">Open main menu</span>
+          <!-- Heroicon name: menu -->
+          <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <!-- Heroicon name: x -->
+          <svg class="hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile menu, show/hide based on menu state -->
+      <div class="hidden md:hidden" id="mobile-menu">
+        <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+          <a href="#hero" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:text-red-600 hover:bg-gray-50">Home</a>
+          <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:text-red-600 hover:bg-gray-50">About Us</a>
+          <a href="#what-is-hemophilia" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:text-red-600 hover:bg-gray-50">Hemophilia</a>
+          <a href="#resources" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:text-red-600 hover:bg-gray-50">Resources</a>
+          <a href="#events" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:text-red-600 hover:bg-gray-50">Events</a>
+          <a href="#patient-stories" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:text-red-600 hover:bg-gray-50">Patient Stories</a>
+          <a href="#support" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:text-red-600 hover:bg-gray-50">Support</a>
+          <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:text-red-600 hover:bg-gray-50">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = mobileMenuButton.querySelector('svg:nth-child(2)');
+        const closeIcon = mobileMenuButton.querySelector('svg:nth-child(3)');
+        
+        mobileMenuButton.addEventListener('click', function() {
+          const expanded = mobileMenuButton.getAttribute('aria-expanded') === 'true';
+          mobileMenuButton.setAttribute('aria-expanded', !expanded);
+          mobileMenu.classList.toggle('hidden');
+          
+          if (expanded) {
+            menuIcon.classList.remove('hidden');
+            closeIcon.classList.add('hidden');
+          } else {
+            menuIcon.classList.add('hidden');
+            closeIcon.classList.remove('hidden');
+          }
+        });
+      });
+    </script>
+  </header>
+</div>
+
+</element><element id="c1a6ae8d-7ac2-404a-9336-73d5ccd6cd21" data-section-id="c1a6ae8d-7ac2-404a-9336-73d5ccd6cd21">
+
+
+<div id="root">
+  <section id="hero" class="relative bg-gradient-to-r from-red-600 to-red-700 text-white overflow-hidden">
+    <!-- Background Pattern -->
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute inset-0 bg-pattern"></div>
+    </div>
+    
+    <!-- Blood Cell Animation (Stylized circles) -->
+    <div class="absolute inset-0 overflow-hidden pointer-events-none">
+      <div class="blood-cell absolute h-24 w-24 rounded-full bg-white opacity-10 animate-float" style="top: 10%; left: 15%;"></div>
+      <div class="blood-cell absolute h-16 w-16 rounded-full bg-white opacity-10 animate-float-delay" style="top: 60%; left: 80%;"></div>
+      <div class="blood-cell absolute h-20 w-20 rounded-full bg-white opacity-10 animate-float-slow" style="top: 30%; left: 60%;"></div>
+      <div class="blood-cell absolute h-12 w-12 rounded-full bg-white opacity-10 animate-float" style="top: 70%; left: 25%;"></div>
+    </div>
+
+    <section id="hero" class="relative bg-gradient-to-r from-red-600 to-red-700 text-white overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+          <div class="absolute inset-0 bg-pattern"></div>
+        </div>
+      
+        <!-- Blood Cell Animation (Stylized circles) -->
+        <div class="absolute inset-0 overflow-hidden pointer-events-none">
+          <div class="blood-cell absolute h-24 w-24 rounded-full bg-white opacity-10 animate-float" style="top: 10%; left: 15%;"></div>
+          <div class="blood-cell absolute h-16 w-16 rounded-full bg-white opacity-10 animate-float-delay" style="top: 60%; left: 80%;"></div>
+          <div class="blood-cell absolute h-20 w-20 rounded-full bg-white opacity-10 animate-float-slow" style="top: 30%; left: 60%;"></div>
+          <div class="blood-cell absolute h-12 w-12 rounded-full bg-white opacity-10 animate-float" style="top: 70%; left: 25%;"></div>
+        </div>
+      
+        <div class="container mx-auto px-4 py-20 md:py-28 lg:py-32 min-h-[600px] relative z-10">
+          <div class="flex flex-col md:flex-row items-center md:items-start justify-between">
+            
+            <!-- Hero Content -->
+            <div class="w-full md:w-1/2 text-center md:text-left mb-10 md:mb-0">
+              <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                Supporting Hemophilia Patients in Palestine
+              </h1>
+              <p class="text-xl md:text-2xl mb-8 opacity-90">
+                Raising awareness, providing support, and improving quality of life for people living with bleeding disorders.
+              </p>
+              <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                <a href="#support" class="inline-block px-8 py-4 bg-white text-red-600 font-bold rounded-lg shadow-lg hover:bg-gray-100 transition duration-300 transform hover:-translate-y-1">
+                  Support Us
+                </a>
+                <a href="#what-is-hemophilia" class="inline-block px-8 py-4 bg-transparent border-2 border-white font-bold rounded-lg hover:bg-white hover:bg-opacity-10 transition duration-300">
+                  Learn More
+                </a>
+              </div>
+            </div>
+      
+            <!-- Hero Image/Visualization -->
+            <div class="w-full md:w-1/2 flex justify-center md:justify-end shrink-0">
+              <div class="relative w-64 h-64 md:w-80 md:h-80 bg-white rounded-full border-4 border-white shadow-xl flex items-center justify-center overflow-hidden">
+                
+                <!-- Image inside the circle -->
+                <img src="/ststic/images/logo 1.png" alt="Hero Image" 
+                     class="absolute inset-0 w-full h-full object-cover rounded-full">
+      
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <div class="text-center">
+                    <div class="text-red-600 font-bold text-lg"></div>
+                    <div class="text-red-600 font-bold text-lg"></div>
+                    <div class="text-red-600 font-bold text-lg"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+      
+          </div>
+        </div>
+      
+        <!-- Key Facts-->
+        <div class="container mx-auto mt-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white bg-opacity-10 rounded-lg p-6 backdrop-blur-sm border border-white border-opacity-20 transform transition duration-300 hover:scale-105">
+        <div class="font-bold text-3xl mb-2">1 in 10,000</div>
+             <p>People are affected by Hemophilia worldwide</p>
+        </div>
+        <div class="bg-white bg-opacity-10 rounded-lg p-6 backdrop-blur-sm border border-white border-opacity-20 transform transition duration-300 hover:scale-105">
+        <div class="font-bold text-3xl mb-2">75%</div>
+            <p>Of people with bleeding disorders lack proper treatment</p>
+        </div>
+        <div class="bg-white bg-opacity-10 rounded-lg p-6 backdrop-blur-sm border border-white border-opacity-20 transform transition duration-300 hover:scale-105">
+            <div class="font-bold text-3xl mb-2">365 Days</div>
+                <p>We work to support patients and their families</p>
+            </div>
+        </div>
+      
+        <!-- Wave Divider (Keeps original wave design) -->
+        <div class="absolute bottom-[-2.3rem] left-0 right-0">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" class="w-full h-auto">
+            <path fill="#ffffff" fill-opacity="1" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
+          </svg>
+        </div>
+    </section>
+      
+
+  <!-- Animation Styles -->
+  <style>
+    @keyframes float {
+      0% { transform: translateY(0) rotate(0); }
+      50% { transform: translateY(-20px) rotate(5deg); }
+      100% { transform: translateY(0) rotate(0); }
+    }
+    
+    @keyframes float-delay {
+      0% { transform: translateY(0) rotate(0); }
+      50% { transform: translateY(-15px) rotate(-5deg); }
+      100% { transform: translateY(0) rotate(0); }
+    }
+    
+    @keyframes float-slow {
+      0% { transform: translateY(0) rotate(0); }
+      50% { transform: translateY(-25px) rotate(8deg); }
+      100% { transform: translateY(0) rotate(0); }
+    }
+    
+    .animate-float {
+      animation: float 8s ease-in-out infinite;
+    }
+    
+    .animate-float-delay {
+      animation: float-delay 12s ease-in-out infinite;
+    }
+    
+    .animate-float-slow {
+      animation: float-slow 15s ease-in-out infinite;
+    }
+  </style>
+</div>
+
+</element><element id="5bb9b707-4301-4dba-8a62-6179a3383996" data-section-id="5bb9b707-4301-4dba-8a62-6179a3383996">
+
+
+<div id="root">
+  <section id="about" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">About Palestine Hemophilia Community</h2>
+        <div class="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto">Dedicated to supporting individuals with bleeding disorders in Palestine through awareness, education, and advocacy.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div class="order-2 md:order-1">
+          <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6">Our Mission</h3>
+          <p class="text-gray-600 mb-6">The Palestine Hemophilia Community is committed to improving the quality of life for people with hemophilia and other bleeding disorders in Palestine. We work tirelessly to ensure every patient has access to proper diagnosis, treatment, and support.</p>
+          
+          <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6">Our Vision</h3>
+          <p class="text-gray-600 mb-6">We envision a future where every person with a bleeding disorder in Palestine lives a healthy, active life without limitations, supported by comprehensive care, understanding, and community solidarity.</p>
+          
+          <div class="flex flex-wrap gap-4 mt-8">
+            <div class="flex items-center">
+              <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+              </div>
+              <span class="ml-3 text-gray-700 font-medium">Patient Support</span>
+            </div>
+            <div class="flex items-center">
+              <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                </svg>
+              </div>
+              <span class="ml-3 text-gray-700 font-medium">Medical Education</span>
+            </div>
+            <div class="flex items-center">
+              <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" />
+                </svg>
+              </div>
+              <span class="ml-3 text-gray-700 font-medium">Awareness Campaigns</span>
+            </div>
+            <div class="flex items-center">
+              <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                </svg>
+              </div>
+              <span class="ml-3 text-gray-700 font-medium">Community Building</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-1 md:order-2 flex flex-col items-center gap-6">
+  
+            <div class="relative">
+              <!-- First Circle -->
+              <div class="w-30 h-30 md:w-60 md:h-60 rounded-full overflow-hidden bg-white relative flex items-center justify-center shadow-xl">
+                <img src="/ststic/images/plaestine avnir.png"alt="First Image"
+                     class="absolute inset-0 w-full h-full object-cover rounded-full">
+              </div>
+              
+              <!-- Decorative elements -->
+              <div class="absolute -top-4 -left-4 w-24 h-24 bg-red-100 rounded-full -z-10"></div>
+              <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-red-50 rounded-full -z-10"></div>
+            </div>
+          
+            <div class="relative">
+              <!-- Second Circle -->
+              <div class="w-30 h-30 md:w-60 md:h-60 rounded-full overflow-hidden bg-white relative flex items-center justify-center shadow-xl">
+                <img src="/ststic/images/logo 1.png" alt="Second Image"
+                     class="absolute inset-0 w-full h-full object-cover rounded-full">
+              </div>
+              
+              <!-- Decorative elements -->
+              <div class="absolute -top-4 -left-4 w-24 h-24 bg-red-100 rounded-full -z-10"></div>
+              <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-red-50 rounded-full -z-10"></div>
+            </div>
+          
+          </div>
+          
+    </div>
+
+      <!-- Key achievements -->
+      <div class="mt-20">
+        <h3 class="text-2xl md:text-3xl font-bold text-center text-gray-800 mb-12">Our Impact</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="bg-gray-50 rounded-lg p-8 text-center hover:shadow-lg transition-shadow duration-300">
+            <div class="text-red-600 text-4xl font-bold mb-2">500+</div>
+            <p class="text-gray-700">Patients Supported</p>
+          </div>
+          <div class="bg-gray-50 rounded-lg p-8 text-center hover:shadow-lg transition-shadow duration-300">
+            <div class="text-red-600 text-4xl font-bold mb-2">20+</div>
+            <p class="text-gray-700">Educational Programs</p>
+          </div>
+          <div class="bg-gray-50 rounded-lg p-8 text-center hover:shadow-lg transition-shadow duration-300">
+            <div class="text-red-600 text-4xl font-bold mb-2">15</div>
+            <p class="text-gray-700">Years of Service</p>
+          </div>
+          <div class="bg-gray-50 rounded-lg p-8 text-center hover:shadow-lg transition-shadow duration-300">
+            <div class="text-red-600 text-4xl font-bold mb-2">30+</div>
+            <p class="text-gray-700">Healthcare Partnerships</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+</element><element id="065e78f3-fbb7-43ac-8985-38707ac27a9a" data-section-id="065e78f3-fbb7-43ac-8985-38707ac27a9a">
+
+
+<div id="root">
+  <section id="what-is-hemophilia" class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Understanding Hemophilia</h2>
+        <div class="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto">A rare bleeding disorder that affects the blood's ability to clot properly, leading to prolonged bleeding and potential complications.</p>
+      </div>
+
+      <!-- Main explanation card -->
+      <div class="bg-white rounded-xl shadow-lg p-6 md:p-10 mb-16">
+        <div class="relative w-full md:w-3/4 mx-auto perspective"> </div>
+        <div id="flip-card" class="relative w-full h-full transition-transform duration-500 transform preserve-3d"> </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+        
+          <div>
+            <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6">What is Hemophilia?</h3>
+            <p class="text-gray-600 mb-4">Hemophilia is a rare genetic bleeding disorder where the blood doesn't clot properly due to a lack of blood-clotting proteins (clotting factors). This results in people bleeding for a longer time after an injury, and they may also experience internal bleeding, particularly in the knees, ankles, and elbows.</p>
+            <p class="text-gray-600 mb-6">The condition is usually inherited and primarily affects males, although females can be carriers and may experience mild symptoms.</p>
+            
+            <div class="flex items-center mb-4">
+              <div class="w-10 h-10 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <span class="ml-3 text-gray-700">The severity depends on the amount of clotting factor in the blood</span>
+            </div>
+            
+            <div class="flex items-center">
+              <div class="w-10 h-10 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                </svg>
+              </div>
+              <span class="ml-3 text-gray-700">Early diagnosis and proper treatment are essential</span>
+            </div>
+          </div>
+          
+          <!-- Visualization of blood cells -->
+          <div class="relative h-64 md:h-80 rounded-xl overflow-hidden bg-red-50 flex items-center justify-center">
+            <!-- Blood cell visualization -->
+            <div class="relative w-full h-full">
+              <!-- Red blood cells -->
+              <div class="absolute w-16 h-16 md:w-20 md:h-20 bg-red-200 rounded-full top-1/4 left-1/4 transform -translate-x-1/2 -translate-y-1/2 border-4 border-red-300 animate-pulse"></div>
+              <div class="absolute w-12 h-12 md:w-16 md:h-16 bg-red-200 rounded-full top-2/3 left-1/3 transform -translate-x-1/2 -translate-y-1/2 border-4 border-red-300 animate-pulse delay-300"></div>
+              <div class="absolute w-14 h-14 md:w-18 md:h-18 bg-red-200 rounded-full top-1/2 left-2/3 transform -translate-x-1/2 -translate-y-1/2 border-4 border-red-300 animate-pulse delay-150"></div>
+              
+              <!-- Visualization of clotting process -->
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="w-3/4 h-3/4 border-2 border-dashed border-red-400 rounded-full flex items-center justify-center">
+                  <div class="text-center bg-white bg-opacity-80 p-4 rounded-lg">
+                    <p class="font-semibold text-red-600">Blood Clotting</p>
+                    <p class="text-sm text-gray-600">Limited in hemophilia patients</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+
+      <!-- Types of Hemophilia -->
+      <div class="mb-16">
+        <h3 class="text-2xl md:text-3xl font-bold text-center text-gray-800 mb-8">Types of Hemophilia</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow duration-300 border-t-4 border-red-600">
+            <h4 class="text-xl font-bold text-gray-800 mb-4">Hemophilia A</h4>
+            <p class="text-gray-600 mb-4">The most common type, caused by a deficiency in clotting factor VIII.</p>
+            <ul class="space-y-2 text-gray-600">
+              <li class="flex items-start">
+                <svg class="h-5 w-5 text-red-500 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                Affects 1 in 5,000 male births
+              </li>
+              <li class="flex items-start">
+                <svg class="h-5 w-5 text-red-500 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                Also called Classic Hemophilia
+              </li>
+              <li class="flex items-start">
+                <svg class="h-5 w-5 text-red-500 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                Accounts for 80-85% of cases
+              </li>
+            </ul>
+          </div>
+          
+          <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow duration-300 border-t-4 border-red-600">
+            <h4 class="text-xl font-bold text-gray-800 mb-4">Hemophilia B</h4>
+            <p class="text-gray-600 mb-4">Caused by a deficiency in clotting factor IX.</p>
+            <ul class="space-y-2 text-gray-600">
+              <li class="flex items-start">
+                <svg class="h-5 w-5 text-red-500 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                Affects 1 in 30,000 male births
+              </li>
+              <li class="flex items-start">
+                <svg class="h-5 w-5 text-red-500 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                Also called Christmas Disease
+              </li>
+              <li class="flex items-start">
+                <svg class="h-5 w-5 text-red-500 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                Accounts for 15-20% of cases
+              </li>
+            </ul>
+          </div>
+          
+          <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow duration-300 border-t-4 border-red-600">
+            <h4 class="text-xl font-bold text-gray-800 mb-4">Hemophilia C</h4>
+            <p class="text-gray-600 mb-4">A milder form caused by factor XI deficiency.</p>
+            <ul class="space-y-2 text-gray-600">
+              <li class="flex items-start">
+                <svg class="h-5 w-5 text-red-500 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                Affects both males and females
+              </li>
+              <li class="flex items-start">
+                <svg class="h-5 w-5 text-red-500 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                Most common in Ashkenazi Jews
+              </li>
+              <li class="flex items-start">
+                <svg class="h-5 w-5 text-red-500 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                Rarer than types A and B
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Symptoms and Treatment -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Symptoms -->
+        <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+          <div class="flex items-center mb-6">
+            <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+              </svg>
+            </div>
+            <h3 class="ml-4 text-2xl font-bold text-gray-800">Common Symptoms</h3>
+          </div>
+          
+          <ul class="space-y-4">
+            <li class="flex items-start">
+              <svg class="h-5 w-5 text-red-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+              <div>
+                <span class="font-medium text-gray-700">Excessive bleeding</span>
+                <p class="text-gray-600 text-sm">Bleeding for longer periods after injuries or surgery</p>
+              </div>
+            </li>
+            <li class="flex items-start">
+              <svg class="h-5 w-5 text-red-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+              <div>
+                <span class="font-medium text-gray-700">Large bruises</span>
+                <p class="text-gray-600 text-sm">Bruises can be deep and painful</p>
+              </div>
+            </li>
+            <li class="flex items-start">
+              <svg class="h-5 w-5 text-red-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+              <div>
+                <span class="font-medium text-gray-700">Joint pain and swelling</span>
+                <p class="text-gray-600 text-sm">Especially in knees, elbows, and ankles</p>
+              </div>
+            </li>
+            <li class="flex items-start">
+              <svg class="h-5 w-5 text-red-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+              <div>
+                <span class="font-medium text-gray-700">Blood in urine or stool</span>
+                <p class="text-gray-600 text-sm">Can indicate internal bleeding</p>
+              </div>
+            </li>
+            <li class="flex items-start">
+              <svg class="h-5 w-5 text-red-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+              <div>
+                <span class="font-medium text-gray-700">Unexplained nosebleeds</span>
+                <p class="text-gray-600 text-sm">Frequent and difficult to stop</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Treatment -->
+        <div class="bg-white rounded-xl shadow-md p-6 md:p-8">
+          <div class="flex items-center mb-6">
+            <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+              </svg>
+            </div>
+            <h3 class="ml-4 text-2xl font-bold text-gray-800">Treatment Options</h3>
+          </div>
+          
+          <ul class="space-y-4">
+            <li class="flex items-start">
+              <svg class="h-5 w-5 text-red-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+              <div>
+                <span class="font-medium text-gray-700">Clotting factor replacement therapy</span>
+                <p class="text-gray-600 text-sm">Infusions to replace missing clotting factors</p>
+              </div>
+            </li>
+            <li class="flex items-start">
+              <svg class="h-5 w-5 text-red-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+              <div>
+                <span class="font-medium text-gray-700">Desmopressin (DDAVP)</span>
+                <p class="text-gray-600 text-sm">Synthetic hormone that can boost factor VIII levels</p>
+              </div>
+            </li>
+            <li class="flex items-start">
+              <svg class="h-5 w-5 text-red-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+              <div>
+                <span class="font-medium text-gray-700">Prophylactic treatment</span>
+                <p class="text-gray-600 text-sm">Regular infusions to prevent bleeding episodes</p>
+              </div>
+            </li>
+            <li class="flex items-start">
+              <svg class="h-5 w-5 text-red-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+              <div>
+                <span class="font-medium text-gray-700">Physical therapy</span>
+                <p class="text-gray-600 text-sm">Exercises to strengthen muscles around joints</p>
+              </div>
+            </li>
+            <li class="flex items-start">
+              <svg class="h-5 w-5 text-red-500 mr-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+              <div>
+                <span class="font-medium text-gray-700">Gene therapy</span>
+                <p class="text-gray-600 text-sm">Emerging approach to potentially cure hemophilia</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Call to action -->
+      <div class="mt-16 text-center">
+        <p class="text-lg text-gray-600 mb-6">Learn more about effective treatments and prevention strategies for hemophilia by clicking below.</p>
+        <a href="/ststic/templates/hemophilia.html" class="inline-block px-8 py-4 bg-red-600 text-white font-bold rounded-lg shadow-lg hover:bg-red-700 transition duration-300 transform hover:-translate-y-1">Hemophilia Care & Prevention</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+  <!-- Javascript for tab interaction -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const tabs = document.querySelectorAll('.tab-btn');
+      const contents = document.querySelectorAll('.tab-content');
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          // Remove active classes
+          tabs.forEach(t => {
+            t.classList.remove('bg-red-600', 'text-white');
+            t.classList.add('bg-gray-200', 'text-gray-700');
+          });
+          
+          // Add active class to clicked tab
+          tab.classList.remove('bg-gray-200', 'text-gray-700');
+          tab.classList.add('bg-red-600', 'text-white');
+          
+          // Hide all content
+          contents.forEach(content => {
+            content.classList.add('hidden');
+          });
+          
+          // Show corresponding content
+          const contentId = tab.id.replace('-tab', '-content');
+          document.getElementById(contentId).classList.remove('hidden');
+        });
+      });
+    });
+  </script>
+</div>
+
+</element><element id="6fb48fba-edea-4f26-ba85-a850e15dcbd2" data-section-id="6fb48fba-edea-4f26-ba85-a850e15dcbd2">
+
+<div id="root">
+  <section id="resources" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Resources</h2>
+        <div class="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto">Access educational materials, guides, and resources for hemophilia patients, families, and healthcare providers.</p>
+      </div>
+
+      <!-- Resource Categories -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+        <div class="bg-gray-50 rounded-xl p-8 text-center hover:shadow-lg transition-shadow duration-300">
+          <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6">
+            <svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-800 mb-3">Educational Materials</h3>
+          <p class="text-gray-600 mb-6">Brochures, fact sheets, and guides about hemophilia diagnosis, treatment, and management.</p>
+          <a href="#educational" class="inline-block text-red-600 hover:text-red-800 font-medium transition-colors">
+            View Resources
+            <svg class="w-4 h-4 inline-block ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+            </svg>
+          </a>
+        </div>
+
+        <div class="bg-gray-50 rounded-xl p-8 text-center hover:shadow-lg transition-shadow duration-300">
+          <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6">
+            <svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-800 mb-3">Medical Resources</h3>
+          <p class="text-gray-600 mb-6">Information for healthcare providers, treatment guidelines, and clinical research updates.</p>
+          <a href="#medical" class="inline-block text-red-600 hover:text-red-800 font-medium transition-colors">
+            View Resources
+            <svg class="w-4 h-4 inline-block ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+            </svg>
+          </a>
+        </div>
+
+        <div class="bg-gray-50 rounded-xl p-8 text-center hover:shadow-lg transition-shadow duration-300">
+          <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6">
+            <svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-800 mb-3">Support Resources</h3>
+          <p class="text-gray-600 mb-6">Information on support groups, financial assistance, and community services for patients and families.</p>
+          <a href="#support" class="inline-block text-red-600 hover:text-red-800 font-medium transition-colors">
+            View Resources
+            <svg class="w-4 h-4 inline-block ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+       <!-- More Resources Button -->
+       <div class="text-center mt-8">
+        <a href="#more-resources" class="bg-red-600 text-white px-6 py-3 rounded-lg text-lg font-medium shadow-md hover:bg-red-700 transition-colors">
+          More Resources
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+
+</element><element id="123af131-b805-4dc3-accf-ba9ea990bf4c" data-section-id="123af131-b805-4dc3-accf-ba9ea990bf4c">
+
+<div id="root">
+  <section id="events" class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Events & Activities</h2>
+        <div class="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto">Join us for educational workshops, awareness campaigns, and community gatherings to support hemophilia patients in Palestine.</p>
+      </div>
+
+      <!-- Featured Event -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden mb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-2">
+          <!-- Left Side: Event Details -->
+          <div class="p-6 md:p-10 flex flex-col justify-center">
+            <div class="inline-flex items-center mb-4">
+              <span class="px-3 py-1 text-xs font-semibold text-red-700 bg-red-100 rounded-full">Featured Event</span>
+            </div>
+            <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-4">World Hemophilia Day Awareness Campaign</h3>
+            <p class="text-gray-600 mb-6">Join us for a series of events across Palestine to mark World Hemophilia Day. Activities include medical workshops, patient support sessions, and a community walk to raise awareness about bleeding disorders.</p>
+            
+            <div class="flex flex-wrap items-center gap-4 mb-6">
+              <div class="flex items-center">
+                <svg class="w-5 h-5 text-red-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                </svg>
+                <span class="text-gray-700">April 17, 2025</span>
+              </div>
+              
+              <div class="flex items-center">
+                <svg class="w-5 h-5 text-red-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <span class="text-gray-700">--- AM - --- PM</span>
+              </div>
+              
+              <div class="flex items-center">
+                <svg class="w-5 h-5 text-red-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+                <span class="text-gray-700">Multiple locations across Palestine</span>
+              </div>
+            </div>
+            
+            <div class="flex flex-wrap gap-3 mb-8">
+              <span class="px-3 py-1 text-xs font-medium text-gray-700 bg-gray-100 rounded-full">Education</span>
+              <span class="px-3 py-1 text-xs font-medium text-gray-700 bg-gray-100 rounded-full">Awareness</span>
+              <span class="px-3 py-1 text-xs font-medium text-gray-700 bg-gray-100 rounded-full">Community Support</span>
+            </div>
+            
+            <a href="#register" class="inline-flex items-center px-6 py-3 bg-red-600 text-white font-medium rounded-lg hover:bg-red-700 transition duration-300 self-start">
+              Register Now
+              <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+              </svg>
+            </a>
+          </div>
+          
+          <!-- Right Side: Image Section -->
+          <div class="bg-red-50 flex items-center justify-center p-10">
+            <div class="relative w-full max-w-md md:max-w-lg aspect-[12/8] bg-red-100 rounded-lg overflow-hidden flex items-center justify-center">
+                <!-- Image -->
+              <img src="/ststic/images/hemophlia day.png" alt="World Hemophilia Day" class="absolute inset-0 w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Upcoming Events -->
+      <div class="mb-16">
+        <div class="flex items-center justify-between mb-8">
+          <h3 class="text-2xl font-bold text-gray-800">Upcoming Events</h3>
+          <div class="flex space-x-2">
+            <button class="event-nav-prev p-2 rounded-full bg-white border border-gray-300 text-gray-600 hover:bg-gray-100 transition-colors">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+              </svg>
+            </button>
+            <button class="event-nav-next p-2 rounded-full bg-white border border-gray-300 text-gray-600 hover:bg-gray-100 transition-colors">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 event-carousel">
+          <!-- Event Card 1 -->
+          <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+            <div class="h-48 bg-red-100 relative">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="w-20 h-20 rounded-full bg-red-200 flex items-center justify-center">
+                  <svg class="w-10 h-10 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path>
+                  </svg>
+                </div>
+              </div>
+              <div class="absolute top-4 left-4 px-3 py-1 bg-white rounded-full text-sm font-medium text-red-600">
+                May 15, 2023
+              </div>
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-bold text-gray-800 mb-2">Hemophilia Management Workshop</h4>
+              <p class="text-gray-600 mb-4">Educational workshop for patients and families on effective hemophilia management strategies.</p>
+              
+              <div class="flex items-center text-sm text-gray-500 mb-4">
+                <svg class="w-4 h-4 mr-1 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <span>2:00 PM - 5:00 PM</span>
+              </div>
+              
+              <div class="flex items-center text-sm text-gray-500 mb-6">
+                <svg class="w-4 h-4 mr-1 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+                <span>Gaza City Medical Center</span>
+              </div>
+              
+              <a href="#" class="inline-block px-4 py-2 bg-red-600 text-white text-sm font-medium rounded-lg hover:bg-red-700 transition duration-300">
+                Register
+              </a>
+            </div>
+          </div>
+
+          <!-- Event Card 2 -->
+          <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+            <div class="h-48 bg-red-100 relative">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="w-20 h-20 rounded-full bg-red-200 flex items-center justify-center">
+                  <svg class="w-10 h-10 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                  </svg>
+                </div>
+              </div>
+              <div class="absolute top-4 left-4 px-3 py-1 bg-white rounded-full text-sm font-medium text-red-600">
+                June 5, 2023
+              </div>
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-bold text-gray-800 mb-2">Family Support Group Meeting</h4>
+              <p class="text-gray-600 mb-4">Monthly meeting for families affected by hemophilia to share experiences and support.</p>
+              
+              <div class="flex items-center text-sm text-gray-500 mb-4">
+                <svg class="w-4 h-4 mr-1 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <span>6:30 PM - 8:30 PM</span>
+              </div>
+              
+              <div class="flex items-center text-sm text-gray-500 mb-6">
+                <svg class="w-4 h-4 mr-1 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+                <span>Ramallah Community Center</span>
+              </div>
+              
+              <a href="#" class="inline-block px-4 py-2 bg-red-600 text-white text-sm font-medium rounded-lg hover:bg-red-700 transition duration-300">
+                Register
+              </a>
+            </div>
+          </div>
+
+          <!-- Event Card 3 -->
+          <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+            <div class="h-48 bg-red-100 relative">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <div class="w-20 h-20 rounded-full bg-red-200 flex items-center justify-center">
+                  <svg class="w-10 h-10 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"></path>
+                  </svg>
+                </div>
+              </div>
+              <div class="absolute top-4 left-4 px-3 py-1 bg-white rounded-full text-sm font-medium text-red-600">
+                June 20, 2023
+              </div>
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-bold text-gray-800 mb-2">Healthcare Provider Training</h4>
+              <p class="text-gray-600 mb-4">Training session for healthcare providers on latest hemophilia treatment protocols.</p>
+              
+              <div class="flex items-center text-sm text-gray-500 mb-4">
+                <svg class="w-4 h-4 mr-1 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <span>9:00 AM - 3:00 PM</span>
+              </div>
+              
+              <div class="flex items-center text-sm text-gray-500 mb-6">
+                <svg class="w-4 h-4 mr-1 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+                <span>Bethlehem University Medical School</span>
+              </div>
+              
+              <a href="#" class="inline-block px-4 py-2 bg-red-600 text-white text-sm font-medium rounded-lg hover:bg-red-700 transition duration-300">
+                Register
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- "Explore More" Button -->
+  <div class="text-center mt-8">
+    <a href="/ststic/templates/events.html" class="inline-block px-6 py-3 bg-red-600 text-white font-medium rounded-lg hover:bg-red-700 transition duration-300">
+      Explore More
+    </a>
+  </div>
+</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+</element><element id="67790eec-0742-4ebf-9bba-cb9e0553b6f8" data-section-id="67790eec-0742-4ebf-9bba-cb9e0553b6f8">
+
+<div id="root">
+  <section id="support" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Support & Donate</h2>
+        <div class="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto">Your support helps us improve the lives of people with hemophilia in Palestine through education, advocacy, and assistance programs.</p>
+      </div>
+
+      <!-- Impact Statistics -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+        <div class="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+          <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold text-gray-800 mb-2">500+</h3>
+          <p class="text-gray-600">Patients Supported</p>
+        </div>
+        
+        <div class="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+          <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold text-gray-800 mb-2">1,200+</h3>
+          <p class="text-gray-600">Treatment Sessions Provided</p>
+        </div>
+        
+        <div class="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+          <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold text-gray-800 mb-2">25+</h3>
+          <p class="text-gray-600">Educational Workshops</p>
+        </div>
+        
+        <div class="bg-gray-50 rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300">
+          <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold text-gray-800 mb-2">15+</h3>
+          <p class="text-gray-600">Medical Centers Partnered</p>
+        </div>
+      </div>
+
+      <!-- How We Use Donations -->
+      <div class="mb-16">
+        <h3 class="text-2xl md:text-3xl font-bold text-center text-gray-800 mb-8">How Your Support Helps</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 border-t-4 border-red-600">
+            <div class="p-6">
+              <div class="w-14 h-14 rounded-full bg-red-100 flex items-center justify-center mb-4">
+                <svg class="w-7 h-7 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path>
+                </svg>
+              </div>
+              <h4 class="text-xl font-bold text-gray-800 mb-3">Medical Support</h4>
+              <p class="text-gray-600 mb-4">Your donations help provide factor concentrates, medical supplies, and emergency treatment assistance to hemophilia patients across Palestine.</p>
+              <div class="w-full bg-gray-200 rounded-full h-2 mb-1">
+                <div class="bg-red-600 h-2 rounded-full" style="width: 75%"></div>
+              </div>
+              <p class="text-sm text-gray-500">75% of funds allocated</p>
+            </div>
+          </div>
+          
+          <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 border-t-4 border-red-600">
+            <div class="p-6">
+              <div class="w-14 h-14 rounded-full bg-red-100 flex items-center justify-center mb-4">
+                <svg class="w-7 h-7 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                </svg>
+              </div>
+              <h4 class="text-xl font-bold text-gray-800 mb-3">Education & Awareness</h4>
+              <p class="text-gray-600 mb-4">We develop educational materials, conduct workshops, and run awareness campaigns to improve understanding of hemophilia.</p>
+              <div class="w-full bg-gray-200 rounded-full h-2 mb-1">
+                <div class="bg-red-600 h-2 rounded-full" style="width: 15%"></div>
+              </div>
+              <p class="text-sm text-gray-500">15% of funds allocated</p>
+            </div>
+          </div>
+          
+          <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 border-t-4 border-red-600">
+            <div class="p-6">
+              <div class="w-14 h-14 rounded-full bg-red-100 flex items-center justify-center mb-4">
+                <svg class="w-7 h-7 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+              </div>
+              <h4 class="text-xl font-bold text-gray-800 mb-3">Community Building</h4>
+              <p class="text-gray-600 mb-4">We organize support groups, social events, and peer mentoring programs to build a strong community for patients and families.</p>
+              <div class="w-full bg-gray-200 rounded-full h-2 mb-1">
+                <div class="bg-red-600 h-2 rounded-full" style="width: 10%"></div>
+              </div>
+              <p class="text-sm text-gray-500">10% of funds allocated</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ways to Support -->
+      <div class="mb-16">
+        <h3 class="text-2xl md:text-3xl font-bold text-center text-gray-800 mb-8">Ways to Support Our Cause</h3>
+        
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <!-- Financial Support -->
+          <div class="bg-gray-50 rounded-xl overflow-hidden">
+            <div class="p-6 md:p-8">
+              <div class="flex items-center mb-6">
+                <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0">
+                  <svg class="h-6 w-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                  </svg>
+                </div>
+                <h4 class="ml-4 text-xl font-bold text-gray-800">Financial Support</h4>
+              </div>
+              
+              <p class="text-gray-600 mb-6">Your financial contributions directly support our programs and services for hemophilia patients and their families.</p>
+              
+              <div class="space-y-4 mb-8">
+                <div class="flex items-center">
+                  <div class="w-8 h-8 rounded-full bg-red-50 flex items-center justify-center flex-shrink-0">
+                    <svg class="h-4 w-4 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                  </div>
+                  <span class="ml-3 text-gray-700">One-time donations of any amount</span>
+                </div>
+                <div class="flex items-center">
+                  <div class="w-8 h-8 rounded-full bg-red-50 flex items-center justify-center flex-shrink-0">
+                    <svg class="h-4 w-4 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                  </div>
+                  <span class="ml-3 text-gray-700">Monthly recurring donations</span>
+                </div>
+                <div class="flex items-center">
+                  <div class="w-8 h-8 rounded-full bg-red-50 flex items-center justify-center flex-shrink-0">
+                    <svg class="h-4 w-4 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                  </div>
+                  <span class="ml-3 text-gray-700">Corporate sponsorships</span>
+                </div>
+              </div>
+              
+              <!-- Donation Options -->
+              <div class="bg-white rounded-lg p-6 shadow-sm mb-6">
+                <h5 class="font-semibold text-gray-800 mb-4">Make a Donation</h5>
+                <div class="mt-6">
+                  <a href="/ststic/templates/support.html" class="block w-full px-6 py-3 bg-red-600 text-white text-center font-medium rounded-lg hover:bg-red-700 transition duration-300">
+                    Donate Now
+                  </a>
+                </div>
+              </div>
+              
+              <p class="text-sm text-gray-500">All donations are tax-deductible to the extent allowed by law. Palestine Hemophilia Community is a registered nonprofit organization.</p>
+            </div>
+          </div>
+          
+          <!-- Other Ways to Support -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="bg-gray-50 rounded-xl p-6">
+              <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center mb-4">
+                <svg class="h-6 w-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                </svg>
+              </div>
+              <h4 class="text-lg font-bold text-gray-800 mb-3">Raise Awareness</h4>
+              <p class="text-gray-600 mb-4">Share information about hemophilia on social media, and help educate your community about bleeding disorders.</p>
+              <a href="#" class="text-red-600 hover:text-red-800 font-medium transition-colors">
+                Share Our Message
+                <svg class="w-4 h-4 inline-block ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                </svg>
+              </a>
+            </div>
+            
+            <div class="bg-gray-50 rounded-xl p-6">
+              <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center mb-4">
+                <svg class="h-6 w-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                </svg>
+              </div>
+              <h4 class="text-lg font-bold text-gray-800 mb-3">Volunteer</h4>
+              <p class="text-gray-600 mb-4">Share your time and skills to help with events, administrative work, or patient support initiatives.</p>
+              <a href="#" class="text-red-600 hover:text-red-800 font-medium transition-colors">
+                Become a Volunteer
+                <svg class="w-4 h-4 inline-block ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                </svg>
+              </a>
+            </div>
+            
+            <div class="bg-gray-50 rounded-xl p-6">
+              <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center mb-4">
+                <svg class="h-6 w-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"></path>
+                </svg>
+              </div>
+              <h4 class="text-lg font-bold text-gray-800 mb-3">Corporate Partnerships</h4>
+              <p class="text-gray-600 mb-4">Partner with us through sponsorships, workplace giving programs, or in-kind donations.</p>
+              <a href="#" class="text-red-600 hover:text-red-800 font-medium transition-colors">
+                Partner With Us
+                <svg class="w-4 h-4 inline-block ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                </svg>
+              </a>
+            </div>
+            
+            <div class="bg-gray-50 rounded-xl p-6">
+              <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center mb-4">
+                <svg class="h-6 w-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                </svg>
+              </div>
+              <h4 class="text-lg font-bold text-gray-800 mb-3">Medical Professionals</h4>
+              <p class="text-gray-600 mb-4">Offer your expertise through medical consultations, training, or advisory roles.</p>
+              <a href="#" class="text-red-600 hover:text-red-800 font-medium transition-colors">
+                Get Involved
+                <svg class="w-4 h-4 inline-block ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-16">
+        <h3 class="text-2xl font-bold text-center text-gray-800 mb-8">Our Sponsors & Partners</h3>
+    
+        <div class="bg-gray-50 rounded-xl p-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
+                <!-- Partner 1 -->
+                <div class="flex items-center justify-center p-4">
+                    <img src="/ststic/images/WFH-logo.png" alt="Partner 1 Logo" class="w-80 h-100 rounded-full object-cover">
+                </div>
+
+                <!-- Partner 2 
+                <div class="flex items-center justify-center p-4">
+                    <img src="images/partner2.png" alt="Partner 2 Logo" class="w-24 h-24 rounded-full object-cover">
+                </div> 
+            -->   
+                <!-- Partner 3 
+                <div class="flex items-center justify-center p-4">
+                    <img src="images/partner3.png" alt="Partner 3 Logo" class="w-24 h-24 rounded-full object-cover">
+                </div>
+                -->
+    
+                <!-- Partner 4 
+                <div class="flex items-center justify-center p-4">
+                    <img src="images/partner4.png" alt="Partner 4 Logo" class="w-24 h-24 rounded-full object-cover">
+                </div>
+                -->
+            </div>
+        </div>
+    </div>
+          
+          <div class="text-center mt-8">
+            <a href="#" class="inline-block px-6 py-3 bg-gray-100 text-gray-700 font-medium rounded-lg hover:bg-gray-200 transition duration-300">
+              Become a Sponsor
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+</element><element id="6074414e-74f6-4aab-9483-7413b988d134" data-section-id="6074414e-74f6-4aab-9483-7413b988d134">
+
+<div id="root">
+  <section id="contact" class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Contact Us</h2>
+        <div class="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto">Get in touch with the Palestine Hemophilia Community for support, information, or to get involved with our work.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <!-- Contact Form -->
+        <div class="bg-white rounded-xl shadow-lg p-6 md:p-8">
+          <h3 class="text-2xl font-bold text-gray-800 mb-6">Send Us a Message</h3>
+          
+          <form class="space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label for="first_name" class="block text-sm font-medium text-gray-700 mb-1">First Name</label>
+                <input type="text" id="first_name" name="first_name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-red-500 focus:border-red-500">
+              </div>
+              
+              <div>
+                <label for="last_name" class="block text-sm font-medium text-gray-700 mb-1">Last Name</label>
+                <input type="text" id="last_name" name="last_name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-red-500 focus:border-red-500">
+              </div>
+            </div>
+            
+            <div>
+              <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+              <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-red-500 focus:border-red-500">
+            </div>
+            
+            <div>
+              <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+              <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-red-500 focus:border-red-500">
+            </div>
+            
+            <div>
+              <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Subject</label>
+              <select id="subject" name="subject" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-red-500 focus:border-red-500">
+                <option value="">Select a subject</option>
+                <option value="general">General Inquiry</option>
+                <option value="support">Patient Support</option>
+                <option value="donation">Donation Information</option>
+                <option value="volunteer">Volunteering</option>
+                <option value="partnership">Partnership Opportunities</option>
+                <option value="media">Media Inquiry</option>
+              </select>
+            </div>
+            
+            <div>
+              <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+              <textarea id="message" name="message" rows="5" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-red-500 focus:border-red-500" placeholder="How can we help you?"></textarea>
+            </div>
+            
+            <div class="flex items-start">
+              <div class="flex items-center h-5">
+                <input id="privacy" name="privacy" type="checkbox" class="h-4 w-4 text-red-600 border-gray-300 rounded focus:ring-red-500">
+              </div>
+              <div class="ml-3 text-sm">
+                <label for="privacy" class="text-gray-600">I agree to the <a href="#" class="text-red-600 hover:text-red-800">privacy policy</a> and consent to being contacted regarding my inquiry.</label>
+              </div>
+            </div>
+            
+            <div>
+              <button type="submit" class="w-full px-6 py-3 bg-red-600 text-white font-medium rounded-lg hover:bg-red-700 transition duration-300">Send Message</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="space-y-8">
+          <div class="bg-white rounded-xl shadow-lg p-6 md:p-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6">Contact Information</h3>
+            
+            <div class="space-y-4">
+              <div class="flex items-start">
+                <div class="flex-shrink-0 h-10 w-10 rounded-full bg-red-100 flex items-center justify-center mt-1">
+                  <svg class="h-5 w-5 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                  </svg>
+                </div>
+                <div class="ml-4">
+                  <h4 class="text-lg font-semibold text-gray-800">Address</h4>
+                  <p class="text-gray-600 mt-1">123 Medical Center Street<br>Gaza City, Palestine</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="flex-shrink-0 h-10 w-10 rounded-full bg-red-100 flex items-center justify-center mt-1">
+                  <svg class="h-5 w-5 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                  </svg>
+                </div>
+                <div class="ml-4">
+                  <h4 class="text-lg font-semibold text-gray-800">Phone</h4>
+                  <p class="text-gray-600 mt-1">+970 59 123 4567</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="flex-shrink-0 h-10 w-10 rounded-full bg-red-100 flex items-center justify-center mt-1">
+                  <svg class="h-5 w-5 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                  </svg>
+                </div>
+                <div class="ml-4">
+                  <h4 class="text-lg font-semibold text-gray-800">Email</h4>
+                  <p class="text-gray-600 mt-1">info@palestinehemophilia.org</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="flex-shrink-0 h-10 w-10 rounded-full bg-red-100 flex items-center justify-center mt-1">
+                  <svg class="h-5 w-5 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                  </svg>
+                </div>
+                <div class="ml-4">
+                  <h4 class="text-lg font-semibold text-gray-800">Office Hours</h4>
+                  <p class="text-gray-600 mt-1">Sunday - Thursday: 9:00 AM - 4:00 PM<br>Friday - Saturday: Closed</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="mt-8">
+              <h4 class="text-lg font-semibold text-gray-800 mb-4">Connect With Us</h4>
+              <div class="flex space-x-4">
+                <a href="#" class="h-10 w-10 rounded-full bg-red-600 text-white flex items-center justify-center hover:bg-red-700 transition-colors">
+                  <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"></path>
+                  </svg>
+                </a>
+                <!--
+                    <a href="#" class="h-10 w-10 rounded-full bg-red-600 text-white flex items-center justify-center hover:bg-red-700 transition-colors">
+                  <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
+                  </svg>
+                </a>
+
+                <a href="#" class="h-10 w-10 rounded-full bg-red-600 text-white flex items-center justify-center hover:bg-red-700 transition-colors">
+                  <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"></path>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </a>
+                <a href="#" class="h-10 w-10 rounded-full bg-red-600 text-white flex items-center justify-center hover:bg-red-700 transition-colors">
+                  <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"></path>
+                  </svg>
+                </a>
+            -->
+              </div>
+            </div>
+          </div>
+          
+          <div class="bg-white rounded-xl shadow-lg p-6 md:p-8">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6">Emergency Contact</h3>
+            <div class="bg-red-50 border-l-4 border-red-600 p-4">
+              <div class="flex items-center">
+                <div class="flex-shrink-0">
+                  <svg class="h-5 w-5 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                  </svg>
+                </div>
+                <div class="ml-3">
+                  <h4 class="text-lg font-semibold text-gray-800">For bleeding emergencies:</h4>
+                  <p class="text-gray-600 mt-1">Call our 24/7 Emergency Hotline</p>
+                  <p class="text-red-600 font-bold mt-1">+970 59 987 6543</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="mt-6">
+              <h4 class="text-lg font-semibold text-gray-800 mb-3">Nearest Treatment Centers</h4>
+              <ul class="space-y-3 text-gray-600">
+                <li class="flex items-start">
+                  <svg class="h-5 w-5 text-red-600 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                  </svg>
+                  <div>
+                    <span class="font-medium">Gaza Central Hospital</span>
+                    <p class="text-sm">123 Hospital Street, Gaza City</p>
+                  </div>
+                </li>
+                <li class="flex items-start">
+                  <svg class="h-5 w-5 text-red-600 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                  </svg>
+                  <div>
+                    <span class="font-medium">Ramallah Medical Complex</span>
+                    <p class="text-sm">456 Healthcare Avenue, Ramallah</p>
+                  </div>
+                </li>
+                <li class="flex items-start">
+                  <svg class="h-5 w-5 text-red-600 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                  </svg>
+                  <div>
+                    <span class="font-medium">Nablus Specialty Hospital</span>
+                    <p class="text-sm">789 Treatment Boulevard, Nablus</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="bg-red-600 rounded-xl p-6 md:p-8 text-white">
+            <h3 class="text-xl font-bold mb-4">Newsletter Signup</h3>
+            <p class="mb-4 opacity-90">Stay updated with the latest news, events, and resources for the hemophilia community in Palestine.</p>
+            <form class="flex flex-col sm:flex-row gap-3">
+              <input type="email" placeholder="Your email address" class="flex-grow px-4 py-2 rounded-lg bg-white bg-opacity-20 border border-white border-opacity-30 text-white placeholder-white placeholder-opacity-70 focus:outline-none focus:ring-2 focus:ring-white focus:ring-opacity-50">
+              <button type="submit" class="px-6 py-2 bg-white text-red-600 font-medium rounded-lg hover:bg-gray-100 transition duration-300">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- FAQ -->
+      <div class="mt-16">
+        <h3 class="text-2xl font-bold text-center text-gray-800 mb-8">Frequently Asked Questions</h3>
+        
+        <div class="space-y-4 max-w-3xl mx-auto">
+          <div class="bg-white rounded-lg shadow-md">
+            <button class="flex items-center justify-between w-full px-6 py-4 text-left focus:outline-none">
+              <span class="font-medium text-gray-800">How quickly can I expect a response to my inquiry?</span>
+              <svg class="h-5 w-5 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </button>
+            <div class="px-6 pb-4">
+              <p class="text-gray-600">We strive to respond to all inquiries within 24-48 hours during business days. For urgent medical concerns, please call our emergency hotline.</p>
+            </div>
+          </div>
+          
+          <div class="bg-white rounded-lg shadow-md">
+            <button class="flex items-center justify-between w-full px-6 py-4 text-left focus:outline-none">
+              <span class="font-medium text-gray-800">How can I volunteer with the Palestine Hemophilia Community?</span>
+              <svg class="h-5 w-5 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </button>
+            <div class="px-6 pb-4">
+              <p class="text-gray-600">Fill out our contact form selecting "Volunteering" as the subject, or email us directly at volunteer@palestinehemophilia.org. We have opportunities for medical professionals, community organizers, and general support volunteers.</p>
+            </div>
+          </div>
+          
+          <div class="bg-white rounded-lg shadow-md">
+            <button class="flex items-center justify-between w-full px-6 py-4 text-left focus:outline-none">
+              <span class="font-medium text-gray-800">Do you provide translation services for non-Arabic speakers?</span>
+              <svg class="h-5 w-5 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </button>
+            <div class="px-6 pb-4">
+              <p class="text-gray-600">Yes, we have staff members who speak English, Hebrew, and some who speak French. Please let us know if you require translation services when contacting us.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+</element><element id="d617bbc2-ae81-4e9d-bed0-f0edd687b5f1" data-section-id="d617bbc2-ae81-4e9d-bed0-f0edd687b5f1">
+
+<div id="root">
+  <footer id="footer" class="bg-gray-900 text-white pt-16 pb-8">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+
+        <!-- Organization Info -->
+        <div>
+          <div class="flex items-center mb-6">
+            <div class="h-10 w-12 bg-white rounded-full flex items-center justify-center border border-gray-700 overflow-hidden">
+              <img src="/ststic/images/logo 1.png" alt="Palestine Hemophilia Community Logo" class="h-full w-full object-contain">
+            </div>
+            <span class="ml-3 text-lg font-bold">Palestine Hemophilia Community</span>
+          </div>
+          <p class="text-gray-400 mb-6">
+            Dedicated to improving the lives of people with hemophilia and other bleeding disorders in Palestine through advocacy, education, and support.
+          </p>
+          <div class="flex space-x-4">
+            <a href="#" class="h-10 w-10 rounded-full bg-gray-800 hover:bg-red-600 flex items-center justify-center transition-colors duration-300" aria-label="Facebook">
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"></path>
+              </svg>
+            </a>
+            <!---
+            <a href="#" class="h-10 w-10 rounded-full bg-gray-800 hover:bg-red-600 flex items-center justify-center transition-colors duration-300" aria-label="Twitter">
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
+              </svg>
+            </a>
+            <a href="#" class="h-10 w-10 rounded-full bg-gray-800 hover:bg-red-600 flex items-center justify-center transition-colors duration-300" aria-label="Instagram">
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"></path>
+              </svg>
+            </a>
+            <a href="#" class="h-10 w-10 rounded-full bg-gray-800 hover:bg-red-600 flex items-center justify-center transition-colors duration-300" aria-label="LinkedIn">
+              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"></path>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+        -->
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-xl font-bold mb-6">Quick Links</h3>
+          <ul class="space-y-3">
+            <li>
+              <a href="#about" class="text-gray-400 hover:text-white transition-colors duration-300 flex items-center">
+                <svg class="h-4 w-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                </svg>
+                About Us
+              </a>
+            </li>
+            <li>
+              <a href="/ststic/templates/hemophilia.html" class="text-gray-400 hover:text-white transition-colors duration-300 flex items-center">
+                <svg class="h-4 w-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                </svg>
+                What is Hemophilia
+              </a>
+            </li>
+            <li>
+              <a href="/ststic/templates/sysptoms.html#symptoms-treatment" class="text-gray-400 hover:text-white transition-colors duration-300 flex items-center">
+                <svg class="h-4 w-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                </svg>
+                Symptoms & Treatment
+              </a>
+            </li>
+            <li>
+              <a href="/ststic/templates/patients.html" class="text-gray-400 hover:text-white transition-colors duration-300 flex items-center">
+                <svg class="h-4 w-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                </svg>
+                Patient Stories
+              </a>
+            </li>
+            <li>
+              <a href="/ststic/templates/resources.html" class="text-gray-400 hover:text-white transition-colors duration-300 flex items-center">
+                <svg class="h-4 w-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                </svg>
+                Resources
+              </a>
+            </li>
+            <li>
+              <a href="/ststic/templates/events.html" class="text-gray-400 hover:text-white transition-colors duration-300 flex items-center">
+                <svg class="h-4 w-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                </svg>
+                Events
+              </a>
+            </li>
+            <li>
+              <a href="/ststic/templates/index.html#contact" class="text-gray-400 hover:text-white transition-colors duration-300 flex items-center">
+                <svg class="h-4 w-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                </svg>
+                Contact Us
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h3 class="text-xl font-bold mb-6">Contact Information</h3>
+          <ul class="space-y-4">
+            <li class="flex items-start">
+              <svg class="h-6 w-6 text-red-600 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+              </svg>
+              <span class="text-gray-400">
+                123 Medical Center Street<br>
+                Gaza City, Palestine
+              </span>
+            </li>
+            <li class="flex items-start">
+              <svg class="h-6 w-6 text-red-600 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+              </svg>
+              <span class="text-gray-400">
+                +970 59 123 4567
+              </span>
+            </li>
+            <li class="flex items-start">
+              <svg class="h-6 w-6 text-red-600 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+              </svg>
+              <span class="text-gray-400">
+                info@palestinehemophilia.org
+              </span>
+            </li>
+            <li class="flex items-start">
+              <svg class="h-6 w-6 text-red-600 mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+              <span class="text-gray-400">
+                Sunday - Thursday: 9:00 AM - 4:00 PM<br>
+                Friday - Saturday: Closed
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div>
+          <h3 class="text-xl font-bold mb-6">Newsletter</h3>
+          <p class="text-gray-400 mb-4">
+            Stay informed about hemophilia news, treatment advances, and upcoming events.
+          </p>
+          <form class="space-y-3">
+            <div>
+              <input type="email" placeholder="Your email address" class="w-full px-4 py-2 rounded-lg bg-gray-800 border border-gray-700 text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-red-600 focus:border-transparent">
+            </div>
+            <button type="submit" class="w-full px-4 py-2 rounded-lg bg-red-600 text-white font-medium hover:bg-red-700 transition-colors duration-300">
+              Subscribe
+            </button>
+          </form>
+          <p class="text-gray-500 text-sm mt-4">
+            By subscribing, you agree to our Privacy Policy. You can unsubscribe at any time.
+          </p>
+        </div>
+      </div>
+
+      <!-- Bottom Footer -->
+      <div class="pt-8 border-t border-gray-800">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="mb-4 md:mb-0">
+            <p class="text-gray-400 text-sm">
+              &copy; 2023 Palestine Hemophilia Community. All rights reserved.
+            </p>
+          </div>
+          <div class="flex items-center space-x-4">
+            <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors duration-300">Privacy Policy</a>
+            <span class="text-gray-600">|</span>
+            <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors duration-300">Terms of Service</a>
+            <span class="text-gray-600">|</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <div class="fixed bottom-8 right-8">
+      <a href="#hero" class="h-12 w-12 bg-red-600 rounded-full flex items-center justify-center text-white shadow-lg hover:bg-red-700 transition-colors duration-300" aria-label="Back to top">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path>
+        </svg>
+      </a>
+    </div>
+  </footer>
+</div>
+
+</element></div>
+      </main>
+   </body>
+</html>

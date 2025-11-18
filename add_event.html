@@ -1,0 +1,105 @@
+{% extends "admin/base.html" %}
+
+{% block page_title %}Add New Event{% endblock %}
+
+{% block content %}
+<div class="max-w-4xl mx-auto">
+    <div class="mb-6">
+        <h1 class="text-2xl font-bold text-gray-900">Add New Event</h1>
+        <p class="text-gray-600">Create a new event for the website.</p>
+    </div>
+
+    <form method="POST" class="space-y-6">
+        <div class="bg-white shadow px-4 py-5 sm:rounded-lg sm:p-6">
+            <div class="grid grid-cols-1 gap-6">
+                <!-- Event Title -->
+                <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+                    <div>
+                        <label for="title_en" class="block text-sm font-medium text-gray-700">Title (English)</label>
+                        <input type="text" name="title_en" id="title_en" required
+                               class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-red-500 focus:border-red-500 sm:text-sm">
+                    </div>
+                    <div>
+                        <label for="title_ar" class="block text-sm font-medium text-gray-700">Title (Arabic)</label>
+                        <input type="text" name="title_ar" id="title_ar" required
+                               class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-red-500 focus:border-red-500 sm:text-sm" dir="rtl">
+                    </div>
+                </div>
+
+                <!-- Event Date and Location -->
+                <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+                    <div>
+                        <label for="event_date" class="block text-sm font-medium text-gray-700">Event Date & Time</label>
+                        <input type="datetime-local" name="event_date" id="event_date" required
+                               class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-red-500 focus:border-red-500 sm:text-sm">
+                    </div>
+                    <div>
+                        <label for="image_url" class="block text-sm font-medium text-gray-700">Image URL</label>
+                        <input type="url" name="image_url" id="image_url"
+                               class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-red-500 focus:border-red-500 sm:text-sm"
+                               placeholder="https://example.com/image.jpg">
+                    </div>
+                </div>
+
+                <!-- Location -->
+                <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+                    <div>
+                        <label for="location_en" class="block text-sm font-medium text-gray-700">Location (English)</label>
+                        <input type="text" name="location_en" id="location_en"
+                               class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-red-500 focus:border-red-500 sm:text-sm">
+                    </div>
+                    <div>
+                        <label for="location_ar" class="block text-sm font-medium text-gray-700">Location (Arabic)</label>
+                        <input type="text" name="location_ar" id="location_ar"
+                               class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-red-500 focus:border-red-500 sm:text-sm" dir="rtl">
+                    </div>
+                </div>
+
+                <!-- Description -->
+                <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+                    <div>
+                        <label for="description_en" class="block text-sm font-medium text-gray-700">Description (English)</label>
+                        <textarea name="description_en" id="description_en" rows="4"
+                                  class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-red-500 focus:border-red-500 sm:text-sm"></textarea>
+                    </div>
+                    <div>
+                        <label for="description_ar" class="block text-sm font-medium text-gray-700">Description (Arabic)</label>
+                        <textarea name="description_ar" id="description_ar" rows="4"
+                                  class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-red-500 focus:border-red-500 sm:text-sm" dir="rtl"></textarea>
+                    </div>
+                </div>
+
+                <!-- Options -->
+                <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+                    <div class="flex items-center">
+                        <input type="checkbox" name="is_featured" id="is_featured" value="1"
+                               class="h-4 w-4 text-red-600 focus:ring-red-500 border-gray-300 rounded">
+                        <label for="is_featured" class="ml-2 block text-sm text-gray-900">
+                            Featured Event
+                        </label>
+                    </div>
+                    <div class="flex items-center">
+                        <input type="checkbox" name="is_active" id="is_active" value="1" checked
+                               class="h-4 w-4 text-red-600 focus:ring-red-500 border-gray-300 rounded">
+                        <label for="is_active" class="ml-2 block text-sm text-gray-900">
+                            Active
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Form Actions -->
+        <div class="flex justify-end space-x-3">
+            <a href="{{ url_for('admin.events_management') }}" 
+               class="bg-white py-2 px-4 border border-gray-300 rounded-md shadow-sm text-sm font-medium text-gray-700 hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500">
+                Cancel
+            </a>
+            <button type="submit" 
+                    class="inline-flex justify-center py-2 px-4 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-red-600 hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500">
+                Create Event
+            </button>
+        </div>
+    </form>
+</div>
+{% endblock %}

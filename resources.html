@@ -1,0 +1,136 @@
+{% extends "admin/base.html" %}
+
+{% block page_title %}Resources Management{% endblock %}
+
+{% block content %}
+<div class="flex justify-between items-center mb-6">
+    <h1 class="text-2xl font-bold text-gray-900">Resources Management</h1>
+    <a href="{{ url_for('admin.add_resource') }}" class="bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-700 transition-colors">
+        <i class="fas fa-plus mr-2"></i>
+        Add New Resource
+    </a>
+</div>
+
+<!-- Resources Table -->
+<div class="bg-white shadow overflow-hidden sm:rounded-md">
+    <ul class="divide-y divide-gray-200">
+        {% for resource in resources.items %}
+        <li>
+            <div class="px-4 py-4 flex items-center justify-between hover:bg-gray-50">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <div class="w-10 h-10 bg-gray-300 rounded-lg flex items-center justify-center">
+                            {% if resource.resource_type == 'pdf' %}
+                                <i class="fas fa-file-pdf text-red-600"></i>
+                            {% elif resource.resource_type == 'video' %}
+                                <i class="fas fa-video text-blue-600"></i>
+                            {% elif resource.resource_type == 'link' %}
+                                <i class="fas fa-link text-green-600"></i>
+                            {% else %}
+                                <i class="fas fa-file text-gray-600"></i>
+                            {% endif %}
+                        </div>
+                    </div>
+                    <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">{{ resource.title_en }}</div>
+                        <div class="text-sm text-gray-500">{{ resource.category or 'No category' }}</div>
+                        <div class="text-sm text-gray-500">{{ resource.created_at.strftime('%B %d, %Y') }}</div>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-2">
+                    {% if resource.is_active %}
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                        Active
+                    </span>
+                    {% else %}
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                        Inactive
+                    </span>
+                    {% endif %}
+                    <a href="{{ resource.file_url }}" target="_blank" class="text-blue-600 hover:text-blue-500">
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <a href="{{ url_for('admin.edit_resource', resource_id=resource.id) }}" class="text-blue-600 hover:text-blue-500">
+                        <i class="fas fa-edit"></i>
+                    </a>
+                    <a href="{{ url_for('admin.delete_resource', resource_id=resource.id) }}" 
+                       onclick="return confirm('Are you sure you want to delete this resource?')"
+                       class="text-red-600 hover:text-red-500">
+                        <i class="fas fa-trash"></i>
+                    </a>
+                </div>
+            </div>
+        </li>
+        {% endfor %}
+    </ul>
+</div>
+
+<!-- Pagination -->
+{% if resources.pages > 1 %}
+<div class="bg-white px-4 py-3 flex items-center justify-between border-t border-gray-200 sm:px-6">
+    <div class="flex-1 flex justify-between sm:hidden">
+        {% if resources.has_prev %}
+        <a href="{{ url_for('admin.resources_management', page=resources.prev_num) }}" 
+           class="relative inline-flex items-center px-4 py-2 border border-gray-300 text-sm font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50">
+            Previous
+        </a>
+        {% endif %}
+        {% if resources.has_next %}
+        <a href="{{ url_for('admin.resources_management', page=resources.next_num) }}" 
+           class="ml-3 relative inline-flex items-center px-4 py-2 border border-gray-300 text-sm font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50">
+            Next
+        </a>
+        {% endif %}
+    </div>
+    <div class="hidden sm:flex-1 sm:flex sm:items-center sm:justify-between">
+        <div>
+            <p class="text-sm text-gray-700">
+                Showing
+                <span class="font-medium">{{ resources.page * resources.per_page - resources.per_page + 1 }}</span>
+                to
+                <span class="font-medium">{{ resources.page * resources.per_page if resources.page * resources.per_page < resources.total else resources.total }}</span>
+                of
+                <span class="font-medium">{{ resources.total }}</span>
+                results
+            </p>
+        </div>
+        <div>
+            <nav class="relative z-0 inline-flex rounded-md shadow-sm -space-x-px">
+                {% if resources.has_prev %}
+                <a href="{{ url_for('admin.resources_management', page=resources.prev_num) }}" 
+                   class="relative inline-flex items-center px-2 py-2 rounded-l-md border border-gray-300 bg-white text-sm font-medium text-gray-500 hover:bg-gray-50">
+                    <i class="fas fa-chevron-left"></i>
+                </a>
+                {% endif %}
+                
+                {% for page_num in resources.iter_pages() %}
+                    {% if page_num %}
+                        {% if page_num != resources.page %}
+                        <a href="{{ url_for('admin.resources_management', page=page_num) }}" 
+                           class="relative inline-flex items-center px-4 py-2 border border-gray-300 bg-white text-sm font-medium text-gray-700 hover:bg-gray-50">
+                            {{ page_num }}
+                        </a>
+                        {% else %}
+                        <span class="relative inline-flex items-center px-4 py-2 border border-gray-300 bg-red-50 text-sm font-medium text-red-600">
+                            {{ page_num }}
+                        </span>
+                        {% endif %}
+                    {% else %}
+                    <span class="relative inline-flex items-center px-4 py-2 border border-gray-300 bg-white text-sm font-medium text-gray-700">
+                        ...
+                    </span>
+                    {% endif %}
+                {% endfor %}
+                
+                {% if resources.has_next %}
+                <a href="{{ url_for('admin.resources_management', page=resources.next_num) }}" 
+                   class="relative inline-flex items-center px-2 py-2 rounded-r-md border border-gray-300 bg-white text-sm font-medium text-gray-500 hover:bg-gray-50">
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+                {% endif %}
+            </nav>
+        </div>
+    </div>
+</div>
+{% endif %}
+{% endblock %}

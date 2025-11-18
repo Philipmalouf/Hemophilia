@@ -1,0 +1,156 @@
+<header id="header" class="bg-white shadow-lg border-b border-gray-100 sticky top-0 z-50 backdrop-blur-sm bg-white/95">
+    <nav class="container mx-auto px-4 py-3">
+        <div class="flex justify-between items-center">
+            <!-- Logo -->
+            <div class="flex items-center group">
+                <div class="relative">
+                    <img src="{{ url_for('static', filename='images/logo_1png.png') }}" alt="Palestine Hemophilia Community Logo" class="h-12 w-auto transition-transform duration-300 group-hover:scale-105">
+                </div>
+                <div class="ml-4 rtl:mr-4 rtl:ml-0">
+                    <span class="text-lg font-bold text-red-600 block leading-tight transition-colors duration-300 group-hover:text-red-700" data-en="Palestine Hemophilia" data-ar="مجتمع الهيموفيليا الفلسطيني">Palestine Hemophilia</span>
+                    <span class="text-xs text-gray-600 font-medium uppercase tracking-wide" data-en="Community" data-ar="المجتمع">Community</span>
+                </div>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <div class="hidden lg:flex items-center space-x-4 rtl:space-x-reverse">
+                <a href="{{ url_for('index') }}" class="text-gray-700 hover:text-red-600 font-medium transition-all duration-300 relative group px-3 py-2 rounded-lg hover:bg-red-50 rtl:text-right">
+                    <span data-en="Home" data-ar="الرئيسية">Home</span>
+                    <span class="absolute -bottom-1 left-1/2 rtl:left-auto rtl:right-1/2 transform -translate-x-1/2 rtl:translate-x-1/2 w-0 h-0.5 bg-red-600 transition-all duration-300 group-hover:w-3/4"></span>
+                </a>
+                <a href="{{ url_for('index') }}#about" class="text-gray-700 hover:text-red-600 font-medium transition-all duration-300 relative group px-3 py-2 rounded-lg hover:bg-red-50 rtl:text-right">
+                    <span data-en="About" data-ar="من نحن">About</span>
+                    <span class="absolute -bottom-1 left-1/2 rtl:left-auto rtl:right-1/2 transform -translate-x-1/2 rtl:translate-x-1/2 w-0 h-0.5 bg-red-600 transition-all duration-300 group-hover:w-3/4"></span>
+                </a>
+                <a href="{{ url_for('hemophilia') }}" class="text-gray-700 hover:text-red-600 font-medium transition-all duration-300 relative group px-3 py-2 rounded-lg hover:bg-red-50 rtl:text-right">
+                    <span data-en="Hemophilia" data-ar="الهيموفيليا">Hemophilia</span>
+                    <span class="absolute -bottom-1 left-1/2 rtl:left-auto rtl:right-1/2 transform -translate-x-1/2 rtl:translate-x-1/2 w-0 h-0.5 bg-red-600 transition-all duration-300 group-hover:w-3/4"></span>
+                </a>
+                
+                <!-- Dropdown Menu -->
+                <div class="relative group">
+                    <button class="text-gray-700 hover:text-red-600 font-medium transition-all duration-300 flex items-center px-3 py-2 rounded-lg hover:bg-red-50 rtl:text-right">
+                        <span data-en="More" data-ar="المزيد">More</span>
+                        <svg class="ml-1 rtl:mr-1 rtl:ml-0 h-4 w-4 transition-transform duration-300 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    
+                    <!-- Dropdown Content -->
+                    <div class="absolute top-full left-0 rtl:left-auto rtl:right-0 mt-2 w-52 bg-white rounded-lg shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 rtl:text-right">
+                        <div class="py-2">
+                            <a href="{{ url_for('resources') }}" class="block px-4 py-2 text-sm text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors duration-200">
+                                <div class="flex items-center">
+                                    <svg class="h-4 w-4 mr-2 rtl:mr-0 rtl:ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                                    </svg>
+                                    <span data-en="Resources" data-ar="الموارد">Resources</span>
+                                </div>
+                            </a>
+                            <a href="{{ url_for('events') }}" class="block px-4 py-2 text-sm text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors duration-200">
+                                <div class="flex items-center">
+                                    <svg class="h-4 w-4 mr-2 rtl:mr-0 rtl:ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                                    </svg>
+                                    <span data-en="Events" data-ar="الفعاليات">Events</span>
+                                </div>
+                            </a>
+                            <a href="{{ url_for('symptoms') }}" class="block px-4 py-2 text-sm text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors duration-200">
+                                <div class="flex items-center">
+                                    <svg class="h-4 w-4 mr-2 rtl:mr-0 rtl:ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                    <span data-en="Symptoms" data-ar="الأعراض">Symptoms</span>
+                                </div>
+                            </a>
+                            <a href="{{ url_for('patients') }}" class="block px-4 py-2 text-sm text-gray-700 hover:bg-red-50 hover:text-red-600 transition-colors duration-200">
+                                <div class="flex items-center">
+                                    <svg class="h-4 w-4 mr-2 rtl:mr-0 rtl:ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                                    </svg>
+                                    <span data-en="Patient Stories" data-ar="قصص المرضى">Patient Stories</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Language Switcher -->
+                <div class="flex items-center space-x-1 rtl:space-x-reverse bg-gray-100 rounded-lg p-1">
+                    <button id="lang-en" class="px-3 py-1.5 text-sm font-medium text-red-600 bg-white rounded-md shadow-sm transition-all duration-300 hover:shadow-md">
+                        EN
+                    </button>
+                    <button id="lang-ar" class="px-3 py-1.5 text-sm font-medium text-gray-600 hover:text-red-600 hover:bg-white rounded-md transition-all duration-300 hover:shadow-md">
+                        العربية
+                    </button>
+                </div>
+                
+                <a href="{{ url_for('support') }}" class="bg-gradient-to-r from-red-600 to-red-700 text-white px-6 py-2.5 rounded-lg font-medium hover:from-red-700 hover:to-red-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                    <span data-en="Support" data-ar="الدعم">Support</span>
+                </a>
+            </div>
+
+            <!-- Mobile menu button -->
+            <button 
+                type="button" 
+                class="lg:hidden inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-red-600 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-red-500 transition-colors duration-200"
+                aria-controls="mobile-menu"
+                aria-expanded="false"
+                id="mobile-menu-button"
+            >
+                <span class="sr-only">Open main menu</span>
+                <!-- Heroicon name: menu -->
+                <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+                <!-- Heroicon name: x -->
+                <svg class="hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile menu, show/hide based on menu state -->
+        <div class="hidden lg:hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-gray-50 rounded-lg mt-2 rtl:text-right">
+                <a href="{{ url_for('index') }}" class="block px-3 py-3 rounded-md text-base font-medium text-gray-800 hover:text-red-600 hover:bg-white transition-colors duration-200 rtl:text-right">
+                    <span data-en="Home" data-ar="الرئيسية">Home</span>
+                </a>
+                <a href="{{ url_for('index') }}#about" class="block px-3 py-3 rounded-md text-base font-medium text-gray-800 hover:text-red-600 hover:bg-white transition-colors duration-200 rtl:text-right">
+                    <span data-en="About" data-ar="من نحن">About</span>
+                </a>
+                <a href="{{ url_for('hemophilia') }}" class="block px-3 py-3 rounded-md text-base font-medium text-gray-800 hover:text-red-600 hover:bg-white transition-colors duration-200 rtl:text-right">
+                    <span data-en="Hemophilia" data-ar="الهيموفيليا">Hemophilia</span>
+                </a>
+                <a href="{{ url_for('patients') }}" class="block px-3 py-3 rounded-md text-base font-medium text-gray-800 hover:text-red-600 hover:bg-white transition-colors duration-200 rtl:text-right">
+                    <span data-en="Patient Stories" data-ar="قصص المرضى">Patient Stories</span>
+                </a>
+                <a href="{{ url_for('resources') }}" class="block px-3 py-3 rounded-md text-base font-medium text-gray-800 hover:text-red-600 hover:bg-white transition-colors duration-200 rtl:text-right">
+                    <span data-en="Resources" data-ar="الموارد">Resources</span>
+                </a>
+                <a href="{{ url_for('events') }}" class="block px-3 py-3 rounded-md text-base font-medium text-gray-800 hover:text-red-600 hover:bg-white transition-colors duration-200 rtl:text-right">
+                    <span data-en="Events" data-ar="الفعاليات">Events</span>
+                </a>
+                <a href="{{ url_for('symptoms') }}" class="block px-3 py-3 rounded-md text-base font-medium text-gray-800 hover:text-red-600 hover:bg-white transition-colors duration-200 rtl:text-right">
+                    <span data-en="Symptoms" data-ar="الأعراض">Symptoms</span>
+                </a>
+                
+                <!-- Mobile Language Switcher -->
+                <div class="px-3 py-2 rtl:text-right">
+                    <div class="flex items-center space-x-2 rtl:space-x-reverse">
+                        <button id="lang-en-mobile" class="px-3 py-1.5 text-sm font-medium text-red-600 bg-white rounded-md shadow-sm transition-all duration-300 hover:shadow-md">
+                            EN
+                        </button>
+                        <button id="lang-ar-mobile" class="px-3 py-1.5 text-sm font-medium text-gray-600 hover:text-red-600 hover:bg-white rounded-md transition-all duration-300 hover:shadow-md">
+                            العربية
+                        </button>
+                    </div>
+                </div>
+                
+                <a href="{{ url_for('support') }}" class="block px-3 py-3 rounded-md text-base font-medium text-white bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 transition-all duration-300 rtl:text-right">
+                    <span data-en="Support" data-ar="الدعم">Support</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+</header>

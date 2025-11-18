@@ -1,0 +1,528 @@
+{% extends "base.html" %}
+
+{% block title %}Symptoms & Treatment - Palestine Hemophilia Community{% endblock %}
+
+{% block description %}Learn about hemophilia symptoms, treatment options, and prevention tips. Essential information for patients, families, and caregivers in Palestine.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="bg-gradient-to-br from-red-50 via-white to-red-50 py-20">
+    <div class="container mx-auto px-4">
+        <div class="text-center max-w-4xl mx-auto">
+            <div class="inline-block mb-6">
+                <div class="w-20 h-20 bg-red-100 rounded-full flex items-center justify-center mx-auto">
+                    <svg class="w-10 h-10 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+          </div>
+            </div>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6" data-en="Symptoms & Treatment" data-ar="الأعراض والعلاج">Symptoms & Treatment</h1>
+            <div class="w-32 h-1 bg-red-600 mx-auto mb-8"></div>
+            <p class="text-xl text-gray-600 leading-relaxed" data-en="Understanding hemophilia symptoms and treatment options is crucial for effective management and improved quality of life" data-ar="فهم أعراض الهيموفيليا وخيارات العلاج أمر بالغ الأهمية للإدارة الفعالة وتحسين جودة الحياة">Understanding hemophilia symptoms and treatment options is crucial for effective management and improved quality of life</p>
+          </div>
+    </div>
+</section>
+
+<!-- Main Content Section -->
+<section class="py-16 md:py-24 bg-white">
+      <div class="container mx-auto px-4">
+        <!-- Tab Navigation -->
+        <div class="flex flex-wrap justify-center mb-12 border-b border-gray-200">
+            <button id="symptoms-tab" class="tab-btn px-8 py-4 font-semibold text-lg border-b-2 border-red-600 text-red-600 transition-all duration-300 mx-2 mb-2">
+                <span data-en="Symptoms" data-ar="الأعراض">Symptoms</span>
+            </button>
+            <button id="treatment-tab" class="tab-btn px-8 py-4 font-semibold text-lg border-b-2 border-transparent text-gray-600 hover:text-red-600 hover:border-red-600 transition-all duration-300 mx-2 mb-2">
+                <span data-en="Treatment" data-ar="العلاج">Treatment</span>
+            </button>
+            <button id="prevention-tab" class="tab-btn px-8 py-4 font-semibold text-lg border-b-2 border-transparent text-gray-600 hover:text-red-600 hover:border-red-600 transition-all duration-300 mx-2 mb-2">
+                <span data-en="Prevention" data-ar="الوقاية">Prevention</span>
+            </button>
+        </div>
+  
+        <!-- Symptoms Tab Content -->
+        <div id="symptoms-content" class="tab-content">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                <!-- Symptoms Overview -->
+                <div class="space-y-8">
+                <div>
+                        <h2 class="text-3xl font-bold text-gray-900 mb-6" data-en="Recognizing the Signs" data-ar="التعرف على العلامات">Recognizing the Signs</h2>
+                        <p class="text-lg text-gray-600 mb-8" data-en="Hemophilia symptoms can vary depending on the severity of the condition. Early recognition leads to better management and outcomes." data-ar="يمكن أن تختلف أعراض الهيموفيليا حسب شدة الحالة. الاكتشاف المبكر يؤدي إلى إدارة ونتائج أفضل.">Hemophilia symptoms can vary depending on the severity of the condition. Early recognition leads to better management and outcomes.</p>
+                    </div>
+
+                    <!-- Symptoms List -->
+                    <div class="space-y-6">
+                        <!-- Excessive Bleeding -->
+                        <div class="bg-red-50 rounded-xl p-6 border-l-4 border-red-500 hover:shadow-md transition-shadow duration-300">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                        </svg>
+                      </div>
+                                <div class="ml-4 rtl:ml-0 rtl:mr-4">
+                                    <h3 class="text-xl font-semibold text-gray-900 mb-2" data-en="Excessive Bleeding" data-ar="النزيف المفرط">Excessive Bleeding</h3>
+                                    <p class="text-gray-700" data-en="Prolonged bleeding from cuts, dental procedures, or surgeries that lasts longer than normal" data-ar="نزيف مطول من الجروح أو إجراءات الأسنان أو العمليات الجراحية يستمر أطول من المعتاد">Prolonged bleeding from cuts, dental procedures, or surgeries that lasts longer than normal</p>
+                                </div>
+                      </div>
+                    </div>
+                    
+                        <!-- Joint Bleeding -->
+                        <div class="bg-red-50 rounded-xl p-6 border-l-4 border-red-500 hover:shadow-md transition-shadow duration-300">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                      </div>
+                                <div class="ml-4 rtl:ml-0 rtl:mr-4">
+                                    <h3 class="text-xl font-semibold text-gray-900 mb-2" data-en="Joint Bleeding" data-ar="نزيف المفاصل">Joint Bleeding</h3>
+                                    <p class="text-gray-700" data-en="Pain, swelling, and warmth in joints, particularly knees, elbows, and ankles" data-ar="ألم وتورم ودفء في المفاصل، خاصة الركبتين والمرفقين والكاحلين">Pain, swelling, and warmth in joints, particularly knees, elbows, and ankles</p>
+                                </div>
+                      </div>
+                    </div>
+                    
+                        <!-- Deep Bruising -->
+                        <div class="bg-red-50 rounded-xl p-6 border-l-4 border-red-500 hover:shadow-md transition-shadow duration-300">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                      </div>
+                                <div class="ml-4 rtl:ml-0 rtl:mr-4">
+                                    <h3 class="text-xl font-semibold text-gray-900 mb-2" data-en="Deep Bruising" data-ar="الكدمات العميقة">Deep Bruising</h3>
+                                    <p class="text-gray-700" data-en="Large, deep bruises that may indicate internal bleeding or muscle hemorrhage" data-ar="كدمات كبيرة وعميقة قد تشير إلى نزيف داخلي أو نزيف عضلي">Large, deep bruises that may indicate internal bleeding or muscle hemorrhage</p>
+                                </div>
+                      </div>
+                    </div>
+                    
+                        <!-- Blood in Urine/Stool -->
+                        <div class="bg-red-50 rounded-xl p-6 border-l-4 border-red-500 hover:shadow-md transition-shadow duration-300">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path>
+                        </svg>
+                      </div>
+                                <div class="ml-4 rtl:ml-0 rtl:mr-4">
+                                    <h3 class="text-xl font-semibold text-gray-900 mb-2" data-en="Blood in Urine or Stool" data-ar="دم في البول أو البراز">Blood in Urine or Stool</h3>
+                                    <p class="text-gray-700" data-en="May appear red, pink, or brown, indicating bleeding in urinary or digestive tracts" data-ar="قد يظهر باللون الأحمر أو الوردي أو البني، مما يشير إلى نزيف في المسالك البولية أو الهضمية">May appear red, pink, or brown, indicating bleeding in urinary or digestive tracts</p>
+                                </div>
+                            </div>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Severity Levels -->
+                <div class="bg-gray-50 rounded-2xl p-8">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-8" data-en="Severity Levels" data-ar="مستويات الشدة">Severity Levels</h3>
+                    
+                    <div class="space-y-8">
+                        <!-- Mild -->
+                        <div class="bg-white rounded-xl p-6 shadow-sm">
+                            <div class="flex justify-between items-center mb-4">
+                                <h4 class="text-lg font-semibold text-gray-900" data-en="Mild Hemophilia" data-ar="الهيموفيليا الخفيفة">Mild Hemophilia</h4>
+                                <span class="text-sm text-gray-600" data-en="5-40% factor level" data-ar="مستوى العامل 5-40%">5-40% factor level</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3 mb-2">
+                                <div class="bg-yellow-400 h-3 rounded-full transition-all duration-1000" style="width: 30%"></div>
+                        </div>
+                            <p class="text-gray-600 text-sm" data-en="Bleeding only with major trauma or surgery" data-ar="نزيف فقط مع الصدمات الكبيرة أو الجراحة">Bleeding only with major trauma or surgery</p>
+                        </div>
+
+                        <!-- Moderate -->
+                        <div class="bg-white rounded-xl p-6 shadow-sm">
+                            <div class="flex justify-between items-center mb-4">
+                                <h4 class="text-lg font-semibold text-gray-900" data-en="Moderate Hemophilia" data-ar="الهيموفيليا المتوسطة">Moderate Hemophilia</h4>
+                                <span class="text-sm text-gray-600" data-en="1-5% factor level" data-ar="مستوى العامل 1-5%">1-5% factor level</span>
+                      </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3 mb-2">
+                                <div class="bg-orange-500 h-3 rounded-full transition-all duration-1000" style="width: 60%"></div>
+                        </div>
+                            <p class="text-gray-600 text-sm" data-en="Occasional spontaneous bleeding episodes" data-ar="نوبات نزيف تلقائية أحياناً">Occasional spontaneous bleeding episodes</p>
+                        </div>
+
+                        <!-- Severe -->
+                        <div class="bg-white rounded-xl p-6 shadow-sm">
+                            <div class="flex justify-between items-center mb-4">
+                                <h4 class="text-lg font-semibold text-gray-900" data-en="Severe Hemophilia" data-ar="الهيموفيليا الشديدة">Severe Hemophilia</h4>
+                                <span class="text-sm text-gray-600" data-en="<1% factor level" data-ar="مستوى العامل <1%">&lt;1% factor level</span>
+                      </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3 mb-2">
+                                <div class="bg-red-600 h-3 rounded-full transition-all duration-1000" style="width: 90%"></div>
+                        </div>
+                            <p class="text-gray-600 text-sm" data-en="Frequent spontaneous bleeding episodes" data-ar="نوبات نزيف تلقائية متكررة">Frequent spontaneous bleeding episodes</p>
+                      </div>
+                    </div>
+                    
+                    <!-- Emergency Warning -->
+                    <div class="mt-8 bg-red-100 rounded-xl p-6 border border-red-200">
+                        <h5 class="font-semibold text-red-900 mb-4 flex items-center">
+                            <svg class="w-5 h-5 mr-2 rtl:mr-0 rtl:ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                          </svg>
+                            <span data-en="Emergency Warning Signs" data-ar="علامات التحذير الطارئة">Emergency Warning Signs</span>
+                        </h5>
+                        <ul class="space-y-2 text-red-800">
+                            <li class="flex items-center">
+                                <span class="w-2 h-2 bg-red-600 rounded-full mr-2 rtl:mr-0 rtl:ml-2"></span>
+                                <span data-en="Head injuries (seek immediate care)" data-ar="إصابات الرأس (اطلب العناية الفورية)">Head injuries (seek immediate care)</span>
+                        </li>
+                        <li class="flex items-center">
+                                <span class="w-2 h-2 bg-red-600 rounded-full mr-2 rtl:mr-0 rtl:ml-2"></span>
+                                <span data-en="Uncontrolled bleeding" data-ar="نزيف غير منضبط">Uncontrolled bleeding</span>
+                        </li>
+                        <li class="flex items-center">
+                                <span class="w-2 h-2 bg-red-600 rounded-full mr-2 rtl:mr-0 rtl:ml-2"></span>
+                                <span data-en="Severe joint pain or swelling" data-ar="ألم أو تورم شديد في المفاصل">Severe joint pain or swelling</span>
+                        </li>
+                      </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Treatment Tab Content -->
+        <div id="treatment-content" class="tab-content hidden">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4" data-en="Treatment Approaches" data-ar="طرق العلاج">Treatment Approaches</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto" data-en="Modern hemophilia treatment focuses on replacing missing clotting factors to prevent bleeding episodes and improve quality of life." data-ar="يركز علاج الهيموفيليا الحديث على استبدال عوامل التخثر المفقودة لمنع نوبات النزيف وتحسين جودة الحياة.">Modern hemophilia treatment focuses on replacing missing clotting factors to prevent bleeding episodes and improve quality of life.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Factor Replacement -->
+                <div class="bg-blue-50 rounded-xl p-6 border border-blue-200 hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3 text-center" data-en="Factor Replacement" data-ar="استبدال العوامل">Factor Replacement</h3>
+                    <p class="text-gray-700 text-center mb-4" data-en="Infusions of clotting factor concentrates to replace missing factors VIII or IX" data-ar="حقن مركزات عوامل التخثر لاستبدال العوامل المفقودة الثامن أو التاسع">Infusions of clotting factor concentrates to replace missing factors VIII or IX</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-gray-600 text-sm">
+                            <svg class="w-4 h-4 text-blue-500 mr-2 rtl:mr-0 rtl:ml-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                          </svg>
+                            <span data-en="On-demand treatment" data-ar="العلاج عند الحاجة">On-demand treatment</span>
+                        </li>
+                        <li class="flex items-start text-gray-600 text-sm">
+                            <svg class="w-4 h-4 text-blue-500 mr-2 rtl:mr-0 rtl:ml-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                          </svg>
+                            <span data-en="Prophylactic therapy" data-ar="العلاج الوقائي">Prophylactic therapy</span>
+                        </li>
+                      </ul>
+                    </div>
+                    
+                <!-- Non-Factor Therapy -->
+                <div class="bg-green-50 rounded-xl p-6 border border-green-200 hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3 text-center" data-en="Non-Factor Therapies" data-ar="العلاجات غير المعتمدة على العوامل">Non-Factor Therapies</h3>
+                    <p class="text-gray-700 text-center mb-4" data-en="Newer treatments that work through different mechanisms" data-ar="علاجات أحدث تعمل من خلال آليات مختلفة">Newer treatments that work through different mechanisms</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-gray-600 text-sm">
+                            <svg class="w-4 h-4 text-green-500 mr-2 rtl:mr-0 rtl:ml-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                          </svg>
+                            <span data-en="Emicizumab therapy" data-ar="علاج إميسيزوماب">Emicizumab therapy</span>
+                        </li>
+                        <li class="flex items-start text-gray-600 text-sm">
+                            <svg class="w-4 h-4 text-green-500 mr-2 rtl:mr-0 rtl:ml-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                          </svg>
+                            <span data-en="Desmopressin" data-ar="ديزموبريسين">Desmopressin</span>
+                        </li>
+                      </ul>
+                    </div>
+                    
+                <!-- Supportive Care -->
+                <div class="bg-purple-50 rounded-xl p-6 border border-purple-200 hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3 text-center" data-en="Supportive Care" data-ar="الرعاية الداعمة">Supportive Care</h3>
+                    <p class="text-gray-700 text-center mb-4" data-en="Physical therapy and lifestyle modifications to support overall health" data-ar="العلاج الطبيعي وتعديلات نمط الحياة لدعم الصحة العامة">Physical therapy and lifestyle modifications to support overall health</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-gray-600 text-sm">
+                            <svg class="w-4 h-4 text-purple-500 mr-2 rtl:mr-0 rtl:ml-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span data-en="Physical therapy" data-ar="العلاج الطبيعي">Physical therapy</span>
+                        </li>
+                        <li class="flex items-start text-gray-600 text-sm">
+                            <svg class="w-4 h-4 text-purple-500 mr-2 rtl:mr-0 rtl:ml-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span data-en="Pain management" data-ar="إدارة الألم">Pain management</span>
+                        </li>
+                    </ul>
+                          </div>
+                        </div>
+                        
+            <!-- Important Note -->
+            <div class="bg-yellow-50 rounded-xl p-8 border border-yellow-200">
+                <div class="flex items-start">
+                    <svg class="w-8 h-8 text-yellow-600 mr-4 rtl:mr-0 rtl:ml-4 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    <div>
+                        <h5 class="text-xl font-semibold text-yellow-900 mb-3" data-en="Important Note" data-ar="ملاحظة مهمة">Important Note</h5>
+                        <p class="text-yellow-800 leading-relaxed" data-en="Treatment should always be supervised by healthcare professionals specializing in hemophilia. Never delay seeking medical attention for serious bleeding episodes." data-ar="يجب أن يكون العلاج دائماً تحت إشراف المهنيين الصحيين المتخصصين في الهيموفيليا. لا تتأخر أبداً في طلب الرعاية الطبية لنوبات النزيف الخطيرة.">Treatment should always be supervised by healthcare professionals specializing in hemophilia. Never delay seeking medical attention for serious bleeding episodes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Prevention Tab Content -->
+        <div id="prevention-content" class="tab-content hidden">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4" data-en="Prevention Guidelines" data-ar="إرشادات الوقاية">Prevention Guidelines</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto" data-en="While hemophilia cannot be prevented, complications and bleeding episodes can be minimized through proper precautions and lifestyle modifications." data-ar="بينما لا يمكن منع الهيموفيليا، يمكن تقليل المضاعفات ونوبات النزيف من خلال الاحتياطات المناسبة وتعديلات نمط الحياة.">While hemophilia cannot be prevented, complications and bleeding episodes can be minimized through proper precautions and lifestyle modifications.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <!-- Physical Activity Guidelines -->
+                <div class="bg-blue-50 rounded-xl p-8 border border-blue-200">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                          </svg>
+                        </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4" data-en="Physical Activity Guidelines" data-ar="إرشادات النشاط البدني">Physical Activity Guidelines</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-500 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                          </svg>
+                            <span class="text-gray-700" data-en="Choose low-impact sports like swimming or cycling" data-ar="اختر الرياضات قليلة التأثير مثل السباحة أو ركوب الدراجات">Choose low-impact sports like swimming or cycling</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-500 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                          </svg>
+                            <span class="text-gray-700" data-en="Avoid contact sports with high injury risk" data-ar="تجنب الرياضات التي تتطلب احتكاكاً مع مخاطر إصابة عالية">Avoid contact sports with high injury risk</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-500 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                          </svg>
+                            <span class="text-gray-700" data-en="Use appropriate protective equipment when necessary" data-ar="استخدم معدات الحماية المناسبة عند الضرورة">Use appropriate protective equipment when necessary</span>
+                        </li>
+                      </ul>
+                    </div>
+                    
+                <!-- Home Safety -->
+                <div class="bg-green-50 rounded-xl p-8 border border-green-200">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                          </svg>
+                        </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4" data-en="Home Safety" data-ar="السلامة المنزلية">Home Safety</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-500 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                          </svg>
+                            <span class="text-gray-700" data-en="Remove tripping hazards and secure loose rugs" data-ar="أزل مخاطر التعثر وثبت السجاد الفضفاض">Remove tripping hazards and secure loose rugs</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-500 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                          </svg>
+                            <span class="text-gray-700" data-en="Install soft flooring in high-activity areas" data-ar="قم بتركيب أرضيات ناعمة في المناطق عالية النشاط">Install soft flooring in high-activity areas</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-500 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                          </svg>
+                            <span class="text-gray-700" data-en="Pad sharp corners on furniture" data-ar="ضع وسائد على الزوايا الحادة للأثاث">Pad sharp corners on furniture</span>
+                        </li>
+                      </ul>
+                    </div>
+                    
+                <!-- Medical Precautions -->
+                <div class="bg-purple-50 rounded-xl p-8 border border-purple-200">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                          </svg>
+                        </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4" data-en="Medical Precautions" data-ar="الاحتياطات الطبية">Medical Precautions</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-500 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                          </svg>
+                            <span class="text-gray-700" data-en="Avoid medications that affect blood clotting (aspirin, NSAIDs)" data-ar="تجنب الأدوية التي تؤثر على تخثر الدم (الأسبرين، مضادات الالتهاب)">Avoid medications that affect blood clotting (aspirin, NSAIDs)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-500 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                          </svg>
+                            <span class="text-gray-700" data-en="Inform all healthcare providers about your condition" data-ar="أبلغ جميع مقدمي الرعاية الصحية عن حالتك">Inform all healthcare providers about your condition</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-500 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                          </svg>
+                            <span class="text-gray-700" data-en="Wear medical alert identification at all times" data-ar="ارتد هوية التنبيه الطبي في جميع الأوقات">Wear medical alert identification at all times</span>
+                        </li>
+                      </ul>
+                </div>
+                
+                <!-- Daily Management -->
+                <div class="bg-orange-50 rounded-xl p-8 border border-orange-200">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                          </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4" data-en="Daily Management" data-ar="الإدارة اليومية">Daily Management</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-500 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-700" data-en="Maintain a healthy weight and balanced diet" data-ar="حافظ على وزن صحي ونظام غذائي متوازن">Maintain a healthy weight and balanced diet</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-500 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-700" data-en="Keep detailed treatment records and bleeding logs" data-ar="احتفظ بسجلات مفصلة للعلاج وسجلات النزيف">Keep detailed treatment records and bleeding logs</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-500 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-gray-700" data-en="Build a strong support network of family and friends" data-ar="ابن شبكة دعم قوية من الأسرة والأصدقاء">Build a strong support network of family and friends</span>
+                        </li>
+                    </ul>
+                      </div>
+                    </div>
+                    
+            <!-- Emergency Preparedness -->
+            <div class="bg-red-50 rounded-xl p-8 border border-red-200">
+                <div class="flex items-start">
+                    <svg class="w-8 h-8 text-red-600 mr-4 rtl:mr-0 rtl:ml-4 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                    </svg>
+                    <div>
+                        <h4 class="text-xl font-semibold text-red-900 mb-3" data-en="Emergency Preparedness" data-ar="الاستعداد للطوارئ">Emergency Preparedness</h4>
+                        <p class="text-red-800 leading-relaxed" data-en="Always carry your factor treatment, emergency contact information, and medical documentation when traveling. Know the location of hemophilia treatment centers near your destination and have a clear emergency action plan." data-ar="احمل دائماً علاج العوامل ومعلومات الاتصال في حالات الطوارئ والوثائق الطبية عند السفر. اعرف موقع مراكز علاج الهيموفيليا بالقرب من وجهتك واحصل على خطة عمل واضحة للطوارئ.">Always carry your factor treatment, emergency contact information, and medical documentation when traveling. Know the location of hemophilia treatment centers near your destination and have a clear emergency action plan.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+</section>
+
+<!-- Call to Action -->
+<section class="py-16 bg-gradient-to-r from-red-600 to-red-700">
+    <div class="container mx-auto px-4 text-center">
+        <div class="max-w-3xl mx-auto">
+            <div class="inline-block mb-6">
+                <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+            </div>
+          </div>
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6" data-en="Need Personal Support?" data-ar="تحتاج دعماً شخصياً؟">Need Personal Support?</h2>
+            <p class="text-xl text-red-100 mb-8" data-en="The Palestine Hemophilia Community offers guidance, resources, and support networks to help you navigate your journey with hemophilia." data-ar="يقدم مجتمع الهيموفيليا الفلسطيني الإرشاد والموارد وشبكات الدعم لمساعدتك في رحلتك مع الهيموفيليا.">The Palestine Hemophilia Community offers guidance, resources, and support networks to help you navigate your journey with hemophilia.</p>
+            <a href="{{ url_for('support') }}" class="inline-block bg-white text-red-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-all duration-300 transform hover:-translate-y-1 shadow-lg hover:shadow-xl">
+                <span data-en="Contact Our Support Team" data-ar="اتصل بفريق الدعم لدينا">Contact Our Support Team</span>
+            </a>
+        </div>
+      </div>
+    </section>
+{% endblock %}
+
+{% block extra_scripts %}
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+    // Tab functionality
+      const tabs = document.querySelectorAll('.tab-btn');
+      const contents = document.querySelectorAll('.tab-content');
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            // Remove active classes from all tabs
+          tabs.forEach(t => {
+                t.classList.remove('border-red-600', 'text-red-600');
+                t.classList.add('border-transparent', 'text-gray-600');
+          });
+          
+          // Add active class to clicked tab
+            tab.classList.remove('border-transparent', 'text-gray-600');
+            tab.classList.add('border-red-600', 'text-red-600');
+          
+          // Hide all content
+          contents.forEach(content => {
+            content.classList.add('hidden');
+          });
+          
+          // Show corresponding content
+          const contentId = tab.id.replace('-tab', '-content');
+            const targetContent = document.getElementById(contentId);
+            if (targetContent) {
+                targetContent.classList.remove('hidden');
+            }
+        });
+      });
+
+    // Animate progress bars on page load
+    const progressBars = document.querySelectorAll('[style*="width:"]');
+    progressBars.forEach(bar => {
+        const width = bar.style.width;
+        bar.style.width = '0%';
+        setTimeout(() => {
+            bar.style.width = width;
+        }, 500);
+    });
+
+    // Add animation classes to cards on scroll
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animate-slide-up');
+            }
+        });
+    }, observerOptions);
+
+    // Observe all symptom cards and treatment cards
+    document.querySelectorAll('.bg-red-50, .bg-blue-50, .bg-green-50, .bg-purple-50, .bg-orange-50').forEach(card => {
+        observer.observe(card);
+    });
+
+    // Smooth scroll for internal links
+    const smoothScrollLinks = document.querySelectorAll('a[href^="#"]');
+    smoothScrollLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href').substring(1);
+            const targetElement = document.getElementById(targetId);
+            if (targetElement) {
+                targetElement.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+});
+</script>
+{% endblock %}

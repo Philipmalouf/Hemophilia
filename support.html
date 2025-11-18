@@ -1,0 +1,904 @@
+{% extends "base.html" %}
+
+{% block title %}Support | Palestine Hemophilia Community{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section id="hero" class="relative bg-gradient-to-br from-red-600 via-red-700 to-red-800 text-white overflow-hidden">
+    <!-- Medical Pattern Background -->
+    <div class="absolute inset-0 opacity-10">
+        <div class="absolute inset-0 bg-pattern"></div>
+    </div>
+    
+    <!-- Floating support icons -->
+    <div class="absolute inset-0 overflow-hidden">
+        <div class="absolute w-8 h-8 text-white opacity-20 animate-float" style="top: 15%; left: 8%; animation-delay: 0s;">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <div class="absolute w-6 h-6 text-white opacity-15 animate-float" style="top: 25%; right: 12%; animation-delay: 1.5s;">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+        </div>
+        <div class="absolute w-10 h-10 text-white opacity-10 animate-float" style="top: 60%; left: 5%; animation-delay: 2.5s;">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+        </div>
+        <div class="absolute w-7 h-7 text-white opacity-25 animate-float" style="top: 70%; right: 8%; animation-delay: 3s;">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+    </div>
+    
+    <div class="container mx-auto px-4 py-16 md:py-20 lg:py-24 relative z-10">
+        <!-- Breadcrumb -->
+        <nav class="mb-8">
+            <ol class="flex items-center space-x-2 rtl:space-x-reverse text-sm text-red-100 rtl:flex-row-reverse">
+                <li class="text-white font-medium text-left rtl:text-right">
+                    <span data-en="Support" data-ar="الدعم">Support</span>
+                </li>
+                <li class="text-red-200 mx-2 rtl:mx-2">/</li>
+                <li class="text-left rtl:text-right">
+                    <a href="{{ url_for('index') }}" class="hover:text-white transition-colors">
+                        <span data-en="Home" data-ar="الرئيسية">Home</span>
+                    </a>
+                </li>
+            </ol>
+        </nav>
+        
+        <div class="text-center max-w-4xl mx-auto">
+            <!-- Main Heading -->
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight rtl:leading-tight rtl:text-right">
+                <span class="block" data-en="Get" data-ar="احصل على">Get</span>
+                <span class="block text-red-200" data-en="Support" data-ar="الدعم">Support</span>
+            </h1>
+            
+            <!-- Subtitle -->
+            <p class="text-xl md:text-2xl lg:text-3xl mb-8 text-red-100 rtl:text-right max-w-3xl mx-auto rtl:leading-relaxed">
+                <span data-en="Comprehensive support services for hemophilia patients and their families in Palestine." data-ar="خدمات دعم شاملة لمرضى الهيموفيليا وعائلاتهم في فلسطين.">Comprehensive support services for hemophilia patients and their families in Palestine.</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- Wave Divider -->
+    <div class="absolute bottom-[-3rem] left-0 right-0">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" class="w-full h-auto">
+            <path fill="#ffffff" fill-opacity="1" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
+        </svg>
+    </div>
+</section>
+
+<!-- Support Services Section -->
+<section id="support-services" class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6 rtl:text-right">
+                <span data-en="Support Services" data-ar="خدمات الدعم">Support Services</span>
+            </h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto rtl:text-right rtl:leading-relaxed">
+                <span data-en="We provide comprehensive support to help hemophilia patients and their families navigate their journey with confidence." data-ar="نقدم دعماً شاملاً لمساعدة مرضى الهيموفيليا وعائلاتهم على التنقل في رحلتهم بثقة.">We provide comprehensive support to help hemophilia patients and their families navigate their journey with confidence.</span>
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Medical Support -->
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300">
+                <div class="w-16 h-16 bg-red-100 rounded-lg flex items-center justify-center mb-6 mx-auto rtl:mx-auto">
+                    <svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800 mb-4 text-center rtl:text-right">
+                    <span data-en="Medical Support" data-ar="الدعم الطبي">Medical Support</span>
+                </h3>
+                <p class="text-gray-600 mb-6 text-center rtl:text-right rtl:leading-relaxed">
+                    <span data-en="Access to specialized medical care, treatment guidance, and emergency support for bleeding episodes." data-ar="الوصول إلى الرعاية الطبية المتخصصة والتوجيه العلاجي والدعم الطارئ لنوبات النزيف.">Access to specialized medical care, treatment guidance, and emergency support for bleeding episodes.</span>
+                </p>
+                <ul class="text-sm text-gray-500 space-y-2 rtl:text-right">
+                    <li>• <span data-en="24/7 Emergency Hotline" data-ar="خط طوارئ 24/7">24/7 Emergency Hotline</span></li>
+                    <li>• <span data-en="Treatment Coordination" data-ar="تنسيق العلاج">Treatment Coordination</span></li>
+                    <li>• <span data-en="Medical Supplies Access" data-ar="الوصول للمستلزمات الطبية">Medical Supplies Access</span></li>
+                </ul>
+            </div>
+
+            <!-- Financial Support -->
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300">
+                <div class="w-16 h-16 bg-red-100 rounded-lg flex items-center justify-center mb-6 mx-auto rtl:mx-auto">
+                    <svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"></path>
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800 mb-4 text-center rtl:text-right">
+                    <span data-en="Financial Support" data-ar="الدعم المالي">Financial Support</span>
+                </h3>
+                <p class="text-gray-600 mb-6 text-center rtl:text-right rtl:leading-relaxed">
+                    <span data-en="Assistance with treatment costs, medication access, and financial aid programs." data-ar="المساعدة في تكاليف العلاج والوصول للأدوية وبرامج المساعدة المالية.">Assistance with treatment costs, medication access, and financial aid programs.</span>
+                </p>
+                <ul class="text-sm text-gray-500 space-y-2 rtl:text-right">
+                    <li>• <span data-en="Treatment Cost Assistance" data-ar="مساعدة تكاليف العلاج">Treatment Cost Assistance</span></li>
+                    <li>• <span data-en="Medication Access Programs" data-ar="برامج الوصول للأدوية">Medication Access Programs</span></li>
+                    <li>• <span data-en="Insurance Navigation" data-ar="التعامل مع التأمين">Insurance Navigation</span></li>
+                </ul>
+            </div>
+
+            <!-- Emotional Support -->
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300">
+                <div class="w-16 h-16 bg-red-100 rounded-lg flex items-center justify-center mb-6 mx-auto rtl:mx-auto">
+                    <svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800 mb-4 text-center rtl:text-right">
+                    <span data-en="Emotional Support" data-ar="الدعم العاطفي">Emotional Support</span>
+                </h3>
+                <p class="text-gray-600 mb-6 text-center rtl:text-right rtl:leading-relaxed">
+                    <span data-en="Counseling services, support groups, and peer connections for patients and families." data-ar="خدمات الاستشارة ومجموعات الدعم والاتصالات مع الأقران للمرضى والعائلات.">Counseling services, support groups, and peer connections for patients and families.</span>
+                </p>
+                <ul class="text-sm text-gray-500 space-y-2 rtl:text-right">
+                    <li>• <span data-en="Support Groups" data-ar="مجموعات الدعم">Support Groups</span></li>
+                    <li>• <span data-en="Peer Mentoring" data-ar="الإرشاد من الأقران">Peer Mentoring</span></li>
+                    <li>• <span data-en="Family Counseling" data-ar="استشارة الأسرة">Family Counseling</span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Information Section -->
+<section id="contact-info" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6 rtl:text-right">
+                <span data-en="Get in Touch" data-ar="تواصل معنا">Get in Touch</span>
+            </h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto rtl:text-right rtl:leading-relaxed">
+                <span data-en="Reach out to us for support, questions, or to learn more about our services." data-ar="تواصل معنا للحصول على الدعم أو الأسئلة أو لمعرفة المزيد عن خدماتنا.">Reach out to us for support, questions, or to learn more about our services.</span>
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <!-- Contact Details -->
+            <div class="space-y-8">
+                <div class="flex items-start space-x-4 rtl:space-x-reverse rtl:flex-row-reverse">
+                    <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                        </svg>
+                    </div>
+                    <div class="rtl:text-right">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                            <span data-en="Emergency Hotline" data-ar="خط الطوارئ">Emergency Hotline</span>
+                        </h3>
+                        <p class="text-gray-600">
+                            <span data-en="Available 24/7 for bleeding emergencies" data-ar="متاح 24/7 لحالات النزيف الطارئة">Available 24/7 for bleeding emergencies</span>
+                        </p>
+                        <p class="text-red-600 font-semibold text-lg">+970-XXX-XXXX</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4 rtl:space-x-reverse rtl:flex-row-reverse">
+                    <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <div class="rtl:text-right">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                            <span data-en="Email Support" data-ar="دعم البريد الإلكتروني">Email Support</span>
+                        </h3>
+                        <p class="text-gray-600">
+                            <span data-en="General inquiries and support requests" data-ar="الاستفسارات العامة وطلبات الدعم">General inquiries and support requests</span>
+                        </p>
+                        <p class="text-red-600 font-semibold">support@hemophilia-palestine.org</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4 rtl:space-x-reverse rtl:flex-row-reverse">
+                    <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="rtl:text-right">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">
+                            <span data-en="Office Location" data-ar="موقع المكتب">Office Location</span>
+                        </h3>
+                        <p class="text-gray-600">
+                            <span data-en="Visit us for in-person support" data-ar="زرنا للحصول على الدعم الشخصي">Visit us for in-person support</span>
+                        </p>
+                        <p class="text-gray-800">Ramallah, Palestine</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Support Form -->
+            <div class="bg-gray-50 rounded-xl p-8">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center rtl:text-right">
+                    <span data-en="Request Support" data-ar="طلب الدعم">Request Support</span>
+                </h3>
+                <form class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2 rtl:text-right">
+                            <span data-en="Name" data-ar="الاسم">Name</span>
+                        </label>
+                        <input type="text" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent rtl:text-right" placeholder="Your full name">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2 rtl:text-right">
+                            <span data-en="Email" data-ar="البريد الإلكتروني">Email</span>
+                        </label>
+                        <input type="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent rtl:text-right" placeholder="your.email@example.com">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2 rtl:text-right">
+                            <span data-en="Support Type" data-ar="نوع الدعم">Support Type</span>
+                        </label>
+                        <select name="support-type" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent rtl:text-right">
+                            <option data-en="Medical Support" data-ar="الدعم الطبي">Medical Support</option>
+                            <option data-en="Financial Support" data-ar="الدعم المالي">Financial Support</option>
+                            <option data-en="Emotional Support" data-ar="الدعم العاطفي">Emotional Support</option>
+                            <option data-en="General Inquiry" data-ar="استفسار عام">General Inquiry</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2 rtl:text-right">
+                            <span data-en="Message" data-ar="الرسالة">Message</span>
+                        </label>
+                        <textarea name="message" rows="4" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent rtl:text-right" placeholder="Describe how we can help you..."></textarea>
+                    </div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-red-600 to-red-700 text-white py-3 px-6 rounded-lg font-semibold hover:from-red-700 hover:to-red-800 transition-all duration-300 transform hover:-translate-y-0.5 focus:outline-none focus:ring-4 focus:ring-red-300" aria-label="Send support request">
+                        <span data-en="Send Request" data-ar="إرسال الطلب">Send Request</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Emergency Information Section -->
+<section id="emergency-info" class="py-16 md:py-24 bg-red-50">
+    <div class="container mx-auto px-4">
+        <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12">
+            <div class="text-center mb-12">
+                <div class="w-20 h-20 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <svg class="w-10 h-10 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"></path>
+                    </svg>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6 rtl:text-right">
+                    <span data-en="Emergency Information" data-ar="معلومات الطوارئ">Emergency Information</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto rtl:text-right rtl:leading-relaxed">
+                    <span data-en="Important information for bleeding emergencies and urgent medical situations." data-ar="معلومات مهمة لحالات النزيف الطارئة والمواقف الطبية العاجلة.">Important information for bleeding emergencies and urgent medical situations.</span>
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-red-50 rounded-xl p-6">
+                    <h3 class="text-2xl font-bold text-red-800 mb-4 rtl:text-right">
+                        <span data-en="What to Do in a Bleeding Emergency" data-ar="ماذا تفعل في حالة النزيف الطارئة">What to Do in a Bleeding Emergency</span>
+                    </h3>
+                    <ul class="space-y-3 text-gray-700 rtl:text-right">
+                        <li class="flex items-start space-x-3 rtl:space-x-reverse rtl:flex-row-reverse">
+                            <span class="w-6 h-6 bg-red-600 text-white rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">1</span>
+                            <span data-en="Apply direct pressure to the bleeding site" data-ar="اضغط مباشرة على موقع النزيف">Apply direct pressure to the bleeding site</span>
+                        </li>
+                        <li class="flex items-start space-x-3 rtl:space-x-reverse rtl:flex-row-reverse">
+                            <span class="w-6 h-6 bg-red-600 text-white rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">2</span>
+                            <span data-en="Elevate the injured area above heart level" data-ar="ارفع المنطقة المصابة فوق مستوى القلب">Elevate the injured area above heart level</span>
+                        </li>
+                        <li class="flex items-start space-x-3 rtl:space-x-reverse rtl:flex-row-reverse">
+                            <span class="w-6 h-6 bg-red-600 text-white rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">3</span>
+                            <span data-en="Call emergency hotline immediately" data-ar="اتصل بخط الطوارئ فوراً">Call emergency hotline immediately</span>
+                        </li>
+                        <li class="flex items-start space-x-3 rtl:space-x-reverse rtl:flex-row-reverse">
+                            <span class="w-6 h-6 bg-red-600 text-white rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">4</span>
+                            <span data-en="Administer factor replacement if available" data-ar="أعط عامل الاستبدال إذا كان متوفراً">Administer factor replacement if available</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-6">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4 rtl:text-right">
+                        <span data-en="Emergency Contacts" data-ar="جهات الاتصال الطارئة">Emergency Contacts</span>
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between p-4 bg-white rounded-lg">
+                            <div class="rtl:text-right">
+                                <p class="font-semibold text-gray-800">
+                                    <span data-en="Hemophilia Emergency Hotline" data-ar="خط طوارئ الهيموفيليا">Hemophilia Emergency Hotline</span>
+                                </p>
+                                <p class="text-sm text-gray-600">
+                                    <span data-en="24/7 Support" data-ar="دعم 24/7">24/7 Support</span>
+                                </p>
+                            </div>
+                            <p class="text-red-600 font-bold text-lg">+970-XXX-XXXX</p>
+                        </div>
+                        <div class="flex items-center justify-between p-4 bg-white rounded-lg">
+                            <div class="rtl:text-right">
+                                <p class="font-semibold text-gray-800">
+                                    <span data-en="General Emergency" data-ar="الطوارئ العامة">General Emergency</span>
+                                </p>
+                                <p class="text-sm text-gray-600">
+                                    <span data-en="Ambulance Service" data-ar="خدمة الإسعاف">Ambulance Service</span>
+                                </p>
+                            </div>
+                            <p class="text-gray-600 font-bold text-lg">101</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Donation Section -->
+<section id="donation" class="py-20 md:py-32 bg-gradient-to-br from-slate-900 via-red-900 to-red-800 relative overflow-hidden">
+    <!-- Background Pattern -->
+    <div class="absolute inset-0 opacity-5">
+        <div class="absolute inset-0" style="background-image: radial-gradient(circle at 25% 25%, #ffffff 2px, transparent 2px), radial-gradient(circle at 75% 75%, #ffffff 2px, transparent 2px); background-size: 60px 60px;"></div>
+    </div>
+    
+    <!-- Floating Elements -->
+    <div class="absolute inset-0 overflow-hidden">
+        <div class="absolute w-32 h-32 bg-red-500 opacity-10 rounded-full blur-3xl animate-pulse" style="top: 10%; left: 10%; animation-delay: 0s;"></div>
+        <div class="absolute w-24 h-24 bg-white opacity-10 rounded-full blur-2xl animate-pulse" style="top: 60%; right: 15%; animation-delay: 2s;"></div>
+        <div class="absolute w-40 h-40 bg-red-400 opacity-5 rounded-full blur-3xl animate-pulse" style="bottom: 20%; left: 20%; animation-delay: 4s;"></div>
+    </div>
+
+    <div class="container mx-auto px-4 relative z-10">
+        <!-- Header -->
+        <div class="text-center mb-20">
+            <div class="inline-flex items-center justify-center w-24 h-24 bg-gradient-to-br from-red-500 to-red-600 rounded-full mb-8 shadow-2xl">
+                <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                </svg>
+            </div>
+            <h2 class="text-5xl md:text-6xl lg:text-7xl font-black mb-8 bg-gradient-to-r from-white via-red-100 to-white bg-clip-text text-transparent rtl:text-right">
+                <span data-en="Support Our Mission" data-ar="ادعم مهمتنا">Support Our Mission</span>
+            </h2>
+            <p class="text-xl md:text-2xl text-red-100 max-w-4xl mx-auto leading-relaxed rtl:text-right rtl:leading-relaxed">
+                <span data-en="Join us in making a real difference. Your donation directly supports hemophilia patients and their families across Palestine." data-ar="انضم إلينا في إحداث فرق حقيقي. تبرعك يدعم مباشرة مرضى الهيموفيليا وعائلاتهم في جميع أنحاء فلسطين.">Join us in making a real difference. Your donation directly supports hemophilia patients and their families across Palestine.</span>
+            </p>
+        </div>
+
+        <!-- Main Content Grid -->
+        <div class="grid grid-cols-1 xl:grid-cols-3 gap-12 items-start">
+            
+            <!-- Impact Cards -->
+            <div class="xl:col-span-1 space-y-6">
+                <h3 class="text-3xl font-bold text-white mb-8 rtl:text-right">
+                    <span data-en="Your Impact" data-ar="تأثيرك">Your Impact</span>
+                </h3>
+                
+                <!-- Impact Cards -->
+                <div class="space-y-4">
+                    <div class="group bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6 border border-white border-opacity-20 hover:bg-opacity-20 transition-all duration-300 hover:scale-105 hover:shadow-2xl">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="text-3xl font-black text-white">$50</div>
+                            <div class="w-12 h-12 bg-red-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="text-red-100 text-sm leading-relaxed rtl:text-right">
+                            <span data-en="Emergency medication for one patient" data-ar="دواء طوارئ لمريض واحد">Emergency medication for one patient</span>
+                        </p>
+                    </div>
+
+                    <div class="group bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6 border border-white border-opacity-20 hover:bg-opacity-20 transition-all duration-300 hover:scale-105 hover:shadow-2xl">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="text-3xl font-black text-white">$150</div>
+                            <div class="w-12 h-12 bg-red-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="text-red-100 text-sm leading-relaxed rtl:text-right">
+                            <span data-en="Monthly treatment for a child" data-ar="علاج شهري لطفل">Monthly treatment for a child</span>
+                        </p>
+                    </div>
+
+                    <div class="group bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6 border border-white border-opacity-20 hover:bg-opacity-20 transition-all duration-300 hover:scale-105 hover:shadow-2xl">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="text-3xl font-black text-white">$300</div>
+                            <div class="w-12 h-12 bg-red-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="text-red-100 text-sm leading-relaxed rtl:text-right">
+                            <span data-en="Family counseling sessions" data-ar="جلسات استشارة الأسرة">Family counseling sessions</span>
+                        </p>
+                    </div>
+
+                    <div class="group bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6 border border-white border-opacity-20 hover:bg-opacity-20 transition-all duration-300 hover:scale-105 hover:shadow-2xl">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="text-3xl font-black text-white">$500</div>
+                            <div class="w-12 h-12 bg-red-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+                                </svg>
+                            </div>
+                        </div>
+                        <p class="text-red-100 text-sm leading-relaxed rtl:text-right">
+                            <span data-en="Community awareness campaigns" data-ar="حملات التوعية المجتمعية">Community awareness campaigns</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Fund Allocation -->
+                <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6 border border-white border-opacity-20 mt-8">
+                    <h4 class="text-xl font-bold text-white mb-6 rtl:text-right">
+                        <span data-en="Fund Allocation" data-ar="توزيع الأموال">Fund Allocation</span>
+                    </h4>
+                    <div class="space-y-4">
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <span class="text-red-100 text-sm font-medium rtl:text-right">
+                                    <span data-en="Medical Treatment" data-ar="العلاج الطبي">Medical Treatment</span>
+                                </span>
+                                <span class="text-white font-bold">60%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="bg-gradient-to-r from-red-500 to-red-600 h-2 rounded-full" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <span class="text-red-100 text-sm font-medium rtl:text-right">
+                                    <span data-en="Patient Support" data-ar="دعم المرضى">Patient Support</span>
+                                </span>
+                                <span class="text-white font-bold">25%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="bg-gradient-to-r from-red-400 to-red-500 h-2 rounded-full" style="width: 25%"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center">
+                                <span class="text-red-100 text-sm font-medium rtl:text-right">
+                                    <span data-en="Awareness & Education" data-ar="التوعية والتعليم">Awareness & Education</span>
+                                </span>
+                                <span class="text-white font-bold">15%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="bg-gradient-to-r from-red-300 to-red-400 h-2 rounded-full" style="width: 15%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Donation Form -->
+            <div class="xl:col-span-2">
+                <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-12 border border-gray-100">
+                    <div class="text-center mb-8">
+                        <h3 class="text-3xl font-bold text-gray-800 mb-4 rtl:text-right">
+                            <span data-en="Make a Donation" data-ar="قدم تبرعاً">Make a Donation</span>
+                        </h3>
+                        <p class="text-gray-600 rtl:text-right">
+                            <span data-en="Every contribution makes a difference" data-ar="كل مساهمة تحدث فرقاً">Every contribution makes a difference</span>
+                        </p>
+                    </div>
+                    
+                    <form class="space-y-8">
+                        <!-- Donation Type -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-4 rtl:text-right">
+                                <span data-en="Donation Type" data-ar="نوع التبرع">Donation Type</span>
+                            </label>
+                            <div class="grid grid-cols-2 gap-4">
+                                <label class="group relative cursor-pointer">
+                                    <input type="radio" name="donation-type" value="one-time" class="sr-only peer" checked>
+                                    <div class="p-4 border-2 border-gray-200 rounded-xl peer-checked:border-red-500 peer-checked:bg-red-50 hover:border-red-300 transition-all duration-300 group-hover:shadow-md">
+                                        <div class="flex items-center justify-center">
+                                            <div class="w-4 h-4 border-2 border-gray-300 rounded-full peer-checked:border-red-500 peer-checked:bg-red-500 mr-3 rtl:mr-0 rtl:ml-3"></div>
+                                            <span class="font-medium text-gray-700 peer-checked:text-red-700 rtl:text-right">
+                                                <span data-en="One-time" data-ar="مرة واحدة">One-time</span>
+                                            </span>
+                                        </div>
+                                    </div>
+                                </label>
+                                <label class="group relative cursor-pointer">
+                                    <input type="radio" name="donation-type" value="monthly" class="sr-only peer">
+                                    <div class="p-4 border-2 border-gray-200 rounded-xl peer-checked:border-red-500 peer-checked:bg-red-50 hover:border-red-300 transition-all duration-300 group-hover:shadow-md">
+                                        <div class="flex items-center justify-center">
+                                            <div class="w-4 h-4 border-2 border-gray-300 rounded-full peer-checked:border-red-500 peer-checked:bg-red-500 mr-3 rtl:mr-0 rtl:ml-3"></div>
+                                            <span class="font-medium text-gray-700 peer-checked:text-red-700 rtl:text-right">
+                                                <span data-en="Monthly" data-ar="شهري">Monthly</span>
+                                            </span>
+                                        </div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Donation Amount -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-4 rtl:text-right">
+                                <span data-en="Donation Amount" data-ar="مبلغ التبرع">Donation Amount</span>
+                            </label>
+                            <div class="grid grid-cols-2 md:grid-cols-3 gap-3 mb-6">
+                                <button type="button" class="donation-amount-btn group p-4 text-center border-2 border-gray-200 rounded-xl hover:border-red-500 hover:bg-red-50 transition-all duration-300 hover:scale-105 hover:shadow-md" data-amount="25">
+                                    <div class="text-2xl font-bold text-gray-800 group-hover:text-red-600">$25</div>
+                                </button>
+                                <button type="button" class="donation-amount-btn group p-4 text-center border-2 border-gray-200 rounded-xl hover:border-red-500 hover:bg-red-50 transition-all duration-300 hover:scale-105 hover:shadow-md" data-amount="50">
+                                    <div class="text-2xl font-bold text-gray-800 group-hover:text-red-600">$50</div>
+                                </button>
+                                <button type="button" class="donation-amount-btn group p-4 text-center border-2 border-gray-200 rounded-xl hover:border-red-500 hover:bg-red-50 transition-all duration-300 hover:scale-105 hover:shadow-md" data-amount="100">
+                                    <div class="text-2xl font-bold text-gray-800 group-hover:text-red-600">$100</div>
+                                </button>
+                                <button type="button" class="donation-amount-btn group p-4 text-center border-2 border-gray-200 rounded-xl hover:border-red-500 hover:bg-red-50 transition-all duration-300 hover:scale-105 hover:shadow-md" data-amount="250">
+                                    <div class="text-2xl font-bold text-gray-800 group-hover:text-red-600">$250</div>
+                                </button>
+                                <button type="button" class="donation-amount-btn group p-4 text-center border-2 border-gray-200 rounded-xl hover:border-red-500 hover:bg-red-50 transition-all duration-300 hover:scale-105 hover:shadow-md" data-amount="500">
+                                    <div class="text-2xl font-bold text-gray-800 group-hover:text-red-600">$500</div>
+                                </button>
+                                <button type="button" class="donation-amount-btn group p-4 text-center border-2 border-gray-200 rounded-xl hover:border-red-500 hover:bg-red-50 transition-all duration-300 hover:scale-105 hover:shadow-md" data-amount="1000">
+                                    <div class="text-2xl font-bold text-gray-800 group-hover:text-red-600">$1000</div>
+                                </button>
+                            </div>
+                            <div class="relative">
+                                <span class="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-500 text-lg font-semibold rtl:left-auto rtl:right-4">$</span>
+                                <input type="number" id="custom-amount" name="custom-amount" placeholder="Enter custom amount" class="w-full pl-12 pr-4 py-4 border-2 border-gray-200 rounded-xl focus:ring-4 focus:ring-red-100 focus:border-red-500 transition-all duration-300 text-lg font-semibold rtl:pl-4 rtl:pr-12 rtl:text-right" min="1">
+                            </div>
+                        </div>
+
+                        <!-- Donation Purpose -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-4 rtl:text-right">
+                                <span data-en="Donation Purpose" data-ar="غرض التبرع">Donation Purpose</span>
+                            </label>
+                            <select name="donation-purpose" required class="w-full px-4 py-4 border-2 border-gray-200 rounded-xl focus:ring-4 focus:ring-red-100 focus:border-red-500 transition-all duration-300 text-lg font-medium rtl:text-right">
+                                <option data-en="General Support" data-ar="دعم عام">General Support</option>
+                                <option data-en="Emergency Medical Care" data-ar="الرعاية الطبية الطارئة">Emergency Medical Care</option>
+                                <option data-en="Patient Support Services" data-ar="خدمات دعم المرضى">Patient Support Services</option>
+                                <option data-en="Awareness Campaigns" data-ar="حملات التوعية">Awareness Campaigns</option>
+                                <option data-en="Family Counseling" data-ar="استشارة الأسرة">Family Counseling</option>
+                            </select>
+                        </div>
+
+                        <!-- Donor Information -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-3 rtl:text-right">
+                                    <span data-en="First Name" data-ar="الاسم الأول">First Name</span>
+                                </label>
+                                <input type="text" name="first-name" required class="w-full px-4 py-4 border-2 border-gray-200 rounded-xl focus:ring-4 focus:ring-red-100 focus:border-red-500 transition-all duration-300 text-lg rtl:text-right" placeholder="Your first name">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-3 rtl:text-right">
+                                    <span data-en="Last Name" data-ar="الاسم الأخير">Last Name</span>
+                                </label>
+                                <input type="text" name="last-name" required class="w-full px-4 py-4 border-2 border-gray-200 rounded-xl focus:ring-4 focus:ring-red-100 focus:border-red-500 transition-all duration-300 text-lg rtl:text-right" placeholder="Your last name">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-3 rtl:text-right">
+                                <span data-en="Email Address" data-ar="عنوان البريد الإلكتروني">Email Address</span>
+                            </label>
+                            <input type="email" name="email" required class="w-full px-4 py-4 border-2 border-gray-200 rounded-xl focus:ring-4 focus:ring-red-100 focus:border-red-500 transition-all duration-300 text-lg rtl:text-right" placeholder="your.email@example.com">
+                        </div>
+
+                        <!-- Payment Methods -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-4 rtl:text-right">
+                                <span data-en="Payment Method" data-ar="طريقة الدفع">Payment Method</span>
+                            </label>
+                            <div class="grid grid-cols-2 gap-4">
+                                <label class="group relative cursor-pointer">
+                                    <input type="radio" name="payment-method" value="credit-card" class="sr-only peer" checked>
+                                    <div class="p-4 border-2 border-gray-200 rounded-xl peer-checked:border-red-500 peer-checked:bg-red-50 hover:border-red-300 transition-all duration-300 group-hover:shadow-md">
+                                        <div class="flex items-center justify-center">
+                                            <div class="w-4 h-4 border-2 border-gray-300 rounded-full peer-checked:border-red-500 peer-checked:bg-red-500 mr-3 rtl:mr-0 rtl:ml-3"></div>
+                                            <span class="font-medium text-gray-700 peer-checked:text-red-700 rtl:text-right">
+                                                <span data-en="Credit Card" data-ar="بطاقة ائتمان">Credit Card</span>
+                                            </span>
+                                        </div>
+                                    </div>
+                                </label>
+                                <label class="group relative cursor-pointer">
+                                    <input type="radio" name="payment-method" value="bank-transfer" class="sr-only peer">
+                                    <div class="p-4 border-2 border-gray-200 rounded-xl peer-checked:border-red-500 peer-checked:bg-red-50 hover:border-red-300 transition-all duration-300 group-hover:shadow-md">
+                                        <div class="flex items-center justify-center">
+                                            <div class="w-4 h-4 border-2 border-gray-300 rounded-full peer-checked:border-red-500 peer-checked:bg-red-500 mr-3 rtl:mr-0 rtl:ml-3"></div>
+                                            <span class="font-medium text-gray-700 peer-checked:text-red-700 rtl:text-right">
+                                                <span data-en="Bank Transfer" data-ar="تحويل بنكي">Bank Transfer</span>
+                                            </span>
+                                        </div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Donate Button -->
+                        <button type="submit" class="w-full bg-gradient-to-r from-red-600 via-red-700 to-red-800 text-white py-5 px-8 rounded-xl font-bold text-xl hover:from-red-700 hover:via-red-800 hover:to-red-900 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl shadow-xl focus:outline-none focus:ring-4 focus:ring-red-300" aria-label="Submit donation">
+                            <span class="flex items-center justify-center">
+                                <svg class="w-6 h-6 mr-3 rtl:mr-0 rtl:ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                                </svg>
+                                <span data-en="Donate Now" data-ar="تبرع الآن">Donate Now</span>
+                            </span>
+                        </button>
+
+                        <!-- Security Notice -->
+                        <div class="bg-green-50 border border-green-200 rounded-xl p-4">
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-green-600 mt-0.5 mr-3 rtl:mr-0 rtl:ml-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <p class="text-sm text-green-800 rtl:text-right">
+                                    <span data-en="Your donation is secure and tax-deductible. We respect your privacy and will never share your information." data-ar="تبرعك آمن ومعفى من الضرائب. نحترم خصوصيتك ولن نشارك معلوماتك أبداً.">Your donation is secure and tax-deductible. We respect your privacy and will never share your information.</span>
+                                </p>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Alternative Donation Methods -->
+<section id="alternative-donations" class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+            <h3 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6 rtl:text-right">
+                <span data-en="Other Ways to Support" data-ar="طرق أخرى للدعم">Other Ways to Support</span>
+            </h3>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto rtl:text-right rtl:leading-relaxed">
+                <span data-en="There are many ways you can help make a difference in the lives of hemophilia patients." data-ar="هناك طرق عديدة يمكنك من خلالها المساعدة في إحداث فرق في حياة مرضى الهيموفيليا.">There are many ways you can help make a difference in the lives of hemophilia patients.</span>
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Bank Transfer -->
+            <div class="bg-white rounded-xl shadow-lg p-8 text-center">
+                <div class="w-16 h-16 bg-red-100 rounded-lg flex items-center justify-center mx-auto mb-6">
+                    <svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path>
+                    </svg>
+                </div>
+                <h4 class="text-xl font-bold text-gray-800 mb-4 rtl:text-right">
+                    <span data-en="Bank Transfer" data-ar="تحويل بنكي">Bank Transfer</span>
+                </h4>
+                <p class="text-gray-600 mb-6 rtl:text-right rtl:leading-relaxed">
+                    <span data-en="Direct bank transfer to our official account" data-ar="تحويل بنكي مباشر إلى حسابنا الرسمي">Direct bank transfer to our official account</span>
+                </p>
+                <div class="bg-gray-50 rounded-lg p-4 text-left rtl:text-right">
+                    <p class="text-sm text-gray-600 mb-2">
+                        <span data-en="Account Name:" data-ar="اسم الحساب:">Account Name:</span>
+                    </p>
+                    <p class="font-mono text-gray-800">Palestine Hemophilia Community</p>
+                    <p class="text-sm text-gray-600 mb-2 mt-3">
+                        <span data-en="Account Number:" data-ar="رقم الحساب:">Account Number:</span>
+                    </p>
+                    <p class="font-mono text-gray-800">1234567890</p>
+                </div>
+            </div>
+
+            <!-- In-Kind Donations -->
+            <div class="bg-white rounded-xl shadow-lg p-8 text-center">
+                <div class="w-16 h-16 bg-red-100 rounded-lg flex items-center justify-center mx-auto mb-6">
+                    <svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+                    </svg>
+                </div>
+                <h4 class="text-xl font-bold text-gray-800 mb-4 rtl:text-right">
+                    <span data-en="In-Kind Donations" data-ar="تبرعات عينية">In-Kind Donations</span>
+                </h4>
+                <p class="text-gray-600 mb-6 rtl:text-right rtl:leading-relaxed">
+                    <span data-en="Donate medical supplies, equipment, or other essential items" data-ar="تبرع بالمستلزمات الطبية أو المعدات أو العناصر الأساسية الأخرى">Donate medical supplies, equipment, or other essential items</span></p>
+                <a href="mailto:donations@hemophilia-palestine.org" class="inline-block bg-red-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-red-700 transition-colors">
+                    <span data-en="Contact Us" data-ar="تواصل معنا">Contact Us</span>
+                </a>
+            </div>
+
+            <!-- Volunteer -->
+            <div class="bg-white rounded-xl shadow-lg p-8 text-center">
+                <div class="w-16 h-16 bg-red-100 rounded-lg flex items-center justify-center mx-auto mb-6">
+                    <svg class="w-8 h-8 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                </div>
+                <h4 class="text-xl font-bold text-gray-800 mb-4 rtl:text-right">
+                    <span data-en="Volunteer" data-ar="تطوع">Volunteer</span>
+                </h4>
+                <p class="text-gray-600 mb-6 rtl:text-right rtl:leading-relaxed">
+                    <span data-en="Join our team and make a direct impact in your community" data-ar="انضم إلى فريقنا وحدث تأثيراً مباشراً في مجتمعك">Join our team and make a direct impact in your community</span>
+                </p>
+                <a href="mailto:volunteer@hemophilia-palestine.org" class="inline-block bg-red-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-red-700 transition-colors">
+                    <span data-en="Get Involved" data-ar="شارك">Get Involved</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Donation amount button functionality
+    const donationAmountBtns = document.querySelectorAll('.donation-amount-btn');
+    const customAmountInput = document.getElementById('custom-amount');
+    
+    donationAmountBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            // Remove active class from all buttons
+            donationAmountBtns.forEach(b => {
+                b.classList.remove('border-red-500', 'bg-red-50', 'scale-105', 'shadow-md');
+                b.classList.add('border-gray-200');
+            });
+            
+            // Add active class to clicked button
+            this.classList.remove('border-gray-200');
+            this.classList.add('border-red-500', 'bg-red-50', 'scale-105', 'shadow-md');
+            
+            // Set custom amount input value
+            const amount = this.getAttribute('data-amount');
+            customAmountInput.value = amount;
+        });
+    });
+    
+    // Clear custom amount when typing
+    customAmountInput.addEventListener('input', function() {
+        donationAmountBtns.forEach(btn => {
+            btn.classList.remove('border-red-500', 'bg-red-50', 'scale-105', 'shadow-md');
+            btn.classList.add('border-gray-200');
+        });
+    });
+    
+    // Form submission
+    const donationForm = document.querySelector('#donation form');
+    const supportForm = document.querySelector('#contact-info form');
+    
+    if (donationForm) {
+        donationForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const donationType = formData.get('donation-type');
+            const amount = customAmountInput.value || '0';
+            const purpose = formData.get('donation-purpose');
+            const firstName = formData.get('first-name');
+            const lastName = formData.get('last-name');
+            const email = formData.get('email');
+            const paymentMethod = formData.get('payment-method');
+            
+            // Enhanced validation
+            if (!amount || amount <= 0) {
+                showError('Please enter a valid donation amount.');
+                return;
+            }
+            
+            if (!firstName || !lastName || !email) {
+                showError('Please fill in all required fields.');
+                return;
+            }
+            
+            if (!isValidEmail(email)) {
+                showError('Please enter a valid email address.');
+                return;
+            }
+            
+            // Show success message with better styling
+            showSuccessMessage(donationType, amount, email);
+            
+            // Reset form
+            this.reset();
+            customAmountInput.value = '';
+            donationAmountBtns.forEach(btn => {
+                btn.classList.remove('border-red-500', 'bg-red-50', 'scale-105', 'shadow-md');
+                btn.classList.add('border-gray-200');
+            });
+        });
+    }
+    
+    if (supportForm) {
+        supportForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const name = formData.get('name');
+            const email = formData.get('email');
+            const supportType = formData.get('support-type');
+            const message = formData.get('message');
+            
+            if (!name || !email || !supportType || !message) {
+                showError('Please fill in all required fields.');
+                return;
+            }
+            
+            if (!isValidEmail(email)) {
+                showError('Please enter a valid email address.');
+                return;
+            }
+            
+            showSuccessMessage('support request', 'your request', email);
+            this.reset();
+        });
+    }
+    
+    // Helper functions
+    function isValidEmail(email) {
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        return emailRegex.test(email);
+    }
+    
+    function showError(message) {
+        const errorDiv = document.createElement('div');
+        errorDiv.className = 'fixed top-4 right-4 bg-red-500 text-white px-6 py-3 rounded-lg shadow-lg z-50';
+        errorDiv.textContent = message;
+        document.body.appendChild(errorDiv);
+        
+        setTimeout(() => {
+            errorDiv.remove();
+        }, 5000);
+    }
+    
+    function showSuccessMessage(type, amount, email) {
+        const successMessage = `
+            <div style="
+                position: fixed; 
+                top: 50%; 
+                left: 50%; 
+                transform: translate(-50%, -50%); 
+                background: white; 
+                padding: 2rem; 
+                border-radius: 1rem; 
+                box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); 
+                z-index: 1000;
+                max-width: 400px;
+                text-align: center;
+            ">
+                <div style="color: #10b981; font-size: 3rem; margin-bottom: 1rem;">✓</div>
+                <h3 style="color: #1f2937; font-size: 1.5rem; font-weight: bold; margin-bottom: 1rem;">Thank You!</h3>
+                <p style="color: #6b7280; margin-bottom: 1.5rem;">
+                    Your ${type} of ${amount} has been received. 
+                    We will contact you at ${email} to complete the process.
+                </p>
+                <button onclick="this.parentElement.remove()" style="
+                    background: linear-gradient(to right, #dc2626, #b91c1c); 
+                    color: white; 
+                    padding: 0.75rem 1.5rem; 
+                    border: none; 
+                    border-radius: 0.5rem; 
+                    font-weight: bold; 
+                    cursor: pointer;
+                ">Close</button>
+            </div>
+            <div style="
+                position: fixed; 
+                top: 0; 
+                left: 0; 
+                width: 100%; 
+                height: 100%; 
+                background: rgba(0, 0, 0, 0.5); 
+                z-index: 999;
+            " onclick="this.remove(); this.previousElementSibling.remove()"></div>
+        `;
+        
+        document.body.insertAdjacentHTML('beforeend', successMessage);
+    }
+    
+    // Add smooth scrolling for better UX
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+});
+</script>
+{% endblock %}

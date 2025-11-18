@@ -1,0 +1,98 @@
+{% extends "admin/base.html" %}
+
+{% block page_title %}Homepage Content Management{% endblock %}
+
+{% block content %}
+<div class="mb-6">
+    <h1 class="text-2xl font-bold text-gray-900">Homepage Content Management</h1>
+    <p class="text-gray-600">Manage all content sections on the homepage.</p>
+</div>
+
+<!-- Homepage Sections -->
+<div class="space-y-6">
+    {% for section in sections %}
+    <div class="bg-white shadow rounded-lg">
+        <div class="px-4 py-5 sm:p-6">
+            <div class="flex items-center justify-between">
+                <div class="flex-1">
+                    <h3 class="text-lg font-medium text-gray-900 capitalize">{{ section.section.replace('_', ' ') }}</h3>
+                    <p class="mt-1 text-sm text-gray-500">
+                        {% if section.title_en %}
+                            {{ section.title_en[:100] }}{% if section.title_en|length > 100 %}...{% endif %}
+                        {% else %}
+                            No title set
+                        {% endif %}
+                    </p>
+                    <div class="mt-2 flex items-center space-x-4">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium 
+                            {% if section.is_active %}bg-green-100 text-green-800{% else %}bg-red-100 text-red-800{% endif %}">
+                            {% if section.is_active %}Active{% else %}Inactive{% endif %}
+                        </span>
+                        <span class="text-xs text-gray-500">Order: {{ section.order_index }}</span>
+                        <span class="text-xs text-gray-500">
+                            Updated: {{ section.updated_at.strftime('%B %d, %Y') }}
+                        </span>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <a href="{{ url_for('admin.edit_homepage_section', section_id=section.id) }}" 
+                       class="inline-flex items-center px-3 py-2 border border-gray-300 shadow-sm text-sm leading-4 font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500">
+                        <i class="fas fa-edit mr-2"></i>
+                        Edit
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+<!-- Quick Actions -->
+<div class="mt-8 bg-gray-50 rounded-lg p-6">
+    <h3 class="text-lg font-medium text-gray-900 mb-4">Quick Actions</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <a href="{{ url_for('admin.add_event') }}" class="bg-white p-4 rounded-lg shadow hover:shadow-md transition-shadow border border-gray-200">
+            <div class="flex items-center">
+                <i class="fas fa-calendar-plus text-blue-500 text-xl mr-3"></i>
+                <div>
+                    <div class="font-medium text-gray-900">Add Event</div>
+                    <div class="text-sm text-gray-500">Create a new event</div>
+                </div>
+            </div>
+        </a>
+        
+        <a href="{{ url_for('admin.add_story') }}" class="bg-white p-4 rounded-lg shadow hover:shadow-md transition-shadow border border-gray-200">
+            <div class="flex items-center">
+                <i class="fas fa-user-plus text-green-500 text-xl mr-3"></i>
+                <div>
+                    <div class="font-medium text-gray-900">Add Patient Story</div>
+                    <div class="text-sm text-gray-500">Create a new patient story</div>
+                </div>
+            </div>
+        </a>
+        
+        <a href="{{ url_for('admin.media_management') }}" class="bg-white p-4 rounded-lg shadow hover:shadow-md transition-shadow border border-gray-200">
+            <div class="flex items-center">
+                <i class="fas fa-images text-purple-500 text-xl mr-3"></i>
+                <div>
+                    <div class="font-medium text-gray-900">Manage Media</div>
+                    <div class="text-sm text-gray-500">Upload and manage images</div>
+                </div>
+            </div>
+        </a>
+    </div>
+</div>
+
+<!-- Content Guidelines -->
+<div class="mt-8 bg-blue-50 rounded-lg p-6">
+    <h3 class="text-lg font-medium text-blue-900 mb-4">Content Guidelines</h3>
+    <div class="text-sm text-blue-800 space-y-2">
+        <p><strong>Hero Section:</strong> Main headline and call-to-action buttons</p>
+        <p><strong>About Section:</strong> Organization description and mission</p>
+        <p><strong>What is Hemophilia:</strong> Educational content about the condition</p>
+        <p><strong>Statistics:</strong> Key facts and numbers about hemophilia</p>
+        <p><strong>Services:</strong> Support services and programs offered</p>
+        <p><strong>Testimonials:</strong> Patient and family testimonials</p>
+    </div>
+</div>
+{% endblock %}

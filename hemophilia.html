@@ -1,0 +1,522 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Hero Section -->
+<section id="hero" class="relative bg-gradient-to-br from-red-600 via-red-700 to-red-800 text-white overflow-hidden">
+    <!-- Medical/Healthcare Pattern Background -->
+    <div class="absolute inset-0 opacity-10">
+        <div class="absolute inset-0 bg-pattern"></div>
+    </div>
+    
+    <!-- Floating medical icons -->
+    <div class="absolute inset-0 overflow-hidden">
+        <div class="absolute w-8 h-8 text-white opacity-20 animate-float" style="top: 15%; left: 8%; animation-delay: 0s;">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M19 8h-2v3h-3v2h3v3h2v-3h3v-2h-3V8zM4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9H9V9h10v2z"/></svg>
+        </div>
+        <div class="absolute w-6 h-6 text-white opacity-15 animate-float" style="top: 25%; right: 12%; animation-delay: 1.5s;">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <div class="absolute w-10 h-10 text-white opacity-10 animate-float" style="top: 60%; left: 5%; animation-delay: 2.5s;">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+        </div>
+        <div class="absolute w-7 h-7 text-white opacity-25 animate-float" style="top: 70%; right: 8%; animation-delay: 3s;">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+    </div>
+    
+    <div class="container mx-auto px-4 py-16 md:py-20 lg:py-24 relative z-10">
+        <!-- Breadcrumb -->
+        <nav class="mb-8">
+            <ol class="flex items-center space-x-2 rtl:space-x-reverse text-sm text-red-100 rtl:flex-row-reverse">
+                <li class="text-white font-medium text-left rtl:text-right">
+                    <span data-en="Hemophilia" data-ar="الهيموفيليا">Hemophilia</span>
+                </li>
+                <li class="text-red-200 mx-2 rtl:mx-2">/</li>
+                <li class="text-left rtl:text-right">
+                    <a href="{{ url_for('index') }}" class="hover:text-white transition-colors">
+                        <span data-en="Home" data-ar="الرئيسية">Home</span>
+                    </a>
+                </li>
+            </ol>
+        </nav>
+        
+        <div class="text-center max-w-4xl mx-auto">
+            <!-- Main Heading -->
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight rtl:leading-tight rtl:text-right">
+                <span class="block" data-en="Understanding" data-ar="فهم">Understanding</span>
+                <span class="block text-red-200" data-en="Hemophilia" data-ar="الهيموفيليا">Hemophilia</span>
+            </h1>
+            
+            <!-- Subtitle -->
+            <p class="text-xl md:text-2xl lg:text-3xl mb-8 text-red-100 rtl:text-right max-w-3xl mx-auto rtl:leading-relaxed">
+                <span data-en="Knowledge is power. Learn about this rare bleeding disorder and how to manage it effectively." data-ar="المعرفة قوة. تعلم عن هذا الاضطراب النزيفي النادر وكيفية إدارته بفعالية.">Knowledge is power. Learn about this rare bleeding disorder and how to manage it effectively.</span>
+            </p>
+            
+            <!-- Key Stats -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12 rtl:gap-6">
+                <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 border border-white border-opacity-20 rtl:text-right rtl:p-6">
+                    <div class="text-3xl md:text-4xl font-bold text-white mb-2 rtl:text-right">
+                        <span data-en="1 in 10,000" data-ar="١ من كل ١٠,٠٠٠">1 in 10,000</span>
+                    </div>
+                    <p class="text-red-100 text-sm md:text-base rtl:text-right rtl:leading-relaxed">
+                        <span data-en="People affected worldwide" data-ar="الأشخاص المتأثرين عالمياً">People affected worldwide</span>
+                    </p>
+                </div>
+                <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 border border-white border-opacity-20 rtl:text-right rtl:p-6">
+                    <div class="text-3xl md:text-4xl font-bold text-white mb-2 rtl:text-right">
+                        <span data-en="3 Types" data-ar="٣ أنواع">3 Types</span>
+                    </div>
+                    <p class="text-red-100 text-sm md:text-base rtl:text-right rtl:leading-relaxed">
+                        <span data-en="A, B, and C classifications" data-ar="تصنيفات أ، ب، وج">A, B, and C classifications</span>
+                    </p>
+                </div>
+                <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 border border-white border-opacity-20 rtl:text-right rtl:p-6">
+                    <div class="text-3xl md:text-4xl font-bold text-white mb-2 rtl:text-right">
+                        <span data-en="100%" data-ar="١٠٠٪">100%</span>
+                    </div>
+                    <p class="text-red-100 text-sm md:text-base rtl:text-right rtl:leading-relaxed">
+                        <span data-en="Manageable with proper care" data-ar="قابل للإدارة بالرعاية المناسبة">Manageable with proper care</span>
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Call to Action Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center rtl:flex-row-reverse">
+                <a href="#what-is-hemophilia" class="group inline-flex items-center px-8 py-4 bg-white text-red-600 font-bold rounded-xl shadow-xl hover:bg-red-50 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl rtl:flex-row-reverse">
+                    <svg class="w-5 h-5 mr-2 rtl:mr-0 rtl:ml-2 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+                    <span data-en="Start Learning" data-ar="ابدأ التعلم">Start Learning</span>
+                </a>
+                <a href="{{ url_for('support') }}" class="group inline-flex items-center px-8 py-4 bg-transparent border-2 border-white text-white font-bold rounded-xl hover:bg-white hover:text-red-600 transition-all duration-300 transform hover:-translate-y-1 rtl:flex-row-reverse">
+                    <svg class="w-5 h-5 mr-2 rtl:mr-0 rtl:ml-2 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192L5.636 18.364M12 2.25a9.75 9.75 0 100 19.5 9.75 9.75 0 000-19.5z"></path>
+              </svg>
+                    <span data-en="Get Support" data-ar="احصل على الدعم">Get Support</span>
+                </a>
+          </div>
+            </div>
+          </div>
+    
+    <!-- Decorative Wave -->
+    <div class="absolute bottom-0 left-0 right-0">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" class="w-full h-auto">
+            <path fill="#ffffff" fill-opacity="1" d="M0,64L48,69.3C96,75,192,85,288,80C384,75,480,53,576,48C672,43,768,53,864,58.7C960,64,1056,75,1152,80C1248,85,1344,75,1392,69.3L1440,64L1440,120L1392,120C1344,120,1248,120,1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z"></path>
+        </svg>
+    </div>
+</section>
+  
+<!-- What is Hemophilia Section -->
+    <section id="what-is-hemophilia" class="py-16 md:py-24 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16 rtl:text-right">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 rtl:text-right rtl:leading-tight">
+                <span data-en="What is Hemophilia?" data-ar="ما هي الهيموفيليا؟">What is Hemophilia?</span>
+            </h2>
+            <div class="w-24 h-1 bg-red-600 mx-auto mb-6 rtl:mx-auto"></div>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto rtl:text-right rtl:leading-relaxed">
+                <span data-en="A rare bleeding disorder that affects the blood's ability to clot properly, leading to prolonged bleeding and potential complications." data-ar="اضطراب نزيف نادر يؤثر على قدرة الدم على التجلط بشكل صحيح، مما يؤدي إلى نزيف مطول ومضاعفات محتملة.">A rare bleeding disorder that affects the blood's ability to clot properly, leading to prolonged bleeding and potential complications.</span>
+            </p>
+        </div>
+  
+        <!-- Main explanation card -->
+        <div class="bg-white rounded-xl shadow-lg p-6 md:p-10 mb-16">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="rtl:text-right">
+                    <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6 rtl:text-right rtl:leading-tight">
+                        <span data-en="Understanding the Condition" data-ar="فهم الحالة">Understanding the Condition</span>
+                    </h3>
+                    <p class="text-gray-600 mb-4 rtl:text-right rtl:leading-relaxed">
+                        <span data-en="Hemophilia is a rare genetic bleeding disorder where the blood doesn't clot properly due to a lack of blood-clotting proteins (clotting factors). This results in people bleeding for a longer time after an injury, and they may also experience internal bleeding, particularly in the knees, ankles, and elbows." data-ar="الهيموفيليا هي اضطراب نزيف وراثي نادر حيث لا يتجلط الدم بشكل صحيح بسبب نقص بروتينات تخثر الدم (عوامل التخثر). هذا يؤدي إلى نزيف الأشخاص لفترة أطول بعد الإصابة، وقد يعانون أيضاً من نزيف داخلي، خاصة في الركبتين والكاحلين والمرفقين.">Hemophilia is a rare genetic bleeding disorder where the blood doesn't clot properly due to a lack of blood-clotting proteins (clotting factors). This results in people bleeding for a longer time after an injury, and they may also experience internal bleeding, particularly in the knees, ankles, and elbows.</span>
+                    </p>
+                    <p class="text-gray-600 mb-6 rtl:text-right rtl:leading-relaxed">
+                        <span data-en="The condition is usually inherited and primarily affects males, although females can be carriers and may experience mild symptoms." data-ar="عادة ما تكون الحالة وراثية وتؤثر بشكل أساسي على الذكور، على الرغم من أن الإناث يمكن أن يكن حاملات للمرض وقد يعانين من أعراض خفيفة.">The condition is usually inherited and primarily affects males, although females can be carriers and may experience mild symptoms.</span>
+                    </p>
+                    
+                    <div class="flex items-start mb-4 rtl:flex-row-reverse">
+                        <div class="w-10 h-10 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0 rtl:ml-3 rtl:mr-0 mt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                </div>
+                        <div class="ml-3 rtl:mr-3 rtl:ml-0 flex-1">
+                            <p class="text-gray-700 rtl:text-right rtl:leading-relaxed">
+                                <span data-en="The severity depends on the amount of clotting factor in the blood" data-ar="تعتمد الشدة على كمية عامل التخثر في الدم">The severity depends on the amount of clotting factor in the blood</span>
+                            </p>
+                        </div>
+              </div>
+              
+                    <div class="flex items-start rtl:flex-row-reverse">
+                        <div class="w-10 h-10 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0 rtl:ml-3 rtl:mr-0 mt-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                  </svg>
+                </div>
+                        <div class="ml-3 rtl:mr-3 rtl:ml-0 flex-1">
+                            <p class="text-gray-700 rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Early diagnosis and proper treatment are essential" data-ar="التشخيص المبكر والعلاج المناسب ضروريان">Early diagnosis and proper treatment are essential</span>
+                            </p>
+                        </div>
+              </div>
+            </div>
+            
+            <!-- Visualization of blood cells -->
+            <div class="relative h-64 md:h-80 rounded-xl overflow-hidden bg-red-50 flex items-center justify-center">
+              <div class="relative w-full h-full">
+                <!-- Red blood cells -->
+                <div class="absolute w-16 h-16 md:w-20 md:h-20 bg-red-200 rounded-full top-1/4 left-1/4 transform -translate-x-1/2 -translate-y-1/2 border-4 border-red-300 animate-pulse"></div>
+                <div class="absolute w-12 h-12 md:w-16 md:h-16 bg-red-200 rounded-full top-2/3 left-1/3 transform -translate-x-1/2 -translate-y-1/2 border-4 border-red-300 animate-pulse delay-300"></div>
+                <div class="absolute w-14 h-14 md:w-18 md:h-18 bg-red-200 rounded-full top-1/2 left-2/3 transform -translate-x-1/2 -translate-y-1/2 border-4 border-red-300 animate-pulse delay-150"></div>
+                
+                <!-- Visualization of clotting process -->
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <div class="w-3/4 h-3/4 border-2 border-dashed border-red-400 rounded-full flex items-center justify-center">
+                    <div class="text-center bg-white bg-opacity-80 p-4 rounded-lg">
+                                    <p class="font-semibold text-red-600">
+                                        <span data-en="Blood Clotting" data-ar="تجلط الدم">Blood Clotting</span>
+                                    </p>
+                                    <p class="text-sm text-gray-600">
+                                        <span data-en="Limited in hemophilia patients" data-ar="محدود في مرضى الهيموفيليا">Limited in hemophilia patients</span>
+                                    </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Types of Hemophilia -->
+        <div class="mb-16">
+            <h3 class="text-2xl md:text-3xl font-bold text-center text-gray-800 mb-8 rtl:text-right rtl:leading-tight">
+                <span data-en="Types of Hemophilia" data-ar="أنواع الهيموفيليا">Types of Hemophilia</span>
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 rtl:gap-6">
+                <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow duration-300 border-t-4 border-red-600">
+                    <h4 class="text-xl font-bold text-gray-800 mb-4 text-left rtl:text-right rtl:leading-tight">
+                        <span data-en="Hemophilia A" data-ar="الهيموفيليا أ">Hemophilia A</span>
+                    </h4>
+                    <p class="text-gray-600 mb-4 text-left rtl:text-right rtl:leading-relaxed">
+                        <span data-en="The most common type, caused by a deficiency in clotting factor VIII." data-ar="النوع الأكثر شيوعاً، ناتج عن نقص في عامل التخثر الثامن.">The most common type, caused by a deficiency in clotting factor VIII.</span>
+                    </p>
+                    <ul class="space-y-3 text-gray-600 rtl:space-y-3">
+                        <li class="flex items-start rtl:flex-row-reverse">
+                            <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                                <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+            </div>
+                            <div class="flex-1 text-left rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Affects 1 in 5,000 male births" data-ar="يؤثر على ١ من كل ٥,٠٠٠ ولادة ذكر">Affects 1 in 5,000 male births</span>
+            </div>
+                </li>
+                        <li class="flex items-start rtl:flex-row-reverse">
+                            <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                                <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+            </div>
+                            <div class="flex-1 text-left rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Also called Classic Hemophilia" data-ar="يُسمى أيضاً الهيموفيليا الكلاسيكية">Also called Classic Hemophilia</span>
+                </div>
+              </li>
+                        <li class="flex items-start rtl:flex-row-reverse">
+                            <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                                <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                </div>
+                            <div class="flex-1 text-left rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Accounts for 80-85% of cases" data-ar="يمثل ٨٠-٨٥٪ من الحالات">Accounts for 80-85% of cases</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+  
+                <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow duration-300 border-t-4 border-red-600">
+                    <h4 class="text-xl font-bold text-gray-800 mb-4 text-left rtl:text-right rtl:leading-tight">
+                        <span data-en="Hemophilia B" data-ar="الهيموفيليا ب">Hemophilia B</span>
+                    </h4>
+                    <p class="text-gray-600 mb-4 text-left rtl:text-right rtl:leading-relaxed">
+                        <span data-en="Caused by a deficiency in clotting factor IX." data-ar="ناتج عن نقص في عامل التخثر التاسع.">Caused by a deficiency in clotting factor IX.</span>
+                    </p>
+                    <ul class="space-y-3 text-gray-600 rtl:space-y-3">
+                        <li class="flex items-start rtl:flex-row-reverse">
+                            <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                                <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+              </div>
+                            <div class="flex-1 text-left rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Affects 1 in 30,000 male births" data-ar="يؤثر على ١ من كل ٣٠,٠٠٠ ولادة ذكر">Affects 1 in 30,000 male births</span>
+                </div>
+              </li>
+                        <li class="flex items-start rtl:flex-row-reverse">
+                            <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                                <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                </div>
+                            <div class="flex-1 text-left rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Also called Christmas Disease" data-ar="يُسمى أيضاً مرض عيد الميلاد">Also called Christmas Disease</span>
+                </div>
+              </li>
+                        <li class="flex items-start rtl:flex-row-reverse">
+                            <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                                <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                </div>
+                            <div class="flex-1 text-left rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Accounts for 15-20% of cases" data-ar="يمثل ١٥-٢٠٪ من الحالات">Accounts for 15-20% of cases</span>
+                </div>
+              </li>
+            </ul>
+        </div>
+  
+                <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow duration-300 border-t-4 border-red-600">
+                    <h4 class="text-xl font-bold text-gray-800 mb-4 text-left rtl:text-right rtl:leading-tight">
+                        <span data-en="Hemophilia C" data-ar="الهيموفيليا ج">Hemophilia C</span>
+                    </h4>
+                    <p class="text-gray-600 mb-4 text-left rtl:text-right rtl:leading-relaxed">
+                        <span data-en="A milder form caused by factor XI deficiency." data-ar="شكل أخف ناتج عن نقص العامل الحادي عشر.">A milder form caused by factor XI deficiency.</span>
+                    </p>
+                    <ul class="space-y-3 text-gray-600 rtl:space-y-3">
+                        <li class="flex items-start rtl:flex-row-reverse">
+                            <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                                <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                        </svg>
+                      </div>
+                            <div class="flex-1 text-left rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Affects both males and females" data-ar="يؤثر على الذكور والإناث">Affects both males and females</span>
+                      </div>
+                        </li>
+                        <li class="flex items-start rtl:flex-row-reverse">
+                            <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                                <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                        </svg>
+                      </div>
+                            <div class="flex-1 text-left rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Most common in Ashkenazi Jews" data-ar="الأكثر شيوعاً بين اليهود الأشكناز">Most common in Ashkenazi Jews</span>
+                      </div>
+                        </li>
+                        <li class="flex items-start rtl:flex-row-reverse">
+                            <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                                <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                          </svg>
+                    </div>
+                            <div class="flex-1 text-left rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Rarer than types A and B" data-ar="أندر من النوعين أ وب">Rarer than types A and B</span>
+                  </div>
+                        </li>
+                      </ul>
+                    </div>
+                    </div>
+                    </div>
+                    
+        <!-- Symptoms and Treatment -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 rtl:gap-8">
+            <!-- Symptoms -->
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8 rtl:p-6 rtl:md:p-8">
+                <div class="flex items-center mb-6 rtl:flex-row-reverse">
+                    <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0 mr-4 rtl:mr-0 rtl:ml-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                            </svg>
+                          </div>
+                    <div class="flex-1">
+                        <h3 class="text-2xl font-bold text-gray-800 text-left rtl:text-right rtl:leading-tight">
+                            <span data-en="Common Symptoms" data-ar="الأعراض الشائعة">Common Symptoms</span>
+                        </h3>
+                          </div>
+                        </div>
+                        
+                <ul class="space-y-4 rtl:space-y-5">
+                    <li class="flex items-start rtl:flex-row-reverse">
+                        <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                            <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                          </div>
+                        <div class="flex-1 rtl:text-right">
+                            <h4 class="font-medium text-gray-700 mb-1 rtl:leading-relaxed">
+                                <span data-en="Excessive bleeding" data-ar="نزيف مفرط">Excessive bleeding</span>
+                            </h4>
+                            <p class="text-gray-600 text-sm rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Bleeding for longer periods after injuries or surgery" data-ar="نزيف لفترات أطول بعد الإصابات أو الجراحة">Bleeding for longer periods after injuries or surgery</span>
+                            </p>
+                          </div>
+              </li>
+                    <li class="flex items-start rtl:flex-row-reverse">
+                        <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                            <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                          </div>
+                        <div class="flex-1 rtl:text-right">
+                            <h4 class="font-medium text-gray-700 mb-1 rtl:leading-relaxed">
+                                <span data-en="Large bruises" data-ar="كدمات كبيرة">Large bruises</span>
+                            </h4>
+                            <p class="text-gray-600 text-sm rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Bruises can be deep and painful" data-ar="يمكن أن تكون الكدمات عميقة ومؤلمة">Bruises can be deep and painful</span>
+                            </p>
+                          </div>
+              </li>
+                    <li class="flex items-start rtl:flex-row-reverse">
+                        <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                            <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                          </div>
+                        <div class="flex-1 rtl:text-right">
+                            <h4 class="font-medium text-gray-700 mb-1 rtl:leading-relaxed">
+                                <span data-en="Joint pain and swelling" data-ar="ألم وتورم المفاصل">Joint pain and swelling</span>
+                            </h4>
+                            <p class="text-gray-600 text-sm rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Especially in knees, elbows, and ankles" data-ar="خاصة في الركبتين والمرفقين والكاحلين">Especially in knees, elbows, and ankles</span>
+                            </p>
+                          </div>
+                        </li>
+                    <li class="flex items-start rtl:flex-row-reverse">
+                        <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                            <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                          </svg>
+                    </div>
+                        <div class="flex-1 rtl:text-right">
+                            <h4 class="font-medium text-gray-700 mb-1 rtl:leading-relaxed">
+                                <span data-en="Blood in urine or stool" data-ar="دم في البول أو البراز">Blood in urine or stool</span>
+                            </h4>
+                            <p class="text-gray-600 text-sm rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Can indicate internal bleeding" data-ar="يمكن أن يشير إلى نزيف داخلي">Can indicate internal bleeding</span>
+                            </p>
+                        </div>
+                        </li>
+                    <li class="flex items-start rtl:flex-row-reverse">
+                        <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                            <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                          </svg>
+                    </div>
+                        <div class="flex-1 rtl:text-right">
+                            <h4 class="font-medium text-gray-700 mb-1 rtl:leading-relaxed">
+                                <span data-en="Unexplained nosebleeds" data-ar="نزيف أنف غير مبرر">Unexplained nosebleeds</span>
+                            </h4>
+                            <p class="text-gray-600 text-sm rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Frequent and difficult to stop" data-ar="متكرر وصعب الإيقاف">Frequent and difficult to stop</span>
+                            </p>
+                        </div>
+                        </li>
+                      </ul>
+                </div>
+                
+            <!-- Treatment -->
+            <div class="bg-white rounded-xl shadow-md p-6 md:p-8 rtl:p-6 rtl:md:p-8">
+                <div class="flex items-center mb-6 rtl:flex-row-reverse">
+                    <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0 mr-4 rtl:mr-0 rtl:ml-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                            </svg>
+                          </div>
+                    <div class="flex-1">
+                        <h3 class="text-2xl font-bold text-gray-800 text-left rtl:text-right rtl:leading-tight">
+                            <span data-en="Treatment Options" data-ar="خيارات العلاج">Treatment Options</span>
+                        </h3>
+                        </div>
+                      </div>
+                      
+                <ul class="space-y-4 rtl:space-y-5">
+                    <li class="flex items-start rtl:flex-row-reverse">
+                        <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                            <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                          </div>
+                        <div class="flex-1 rtl:text-right">
+                            <h4 class="font-medium text-gray-700 mb-1 rtl:leading-relaxed">
+                                <span data-en="Clotting factor replacement therapy" data-ar="علاج استبدال عوامل التخثر">Clotting factor replacement therapy</span>
+                            </h4>
+                            <p class="text-gray-600 text-sm rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Infusions to replace missing clotting factors" data-ar="حقن لاستبدال عوامل التخثر المفقودة">Infusions to replace missing clotting factors</span>
+                            </p>
+                        </div>
+                        </li>
+                    <li class="flex items-start rtl:flex-row-reverse">
+                        <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                            <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                          </div>
+                        <div class="flex-1 rtl:text-right">
+                            <h4 class="font-medium text-gray-700 mb-1 rtl:leading-relaxed">
+                                <span data-en="Desmopressin (DDAVP)" data-ar="ديزموبريسين (DDAVP)">Desmopressin (DDAVP)</span>
+                            </h4>
+                            <p class="text-gray-600 text-sm rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Synthetic hormone that can boost factor VIII levels" data-ar="هرمون اصطناعي يمكن أن يعزز مستويات العامل الثامن">Synthetic hormone that can boost factor VIII levels</span>
+                            </p>
+                        </div>
+                        </li>
+                    <li class="flex items-start rtl:flex-row-reverse">
+                        <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                            <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                          </div>
+                        <div class="flex-1 rtl:text-right">
+                            <h4 class="font-medium text-gray-700 mb-1 rtl:leading-relaxed">
+                                <span data-en="Prophylactic treatment" data-ar="العلاج الوقائي">Prophylactic treatment</span>
+                            </h4>
+                            <p class="text-gray-600 text-sm rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Regular infusions to prevent bleeding episodes" data-ar="حقن منتظمة لمنع نوبات النزيف">Regular infusions to prevent bleeding episodes</span>
+                            </p>
+                        </div>
+                        </li>
+                    <li class="flex items-start rtl:flex-row-reverse">
+                        <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                            <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+              </svg>
+            </div>
+                        <div class="flex-1 rtl:text-right">
+                            <h4 class="font-medium text-gray-700 mb-1 rtl:leading-relaxed">
+                                <span data-en="Physical therapy" data-ar="العلاج الطبيعي">Physical therapy</span>
+                            </h4>
+                            <p class="text-gray-600 text-sm rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Exercises to strengthen muscles around joints" data-ar="تمارين لتقوية العضلات حول المفاصل">Exercises to strengthen muscles around joints</span>
+                            </p>
+            </div>
+            </li>
+                    <li class="flex items-start rtl:flex-row-reverse">
+                        <div class="w-5 h-5 rounded-full bg-red-500 flex items-center justify-center flex-shrink-0 mr-3 rtl:mr-0 rtl:ml-3 mt-0.5">
+                            <svg class="h-3 w-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+        </div>
+                        <div class="flex-1 rtl:text-right">
+                            <h4 class="font-medium text-gray-700 mb-1 rtl:leading-relaxed">
+                                <span data-en="Gene therapy" data-ar="العلاج الجيني">Gene therapy</span>
+                            </h4>
+                            <p class="text-gray-600 text-sm rtl:text-right rtl:leading-relaxed">
+                                <span data-en="Emerging approach to potentially cure hemophilia" data-ar="نهج ناشئ قد يشفي من الهيموفيليا">Emerging approach to potentially cure hemophilia</span>
+                            </p>
+                        </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+  
+        <!-- Call to action -->
+        <div class="mt-16 text-center max-w-4xl mx-auto px-4">
+            <p class="text-lg text-gray-600 mb-8 text-left rtl:text-right rtl:leading-relaxed">
+                <span data-en="Early diagnosis and proper treatment are crucial for managing hemophilia. If you notice any symptoms, consult a healthcare professional immediately." data-ar="التشخيص المبكر والعلاج المناسب ضروريان لإدارة الهيموفيليا. إذا لاحظت أي أعراض، استشر أخصائي رعاية صحية فورًا.">Early diagnosis and proper treatment are crucial for managing hemophilia. If you notice any symptoms, consult a healthcare professional immediately.</span>
+            </p>
+            <a href="{{ url_for('support') }}" class="inline-block px-8 py-4 bg-red-600 text-white font-bold rounded-lg shadow-lg hover:bg-red-700 transition duration-300 transform hover:-translate-y-1">
+                <span data-en="Contact Us for Support" data-ar="اتصل بنا للحصول على الدعم">Contact Us for Support</span>
+            </a>
+            </div>
+            </div>
+</section>
+{% endblock %}

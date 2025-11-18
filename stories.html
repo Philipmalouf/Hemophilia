@@ -1,0 +1,136 @@
+{% extends "admin/base.html" %}
+
+{% block page_title %}Patient Stories Management{% endblock %}
+
+{% block content %}
+<div class="flex justify-between items-center mb-6">
+    <h1 class="text-2xl font-bold text-gray-900">Patient Stories Management</h1>
+    <a href="{{ url_for('admin.add_story') }}" class="bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-700 transition-colors">
+        <i class="fas fa-plus mr-2"></i>
+        Add New Story
+    </a>
+</div>
+
+<!-- Stories Table -->
+<div class="bg-white shadow overflow-hidden sm:rounded-md">
+    <ul class="divide-y divide-gray-200">
+        {% for story in stories.items %}
+        <li>
+            <div class="px-4 py-4 flex items-center justify-between hover:bg-gray-50">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        {% if story.image_url %}
+                        <img class="h-10 w-10 rounded-full object-cover" src="{{ story.image_url }}" alt="{{ story.patient_name }}">
+                        {% else %}
+                        <div class="h-10 w-10 rounded-full bg-gray-300 flex items-center justify-center">
+                            <i class="fas fa-user text-gray-600"></i>
+                        </div>
+                        {% endif %}
+                    </div>
+                    <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">{{ story.patient_name }}</div>
+                        {% if story.age %}
+                        <div class="text-sm text-gray-500">Age: {{ story.age }}</div>
+                        {% endif %}
+                        <div class="text-sm text-gray-500">{{ story.created_at.strftime('%B %d, %Y') }}</div>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-2">
+                    {% if story.is_featured %}
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">
+                        Featured
+                    </span>
+                    {% endif %}
+                    {% if story.is_active %}
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                        Active
+                    </span>
+                    {% else %}
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                        Inactive
+                    </span>
+                    {% endif %}
+                    <a href="{{ url_for('admin.edit_story', story_id=story.id) }}" class="text-blue-600 hover:text-blue-500">
+                        <i class="fas fa-edit"></i>
+                    </a>
+                    <a href="{{ url_for('admin.delete_story', story_id=story.id) }}" 
+                       onclick="return confirm('Are you sure you want to delete this story?')"
+                       class="text-red-600 hover:text-red-500">
+                        <i class="fas fa-trash"></i>
+                    </a>
+                </div>
+            </div>
+        </li>
+        {% endfor %}
+    </ul>
+</div>
+
+<!-- Pagination -->
+{% if stories.pages > 1 %}
+<div class="bg-white px-4 py-3 flex items-center justify-between border-t border-gray-200 sm:px-6">
+    <div class="flex-1 flex justify-between sm:hidden">
+        {% if stories.has_prev %}
+        <a href="{{ url_for('admin.stories_management', page=stories.prev_num) }}" 
+           class="relative inline-flex items-center px-4 py-2 border border-gray-300 text-sm font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50">
+            Previous
+        </a>
+        {% endif %}
+        {% if stories.has_next %}
+        <a href="{{ url_for('admin.stories_management', page=stories.next_num) }}" 
+           class="ml-3 relative inline-flex items-center px-4 py-2 border border-gray-300 text-sm font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50">
+            Next
+        </a>
+        {% endif %}
+    </div>
+    <div class="hidden sm:flex-1 sm:flex sm:items-center sm:justify-between">
+        <div>
+            <p class="text-sm text-gray-700">
+                Showing
+                <span class="font-medium">{{ stories.page * stories.per_page - stories.per_page + 1 }}</span>
+                to
+                <span class="font-medium">{{ stories.page * stories.per_page if stories.page * stories.per_page < stories.total else stories.total }}</span>
+                of
+                <span class="font-medium">{{ stories.total }}</span>
+                results
+            </p>
+        </div>
+        <div>
+            <nav class="relative z-0 inline-flex rounded-md shadow-sm -space-x-px">
+                {% if stories.has_prev %}
+                <a href="{{ url_for('admin.stories_management', page=stories.prev_num) }}" 
+                   class="relative inline-flex items-center px-2 py-2 rounded-l-md border border-gray-300 bg-white text-sm font-medium text-gray-500 hover:bg-gray-50">
+                    <i class="fas fa-chevron-left"></i>
+                </a>
+                {% endif %}
+                
+                {% for page_num in stories.iter_pages() %}
+                    {% if page_num %}
+                        {% if page_num != stories.page %}
+                        <a href="{{ url_for('admin.stories_management', page=page_num) }}" 
+                           class="relative inline-flex items-center px-4 py-2 border border-gray-300 bg-white text-sm font-medium text-gray-700 hover:bg-gray-50">
+                            {{ page_num }}
+                        </a>
+                        {% else %}
+                        <span class="relative inline-flex items-center px-4 py-2 border border-gray-300 bg-red-50 text-sm font-medium text-red-600">
+                            {{ page_num }}
+                        </span>
+                        {% endif %}
+                    {% else %}
+                    <span class="relative inline-flex items-center px-4 py-2 border border-gray-300 bg-white text-sm font-medium text-gray-700">
+                        ...
+                    </span>
+                    {% endif %}
+                {% endfor %}
+                
+                {% if stories.has_next %}
+                <a href="{{ url_for('admin.stories_management', page=stories.next_num) }}" 
+                   class="relative inline-flex items-center px-2 py-2 rounded-r-md border border-gray-300 bg-white text-sm font-medium text-gray-500 hover:bg-gray-50">
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+                {% endif %}
+            </nav>
+        </div>
+    </div>
+</div>
+{% endif %}
+{% endblock %}
